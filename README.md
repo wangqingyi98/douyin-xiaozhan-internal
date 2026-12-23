@@ -1,3 +1,5 @@
+> **内部开发记录**　新会话请先阅读 [HANDOFF.md](HANDOFF.md)。最新咖啡内测版在 [internal/coffee-v3](internal/coffee-v3)，尚未验收。以下为公开版本快照。
+
 # 抖音小站实验室
 
 2026-12-23 · 独立观察，非官方项目
