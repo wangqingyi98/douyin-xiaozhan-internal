@@ -77,9 +77,24 @@ h1{font-size:6.4cqw}
 #message:empty{display:none}
 @media(max-aspect-ratio:1/2){article{gap:2cqw}}
 
+header #roles,#roleEntry{width:auto;padding:0 4cqw;background:#ffdc9e;color:#3a1d0d;border-radius:30px;font-size:3.5cqw;font-weight:bold}
+#roleEntry{width:100%;font-size:15px;padding:10px;margin-top:12px}
+#roleMenu{padding:16px;width:min(95vw,465px)}
+#roleMenu .row{display:flex;align-items:center;justify-content:space-between;gap:5px}
+#roleMenu button{padding:8px 10px}
+#roleMenu input{border:1px solid #94683e;background:#190f09;color:#fff2df;padding:11px;font:inherit;border-radius:10px;width:100%;margin:10px 0}
+#roleTabs{display:flex;gap:5px;flex-wrap:wrap}
+#roleTabs button{font-size:13px;padding:7px}
+#roleTabs [aria-pressed=true]{background:#ffdc9e;color:#311908}
+#roleGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0}
+#roleGrid button{background:#442718;padding:0 0 6px;overflow:hidden;font-size:13px}
+#roleGrid img{width:100%;display:block;background:linear-gradient(135deg,#f8e6c6,#bd8964);margin-bottom:5px}
+#roleGrid span{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;padding:0 3px}
+#roleMenu button:disabled{opacity:.4}
+#roleCount{font-size:13px}
 </style>
 <main><article>
-<header><small>CAFFÈ &nbsp; / &nbsp; CAPPUCCINO</small><button id="audio" aria-label="开关声音" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3Z"/><path id="wave" d="M17 10L22 15M22 10L17 15"/></svg></button></header>
+<header><small>CAFFÈ</small><button id="roles">选角色 · 433</button><button id="audio" aria-label="开关声音" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3Z"/><path id="wave" d="M17 10L22 15M22 10L17 15"/></svg></button></header>
 <h1>给阿姨一杯卡布奇诺</h1>
 <div id="steps"><button>磨豆</button><button disabled>压粉</button><button disabled>萃取</button><button disabled>打奶泡</button><button>拉花</button></div>
 <p id="hint" role="status">正在准备咖啡吧…</p>
@@ -96,7 +111,7 @@ h1{font-size:6.4cqw}
 </article></main>
 <dialog id="menu">
 <div id="stationMenu"><h2>杯面图案</h2><button id="close">关闭</button></div>
-<div id="choices"><p>经典自动演示 / 自由练习</p>
+<div id="choices"><button id="roleEntry">角色拉花 · 433 张头像</button><p>经典自动演示 / 自由练习</p>
 <nav aria-label="选择拉花"><button>爱心</button><button>郁金香</button><button>麦穗</button><button>手动</button></nav>
 <p>手动引导 · 跟随金圈，收线后揭晓图案</p><div id="gallery"></div></div>
 <label id="upload" for="file">＋ 从本机选图</label>
@@ -108,5 +123,14 @@ h1{font-size:6.4cqw}
 <label><input id="edge" type="checkbox">只提取轮廓 <input id="negative" type="checkbox">反色</label>
 <button id="apply">用这张图跟练</button><button id="back">返回图案库</button></div>
 </dialog>
+<dialog id="roleMenu" aria-labelledby="roleTitle">
+<div class="row"><h2 id="roleTitle">角色拉花</h2><button id="roleClose">关闭</button></div>
+<p>点头像直接练习拉花。跟随金圈注奶，收线后揭晓杯面。</p>
+<div id="roleTabs"></div>
+<input id="roleQuery" type="search" aria-label="搜索角色" placeholder="按角色名或编号搜索">
+<div class="row"><button id="rolePrev">上一页</button><span id="roleCount" aria-live="polite"></span><button id="roleNext">下一页</button></div>
+<div id="roleGrid"></div>
+</dialog>
 <script src="coffee.js"></script><script src="station.js"></script><script src="patterns.js"></script>
+<script src="portraits.js"></script><script src="characters.js"></script>
 </html>

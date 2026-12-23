@@ -8,7 +8,7 @@ parser.add_argument("output", type=Path)
 args = parser.parse_args()
 base = Path(__file__).resolve().parents[1] / "games" / "cappuccino"
 html = (base / "index.html").read_text(encoding="utf8")
-for script in ("coffee.js", "station.js", "patterns.js"):
+for script in ("coffee.js", "station.js", "patterns.js", "portraits.js", "characters.js"):
     tag = f'<script src="{script}"></script>'
     if html.count(tag) != 1:
         raise ValueError(f"Expected one local script tag for {script}")

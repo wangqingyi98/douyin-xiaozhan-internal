@@ -2,10 +2,14 @@
 
 ## 下次会话先看这里
 
-用户最新优先级是先做内置角色选择，其次再打磨注奶引导。当前内测 V3 的手感与呈现仍未获得认可。用户肯定了注奶流畅度，随后指出图片显示与预期不符。九个金圈是一次尝试，用户试玩后的原话是“还是不太符合”。具体差异还未明确，不要将这套设计当作已确认方案。
+角色选择已内置，后续重点是打磨注奶引导。当前内测 V3 的手感与呈现仍未获得认可。用户肯定了注奶流畅度，随后指出图片显示与预期不符。九个金圈是一次尝试，用户试玩后的原话是“还是不太符合”。具体差异还未明确，不要将这套设计当作已确认方案。
 
 - 继续开发时以 [内测 V3](internal/coffee-v3/games/cappuccino/index.html) 为准。根目录 games/cappuccino 是公开 V2 快照。两个版本的 JS 和测试不同。
-- 目前角色未内置。已有 433 张官网原图的独立本地资料库。用户提供的是 JSON 链接索引，图片来自官网。若要在游戏里使用可辨认的版权角色，需用户直接提供相应图像附件。收到后只按提供的范围处理，优先头像、透明背景、保留出处。
+- 用户已直接提供《角色素材库-433.zip》。[离线试玩文件](internal/cappuccino-characters.html) 下载后用浏览器打开。首页点「选角色」跳到拉花，或完成制作流程后在「图案 / 上传」里选角色。五个游戏共 433 张，支持按游戏、名称、编号查找。
+- portraits.js 包含 288 像素 WebP 头像、原始名称、记录号、来源页和官方原图链接。头像由本地动画人脸检测模型初选取景，再检查缩略图，手工修正了六张特殊构图。characters.js 在选择时根据亮度与局部对比度生成杯面图层。九点跟练完成后才显影。已用 Chrome 离线验证全部图片解码、五个分类、搜索、切换与显影。
+
+<img src="internal/preview/roles.png" width="30%" alt="选择角色"> <img src="internal/preview/pour.png" width="30%" alt="注奶"> <img src="internal/preview/portrait.png" width="30%" alt="芙宁娜出杯">
+
 - 用户要求先内部测试，不公开发布。此仓库为私有副本。公开仓库 [douyin-xiaozhan-lab](https://github.com/wangqingyi98/douyin-xiaozhan-lab) 截至这次交接仍保留在 8aee137。不要把内测内容当成公开发布授权。
 - 用户偏好直接实现、少反复确认。重视写实材质、真实手感、连贯动画、能马上打开的单文件和实测截图。此前希望用并行协作提速。
 
@@ -40,6 +44,7 @@ V3 的实测过程如下。当前版本的局限是引导点只能概括图案�
 ~~~sh
 cd internal/coffee-v3
 python tools/bundle_coffee.py cappuccino-private.html
+python tests/characters.py cappuccino-private.html
 python tests/guidance.py cappuccino-private.html
 python tests/coffee.py cappuccino-private.html
 python tests/coffee_motion.py cappuccino-private.html

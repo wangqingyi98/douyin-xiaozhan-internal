@@ -1,3 +1,5 @@
+**[下载角色拉花离线版](internal/cappuccino-characters.html)** · 在文件页点 Download raw file，浏览器打开下载的 HTML，点「选角色」。内置 433 张头像，仅限内部测试。
+
 > **内部开发记录**　新会话请先阅读 [HANDOFF.md](HANDOFF.md)。最新咖啡内测版在 [internal/coffee-v3](internal/coffee-v3)，尚未验收。以下为公开版本快照。
 
 # 抖音小站实验室
