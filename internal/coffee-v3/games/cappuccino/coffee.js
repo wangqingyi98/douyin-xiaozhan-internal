@@ -200,7 +200,7 @@ function setHeight(h){
   manualHeight=Math.max(.5,Math.min(10,Number(h)));
   $('height').value=manualHeight;
   $('status').textContent=manualHeight.toFixed(1)+' cm';
-  if(kind==='stencil'&&route.length&&!done&&reveal===0){cueText();if(pointer===null)paint()}
+  if(kind==='stencil'&&(portraitPath||route.length)&&!done&&reveal===0){cueText();if(pointer===null)paint()}
   if(kind==='manual'&&!done){
     note(manualHeight>4?'高位注奶 · 绕圈混匀，快速穿过奶泡收线':manualHeight<2?'贴面拉花 · 慢移铺开，快划变细':'中位注奶 · 移动手指，控制奶纹宽度');
   }
@@ -354,8 +354,11 @@ function pourFrame(dt){
     next[k]=val;
   }
   [color,next]=[next,color];[oil,oilNext]=[oilNext,oil];
+  const from=pos;
   pos=target;amount+=dt*30;step=amount*1.9;
-  if(kind==='stencil')follow(dt);else progress(amount/270);
+  if(kind==='stencil'){
+    if(portraitPath)advanceTrace(from,pos);else follow(dt);
+  }else progress(amount/270);
   shade();paint();
 }
 function point(e){

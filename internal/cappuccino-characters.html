@@ -125,7 +125,7 @@ header #roles,#roleEntry{width:auto;padding:0 4cqw;background:#ffdc9e;color:#3a1
 </dialog>
 <dialog id="roleMenu" aria-labelledby="roleTitle">
 <div class="row"><h2 id="roleTitle">角色拉花</h2><button id="roleClose">关闭</button></div>
-<p>点头像直接练习拉花。跟随金圈注奶，收线后揭晓杯面。</p>
+<p>点头像直接练习拉花。顺着头像轮廓描完一圈，收线后揭晓杯面。</p>
 <div id="roleTabs"></div>
 <input id="roleQuery" type="search" aria-label="搜索角色" placeholder="按角色名或编号搜索">
 <div class="row"><button id="rolePrev">上一页</button><span id="roleCount" aria-live="polite"></span><button id="roleNext">下一页</button></div>
@@ -333,7 +333,7 @@ function setHeight(h){
   manualHeight=Math.max(.5,Math.min(10,Number(h)));
   $('height').value=manualHeight;
   $('status').textContent=manualHeight.toFixed(1)+' cm';
-  if(kind==='stencil'&&route.length&&!done&&reveal===0){cueText();if(pointer===null)paint()}
+  if(kind==='stencil'&&(portraitPath||route.length)&&!done&&reveal===0){cueText();if(pointer===null)paint()}
   if(kind==='manual'&&!done){
     note(manualHeight>4?'高位注奶 · 绕圈混匀，快速穿过奶泡收线':manualHeight<2?'贴面拉花 · 慢移铺开，快划变细':'中位注奶 · 移动手指，控制奶纹宽度');
   }
@@ -487,8 +487,11 @@ function pourFrame(dt){
     next[k]=val;
   }
   [color,next]=[next,color];[oil,oilNext]=[oilNext,oil];
+  const from=pos;
   pos=target;amount+=dt*30;step=amount*1.9;
-  if(kind==='stencil')follow(dt);else progress(amount/270);
+  if(kind==='stencil'){
+    if(portraitPath)advanceTrace(from,pos);else follow(dt);
+  }else progress(amount/270);
   shade();paint();
 }
 function point(e){
@@ -796,6 +799,129 @@ Promise.all([wood.decode(),jug.decode(),bench.decode()]).then(()=>{
   ready=true;action.disabled=false;go(0);
 }).catch(()=>note('请完整解压咖啡游戏资源'));
 </script><script>'use strict';
+// Detect edges BEFORE applying the circular cup mask. Search in polar
+// coordinates so the selected contour is a single loop with no pen lifts.
+let portraitPath=null, traced=0, lostTrace=false;
+function portraitContour(d){
+  const angles=144, bins=61, score=[], back=[];
+  for(let a=0;a<angles;a++){
+    const theta=TAU*a/angles-Math.PI/2, x=Math.cos(theta), y=Math.sin(theta);
+    const row=new Float32Array(bins);
+    for(let j=0;j<bins;j++){
+      const r=57+2*j;
+      let edge=0;
+      // Compare short strips on either side of the candidate edge.
+      for(const shift of [-3,0,3]){
+        const at=t=>4*(Math.round(200+y*t+x*shift)*400+Math.round(200+x*t-y*shift));
+        const left=at(r-4),right=at(r+4);
+        const delta=Math.abs(d[left+3]-d[right+3]);
+        let rgb=0;
+        for(let k=0;k<3;k++)rgb+=Math.abs(d[left+k]-d[right+k]);
+        edge+=Math.min(155,delta+rgb/3*Math.min(d[left+3],d[right+3])/255);
+      }
+      // Favor the transition out of the lit face toward hair and jaw
+      // over isolated high-contrast accessories at the edge of the crop.
+      const light=t=>{
+        const i=4*(Math.round(200+y*t)*400+Math.round(200+x*t));
+        return (.45*d[i]+.4*d[i+1]+.15*d[i+2])*d[i+3]/255;
+      };
+      const drop=(light(r-10)+light(r-18)-light(r+10)-light(r+18))/2;
+      row[j]=edge/3+.47*drop-.011*(r-105)**2;
+    }
+    score.push(row);
+  }
+  // A second pass around the seam lets the first samples use the last
+  // samples as neighbors. Backtrack the middle turn of three.
+  let cost=new Float32Array(bins);
+  for(let a=0;a<3*angles;a++){
+    const prev=new Uint8Array(bins),next=new Float32Array(bins);
+    for(let j=0;j<bins;j++){
+      let best=-Infinity;
+      for(let k=Math.max(0,j-6);k<=Math.min(bins-1,j+6);k++){
+        const v=cost[k]-1.4*(j-k)**2;
+        if(v>best){best=v;prev[j]=k}
+      }
+      next[j]=best+score[a%angles][j];
+    }
+    cost=next;back.push(prev);
+  }
+  const radii=[];
+  let j=cost.indexOf(Math.max(...cost));
+  for(let a=back.length-1;a>=angles;a--){
+    if(a<2*angles)radii[a-angles]=57+2*j;
+    j=back[a][j];
+  }
+  const points=[];
+  for(let a=0;a<=angles;a++){
+    const angle=TAU*(a%angles)/angles-Math.PI/2;
+    let r=0;
+    for(let k=-3;k<=3;k++)r+=(4-Math.abs(k))*radii[(a+k+angles)%angles]/16;
+    points.push({x:.75*r*Math.cos(angle),y:.75*r*Math.sin(angle)});
+  }
+  // Equal spacing keeps the progress indicator proportional to distance.
+  const path=[points[0]];
+  let carry=0;
+  for(let i=1;i<points.length;i++){
+    const p=points[i-1],dx=points[i].x-p.x,dy=points[i].y-p.y,len=Math.hypot(dx,dy);
+    let t=4-carry;
+    for(;t<len;t+=4)path.push({x:p.x+dx*t/len,y:p.y+dy*t/len});
+    carry=4+len-t;
+  }
+  path.push(points[0]);
+  return path;
+}
+function traceHint(){
+  const percent=Math.floor(100*traced/(portraitPath.length-1));
+  $('pour').textContent='描线 '+percent+'%';
+  note(designName+' · '+(lostTrace?'回到圆环继续':'从金环沿箭头注奶'));
+  $('message').textContent='顺时针描完虚线即出杯 · 松手可续';
+}
+function traceCue(){
+  const line=portraitPath,head=line[traced];
+  ctx.save();ctx.translate(239,250);ctx.scale(R/C,R/C);
+  ctx.lineCap='round';ctx.lineJoin='round';
+  ctx.beginPath();ctx.moveTo(head.x,head.y);
+  for(let i=traced+1;i<line.length;i++)ctx.lineTo(line[i].x,line[i].y);
+  ctx.setLineDash([5,7]);
+  ctx.strokeStyle='#36180499';ctx.lineWidth=4;ctx.stroke();
+  ctx.strokeStyle='#ffe9b8';ctx.lineWidth=2;ctx.stroke();ctx.setLineDash([]);
+  const arrow=line[Math.min(traced+9,line.length-1)];
+  const before=line[Math.max(0,Math.min(traced+9,line.length-1)-3)];
+  if(traced+5<line.length){
+    ctx.save();ctx.translate(arrow.x,arrow.y);
+    ctx.rotate(Math.atan2(arrow.y-before.y,arrow.x-before.x));
+    ctx.beginPath();ctx.moveTo(-5,-6);ctx.lineTo(2,0);ctx.lineTo(-5,6);
+    ctx.strokeStyle='#542605';ctx.lineWidth=6;ctx.stroke();
+    ctx.strokeStyle='#ffda78';ctx.lineWidth=3;ctx.stroke();ctx.restore();
+  }
+  circle(ctx,head.x,head.y,12,'#31160766');
+  ctx.strokeStyle=lostTrace?'#ff976f':'#ffda78';ctx.lineWidth=3;ctx.stroke();
+  circle(ctx,head.x,head.y,3,'#fffcef');
+  ctx.restore();
+}
+function advanceTrace(from,to){
+  const before=traced,wasLost=lostTrace;
+  const line=portraitPath,dx=to.x-from.x,dy=to.y-from.y;
+  const n=Math.ceil(Math.hypot(dx,dy)/4);
+  // Sweep the actual segment. Neither waiting nor tapping distant parts
+  // of the loop can consume the untraced path.
+  for(let s=1;s<=n&&traced<line.length-1;s++){
+    const x=from.x+dx*s/n,y=from.y+dy*s/n;
+    const distance=i=>Math.hypot(x-line[i].x,y-line[i].y);
+    if(distance(traced)>25){lostTrace=true;continue}
+    lostTrace=false;
+    let best=traced;
+    for(let i=traced+1;i<=Math.min(traced+3,line.length-1);i++){
+      if(distance(i)<distance(best)&&dx*(line[i].x-line[traced].x)+dy*(line[i].y-line[traced].y)>0)best=i;
+    }
+    traced=best;
+    if(traced>=line.length-3&&distance(line.length-1)<10)traced=line.length-1;
+  }
+  if(before===traced&&wasLost===lostTrace)return;
+  progress(traced/(line.length-1));traceHint();
+  if(traced===line.length-1)finishStencil();
+}
+</script><script>'use strict';
 // Private pour guides, expressed in a 100-unit square.
 const designs=[
  ['小猫','M16 50 Q13 40 17 14 L39 29 Q50 26 61 29 L83 14 Q87 41 84 50 C92 95 8 95 16 50Z M29 48q5 -7 10 0 M61 48q5 -7 10 0 M47 54h6l-3 3z M50 58q-6 9 -12 2 M50 58q6 9 12 2 M26 56l-18 -4 M26 61L9 66 M74 56l18 -4 M74 61l17 5'],
@@ -830,7 +956,7 @@ for(const [title,pathData] of designs){
   b.append(g.canvas,title);
   b.onclick=()=>{
     stencil.clearRect(0,0,400,400);trace(stencil,pathData);
-    designName=title;$('menu').close();enterArt(4);
+    portraitPath=null;designName=title;$('menu').close();enterArt(4);
   };
   $('gallery').append(b);
 }
@@ -861,7 +987,7 @@ function guidePath(data){
 }
 function startStencil(){
   const pixels=stencil.getImageData(0,0,400,400).data;
-  route=guidePath(pixels);waypoint=0;dwell=0;reveal=0;
+  traced=0;lostTrace=false;route=portraitPath?[]:guidePath(pixels);waypoint=0;dwell=0;reveal=0;
   baseFoam.clearRect(0,0,400,400);
   const edge=baseFoam.createRadialGradient(195,202,128,200,200,200);
   edge.addColorStop(0,'#fff3db');edge.addColorStop(.82,'#f9ddaf');edge.addColorStop(1,'#b5672822');
@@ -872,10 +998,11 @@ function startStencil(){
   const img=art.getImageData(0,0,400,400);
   for(let i=3;i<img.data.length;i+=4)img.data[i]*=.80+Math.random()*.20;
   art.putImageData(img,0,0);
-  $('pour').disabled=true;setHeight(7);cueText();
+  $('pour').disabled=true;setHeight(portraitPath?1.5:7);cueText();
 }
 function heightOK(){return route[waypoint].h>4?manualHeight>=4:manualHeight<=3}
 function cueText(){
+  if(portraitPath)return traceHint();
   if(waypoint>=route.length)return;
   const high=route[waypoint].h>4;
   const action=waypoint===0?'按住金圈，先混匀':waypoint===8?'提壶向下收线':'贴近杯面，跟住金圈';
@@ -884,6 +1011,7 @@ function cueText(){
   $('pour').textContent='注奶 '+(waypoint+1)+' / '+route.length;
 }
 function drawCue(){
+  if(portraitPath)return traceCue();
   const p=route[waypoint];if(!p)return;
   const x=239+p.x*R/C,y=250+p.y*R/C;
   ctx.save();ctx.translate(x,y);
@@ -906,12 +1034,13 @@ function follow(dt){
   progress((waypoint+sat(dwell/p.time))/route.length);
   if(dwell<p.time)return;
   dwell=0;waypoint++;
-  if(waypoint===route.length){
-    pointer=null;sound(false);reveal=.001;note('收线完成 · 等奶泡浮起来');
-    $('message').textContent='';$('pour').textContent='显影中';wake();return;
-  }
+  if(waypoint===route.length)return finishStencil();
   if(route[waypoint].h!==p.h)setHeight(route[waypoint].h);
   cueText();
+}
+function finishStencil(){
+    pointer=null;sound(false);reveal=.001;note('收线完成 · 等奶泡浮起来');
+    $('message').textContent='';$('pour').textContent='显影中';wake();
 }
 function showStencil(){
   const f=reveal*reveal*(3-2*reveal);
@@ -994,7 +1123,7 @@ $('apply').onclick=()=>{
   const pixels=draft.getImageData(0,0,400,400).data;
   if(!pixels.some((v,i)=>i%4===3&&v>50)){$('privacy').textContent='图案为空，请调整取景或深浅';return}
   stencil.clearRect(0,0,400,400);stencil.drawImage(draft.canvas,0,0);
-  designName='自选图片';$('menu').close();enterArt(4);
+  portraitPath=null;designName='自选图片';$('menu').close();enterArt(4);
 };
 </script>
 <script>const portraits=[
@@ -5379,6 +5508,7 @@ $('apply').onclick=()=>{
     stencil.clearRect(0,0,400,400);
     stencil.drawImage(img,0,0,400,400);
     const frame=stencil.getImageData(0,0,400,400),d=frame.data;
+    portraitPath=portraitContour(d);
     const lum=new Float32Array(160000);
     for(let i=0;i<lum.length;i++){
       const k=i*4;

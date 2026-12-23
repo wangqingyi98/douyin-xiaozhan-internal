@@ -33,7 +33,7 @@ for(const [title,pathData] of designs){
   b.append(g.canvas,title);
   b.onclick=()=>{
     stencil.clearRect(0,0,400,400);trace(stencil,pathData);
-    designName=title;$('menu').close();enterArt(4);
+    portraitPath=null;designName=title;$('menu').close();enterArt(4);
   };
   $('gallery').append(b);
 }
@@ -64,7 +64,7 @@ function guidePath(data){
 }
 function startStencil(){
   const pixels=stencil.getImageData(0,0,400,400).data;
-  route=guidePath(pixels);waypoint=0;dwell=0;reveal=0;
+  traced=0;lostTrace=false;route=portraitPath?[]:guidePath(pixels);waypoint=0;dwell=0;reveal=0;
   baseFoam.clearRect(0,0,400,400);
   const edge=baseFoam.createRadialGradient(195,202,128,200,200,200);
   edge.addColorStop(0,'#fff3db');edge.addColorStop(.82,'#f9ddaf');edge.addColorStop(1,'#b5672822');
@@ -75,10 +75,11 @@ function startStencil(){
   const img=art.getImageData(0,0,400,400);
   for(let i=3;i<img.data.length;i+=4)img.data[i]*=.80+Math.random()*.20;
   art.putImageData(img,0,0);
-  $('pour').disabled=true;setHeight(7);cueText();
+  $('pour').disabled=true;setHeight(portraitPath?1.5:7);cueText();
 }
 function heightOK(){return route[waypoint].h>4?manualHeight>=4:manualHeight<=3}
 function cueText(){
+  if(portraitPath)return traceHint();
   if(waypoint>=route.length)return;
   const high=route[waypoint].h>4;
   const action=waypoint===0?'按住金圈，先混匀':waypoint===8?'提壶向下收线':'贴近杯面，跟住金圈';
@@ -87,6 +88,7 @@ function cueText(){
   $('pour').textContent='注奶 '+(waypoint+1)+' / '+route.length;
 }
 function drawCue(){
+  if(portraitPath)return traceCue();
   const p=route[waypoint];if(!p)return;
   const x=239+p.x*R/C,y=250+p.y*R/C;
   ctx.save();ctx.translate(x,y);
@@ -109,12 +111,13 @@ function follow(dt){
   progress((waypoint+sat(dwell/p.time))/route.length);
   if(dwell<p.time)return;
   dwell=0;waypoint++;
-  if(waypoint===route.length){
-    pointer=null;sound(false);reveal=.001;note('收线完成 · 等奶泡浮起来');
-    $('message').textContent='';$('pour').textContent='显影中';wake();return;
-  }
+  if(waypoint===route.length)return finishStencil();
   if(route[waypoint].h!==p.h)setHeight(route[waypoint].h);
   cueText();
+}
+function finishStencil(){
+    pointer=null;sound(false);reveal=.001;note('收线完成 · 等奶泡浮起来');
+    $('message').textContent='';$('pour').textContent='显影中';wake();
 }
 function showStencil(){
   const f=reveal*reveal*(3-2*reveal);
@@ -197,5 +200,5 @@ $('apply').onclick=()=>{
   const pixels=draft.getImageData(0,0,400,400).data;
   if(!pixels.some((v,i)=>i%4===3&&v>50)){$('privacy').textContent='图案为空，请调整取景或深浅';return}
   stencil.clearRect(0,0,400,400);stencil.drawImage(draft.canvas,0,0);
-  designName='自选图片';$('menu').close();enterArt(4);
+  portraitPath=null;designName='自选图片';$('menu').close();enterArt(4);
 };
