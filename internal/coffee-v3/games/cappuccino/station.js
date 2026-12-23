@@ -233,7 +233,7 @@ function go(n){
   silencePrep();cancelAnimationFrame(artRAF);artRAF=0;running=false;pointer=null;station=n;complete=false;prepRect=null;
   tabs.forEach((b,i)=>{b.disabled=i>unlocked&&i!==4;b.setAttribute('aria-current',i===n)});
   $('prep').hidden=$('readout').hidden=n===4;
-  $('board').hidden=$('patterns').hidden=n!==4;
+  $('board').hidden=n!==4;
   $('results').hidden=$('artControls').hidden=true;
   $('message').textContent='';action.disabled=false;
   if(n===4){enterArt();return}
@@ -241,7 +241,7 @@ function go(n){
     tabs.forEach((b,i)=>b.disabled=i>0&&i<4);
   }
   charge=crank=volume=pressure=foam=motion=brewTime=0;depth=.22;temp=7;
-  action.textContent=buttonLabels[n];note(prompts[n]);
+  action.textContent=buttonLabels[n];note(prompts[n]);syncStudio();
   $('message').textContent=['转约两圈半 · 也可按住下方按钮','目标区间 12–18 kg · 松手确认','点一下启动，再点一次停泵','进气到 90% 后下拉 · 60–65°C 松手'][n];
   drawPrep();
 }
@@ -254,6 +254,22 @@ function leave(){
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden)leave()});
 window.addEventListener('blur',leave);
-Promise.all([wood.decode(),jug.decode(),bench.decode()]).then(()=>{
-  ready=true;action.disabled=false;go(0);
-}).catch(()=>note('请完整解压咖啡游戏资源'));
+// Asset decode may finish before the remaining scripts in a large offline
+// file have been parsed. Initialise only once the drawing tools are defined.
+async function openStudio(){
+  try{await Promise.all([wood.decode(),jug.decode(),bench.decode()])}
+  catch(error){
+    $('loading').textContent='咖啡素材读取失败，请重新打开完整文件';
+    note('未能读取咖啡素材');console.error(error);return;
+  }
+  ready=true;
+  try{action.disabled=false;go(4);window.openFirstDrawing()}
+  catch(error){
+    ready=false;
+    $('loading').hidden=false;
+    $('loading').textContent='准备失败，请重新打开游戏';
+    throw error;
+  }
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',openStudio,{once:true});
+else openStudio();

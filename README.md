@@ -1,6 +1,14 @@
-**[下载角色拉花离线版](internal/cappuccino-characters.html)** · 在文件页点 Download raw file，浏览器打开下载的 HTML，点「选角色」。内置 433 张头像，仅限内部测试。
+# 角色拉花 V3.3 · 一笔一画
 
-> **内部开发记录**　新会话请先阅读 [HANDOFF.md](HANDOFF.md)。最新咖啡内测版在 [internal/coffee-v3](internal/coffee-v3)，尚未验收。以下为公开版本快照。
+**[下载离线试玩](internal/cappuccino-characters.html)**　·　[24 秒逐笔演示](internal/preview/coffee-v33.mp4)　·　[源码与复测](internal/coffee-v3/README.md)　·　[项目交接](HANDOFF.md)
+
+在试玩文件页点 **Download raw file**，下载后用 Chrome 打开。第一杯是芙宁娜，从金环沿虚线画到菱形，松手换笔。点「底稿开」可收起底稿，点「放大」能单独画眼睛。画几笔就能出杯，遗漏的部分会留空。想找回最近一杯，点「选角色 → 接着画」。
+
+<img src="internal/preview/v33-start.png" width="31%" alt="从左脸轮廓开始"> <img src="internal/preview/v33-mid.png" width="31%" alt="角色逐笔成形"> <img src="internal/preview/v33-cup.png" width="31%" alt="38 笔手绘出杯">
+
+433 张头像中，精选的六张有单独整理的笔画，其余由程序提取。支持撤销、重做、自由补画、逐笔回放和保存 PNG。仅限内部测试，尚未在手机真机和抖音宿主验证。下方保留早期公开版说明。
+
+---
 
 # 抖音小站实验室
 

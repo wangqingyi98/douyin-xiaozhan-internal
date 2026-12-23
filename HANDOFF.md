@@ -1,14 +1,13 @@
 # 抖音小站开发交接 · 2026-12-23
 
-## 下次会话先看这里
+## 当前版本 V3.3
 
-用户反馈单圈引导太抽象，希望能描出头发、眼睛等特征。角色模式已切换为每张头像 4 至 6 笔，等待实际试玩反馈。九点引导和闭合单圈均为历史尝试。
+- 用户已认可逐笔手绘的效果，并同意同步到私有 GitHub。下一次开发从 [internal/coffee-v3](internal/coffee-v3/README.md) 开始。根目录 games/cappuccino 保留公开 V2。手机二维码与局域网试玩已暂停，未提交抖音。
+- [下载离线版](internal/cappuccino-characters.html)　·　[查看 24 秒操作实录](internal/preview/coffee-v33.mp4)。默认画芙宁娜。从金环画到菱形，抬手换笔。手绘模式出杯只保留实际画过的部分，原图仅供参考。支持关闭底稿、局部放大、中断续笔、跳过留白、四种工具、撤销重做、回放和本机最近一杯草稿。
+- 433 张头像来自此前用户提供的角色素材库。六张精选由单独的笔画文件定义，其余用 compile_score.py 从原有头像和旧版的定位数据生成。每张有 32 至 40 个步骤，共 15,578 笔。自动提线可能缺少局部细节，短笔在手抖时可能提前结束。原图索引与核验记录保持原样。
+- 已检查全部图片解码和全库路径，使用离线桌面 Chrome 对六个精选及三个普通角色逐笔出杯。对芙宁娜和米卡做了模拟触控与 PNG 对比。重开页面恢复草稿、暂停续画、跳过、自由补画和回放均已测试。浏览器禁用存储时只能在当前页面保留草稿。
 
-- 继续开发时以 [内测 V3](internal/coffee-v3/games/cappuccino/index.html) 为准。根目录 games/cappuccino 是公开 V2 快照。两个版本的 JS 和测试不同。
-- 用户已直接提供《角色素材库-433.zip》。[离线试玩文件](internal/cappuccino-characters.html) 下载后用浏览器打开。首页点「选角色」跳到拉花，或完成制作流程后在「图案 / 上传」里选角色。五个游戏共 433 张，支持按游戏、名称、编号查找。
-- portraits.js 包含 288 像素 WebP 头像、原始名称、记录号、来源页和官方原图链接。头像由本地动画人脸检测模型初选取景，再检查缩略图，手工修正了六张特殊构图。characters.js 在选择时根据亮度与局部对比度生成杯面图层。角色模式使用 tools/portrait_strokes.py 离线提取发丝、侧缘、下颌和眼线，按记录号存入 strokes.js。contour.js 每次只引导一笔，松手换笔，全部完成后显影。362 张双眼、61 张单眼、10 张只有轮廓。自动提取可能沿着头饰或背景，未人工逐笔核实所有头像。原创模板和自选图仍用九点引导。Chrome 离线测试覆盖 433 套笔画的路径推进和结束判断，并用芙宁娜模拟鼠标逐笔跟练。
-
-<img src="internal/preview/hair.png" width="30%" alt="发丝跟练"> <img src="internal/preview/pour.png" width="30%" alt="眼线跟练"> <img src="internal/preview/portrait.png" width="30%" alt="芙宁娜出杯">
+<img src="internal/preview/v33-start.png" width="30%" alt="首笔跟画"> <img src="internal/preview/v33-mid.png" width="30%" alt="角色逐笔成形"> <img src="internal/preview/v33-cup.png" width="30%" alt="芙宁娜出杯">
 
 - 用户要求先内部测试，不公开发布。此仓库为私有副本。公开仓库 [douyin-xiaozhan-lab](https://github.com/wangqingyi98/douyin-xiaozhan-lab) 截至这次交接仍保留在 8aee137。不要把内测内容当成公开发布授权。
 - 用户偏好直接实现、少反复确认。重视写实材质、真实手感、连贯动画、能马上打开的单文件和实测截图。此前希望用并行协作提速。
@@ -23,13 +22,14 @@
 | 洗毯 | [洗毯日记](games/carpet-wash/index.html)，虎头、几何花毯，冲泥、旋转刷洗、吸干，支持拖动或单击扫一行 | 用户希望接近真实捏捏解压视频的触感，又希望有意外感。加料版加入小苏打、牙膏、洗洁精、跳跳糖、珍珠奶茶 |
 | 咖啡 V1 | 写实咖啡台和奶缸、实时杯面回流、三款经典演示 | 用户反馈早期画面不够真实。改用写实场景素材，保留实时液体和泡沫动画 |
 | 咖啡 V2 | [五步手作](games/cappuccino/index.html)、高度滑杆、速度控奶、12 个原创模板、本机取图和保存 PNG | 旧版快速拖动会在每个输入事件中多次重算整杯。改成按帧合并，桌面 Chrome 合成快速折返对照约 24 到 60 FPS。这个测量只代表该桌面环境 |
-| 咖啡 V3 | [私有版本说明](internal/coffee-v3/README.md)，角色分笔跟练、15 个原创模板、自选图取景 | 选图后不提前显示成品，实际注奶后显影。原创模板有固定落点数量，最终轮廓仍来自模板。用户反馈未达预期，尚未确定下一版交互 |
+| 咖啡 V3 | [私有版本说明](internal/coffee-v3/README.md)，角色分笔跟练、15 个原创模板、自选图取景 | 选图后不提前显示成品，实际注奶后显影。原创模板有固定落点数量，最终轮廓仍来自模板。早期显影与玩家手势关联不足，角色手绘已替换该交互 |
+| 咖啡 V3.3 | 角色逐笔手绘、保存、回放、草稿，另有自由拉花及五瓣花练习 | 用户认可本版试玩，已同步私有仓库。仍待真机体验 |
 
-## 咖啡的核心要求
+## 早期图案库的核心要求
 
 用户想要“选择图案之后用户倒牛奶的时候有对应的指示，倒完牛奶之后才出现对应的图案”。不接受选完就出现整幅图、直接刷出可可粉图案。预设演示、自由画花和手动跟练是不同入口。需要保留按住、移动、松手的反馈，高位混合、低位铺泡、快速收线，以及对奶缸高度和手速的响应。
 
-以下是旧版九点引导记录，仅适用于原创模板和自选图。当前版本的局限是引导点只能概括图案的分布，无法表达复杂局部轮廓。下一轮可先用同一个原创图案验证用户实际希望的提示形式。根据输入轨迹产生更自然的成品过渡是候选想法，用户尚未确认。
+以下是旧版九点引导记录，仅适用于原创模板和自选图。角色模式现已独立实现，参见 [portrait.js](internal/coffee-v3/games/cappuccino/portrait.js) 和 [foam_art.js](internal/coffee-v3/games/cappuccino/foam_art.js)。
 
 <img src="internal/preview/start-pour.png" width="30%" alt="选图后只有金圈"> <img src="internal/preview/guide-pour.png" width="30%" alt="拖动注奶"> <img src="internal/preview/final-pour.png" width="30%" alt="完成后显影">
 
@@ -47,7 +47,10 @@ python tools/bundle_coffee.py cappuccino-private.html
 python tests/characters.py cappuccino-private.html
 python tests/guidance.py cappuccino-private.html
 python tests/coffee.py cappuccino-private.html
-python tests/coffee_motion.py cappuccino-private.html
+python tests/score_paths.py cappuccino-private.html
+python tests/portrait_live.py cappuccino-private.html checks/touch
+python tests/replay_check.py cappuccino-private.html checks/replay
+python tests/draft_check.py cappuccino-private.html checks/draft
 ~~~
 
 ### 素材清单

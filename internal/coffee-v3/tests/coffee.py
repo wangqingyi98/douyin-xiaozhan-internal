@@ -7,6 +7,7 @@ from playwright.sync_api import sync_playwright
 
 def brew(page):
     mouse, clock, js = page.mouse, page.clock, page.evaluate
+    page.locator('#fromBeans').tap()
     box = page.locator('#prep').bounding_box()
 
     def move(x, y):
@@ -93,7 +94,7 @@ def manual(page):
 
 
 def guided(page, pattern):
-    page.locator('#steps button').last.tap()
+    assert page.evaluate('station===4')
     page.locator('#patterns').tap()
     page.locator('nav button').nth(pattern).tap()
     page.locator('#pour').tap()
@@ -119,7 +120,7 @@ if __name__ == '__main__':
             page.on('pageerror', lambda e: (errors.append(str(e)), print(e, flush=True)))
             page.clock.install()
             page.goto(path.resolve().as_uri())
-            page.wait_for_function('ready', timeout=5000)
+            page.wait_for_function("ready && station===4 && kind==='portrait'", timeout=5000)
             page.clock.pause_at(page.evaluate('new Date(Date.now()+350).toISOString()'))
             assert page.evaluate('document.documentElement.scrollHeight<=innerHeight+1')
             page.locator('#audio').tap()

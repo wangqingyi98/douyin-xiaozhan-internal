@@ -17,7 +17,7 @@ const designs=[
  ['郁金香','M50 86V48 M50 54Q19 53 21 17L38 31L50 13L62 31L79 17Q81 53 50 54 M50 81Q22 77 18 54 Q36 54 50 81 M50 76Q82 70 83 51Q59 54 50 76'],
  ['麦穗','M50 91V34 M50 34Q36 22 50 9Q64 22 50 34 M50 52Q28 49 24 29Q46 31 50 52 M50 52Q72 49 76 29Q54 31 50 52 M50 76Q28 73 22 53Q44 55 50 76 M50 76Q72 73 78 53Q56 55 50 76']
 ];
-const stencil=layer(400), baseFoam=layer(400), art=layer(400);
+const stencil=layer(400);
 let designName='', cropImage=null, origin={x:0,y:0}, cropDrag=null, marks=0;
 // Keep edits isolated until the player taps Apply.
 const draft=layer(400), grey=new Float32Array(160000);
@@ -33,7 +33,7 @@ for(const [title,pathData] of designs){
   b.append(g.canvas,title);
   b.onclick=()=>{
     stencil.clearRect(0,0,400,400);trace(stencil,pathData);
-    portraitPath=null;designName=title;$('menu').close();enterArt(4);
+    portraitPath=null;designName=title;$('menu').close();if(station!==4)go(4);enterArt(4);
   };
   $('gallery').append(b);
 }
@@ -63,24 +63,15 @@ function guidePath(data){
   return [{x:0,y:0,h:7,time:.68},...anchors,{x:0,y:-62,h:1.4,time:.16},{x:0,y:94,h:6,time:.14}];
 }
 function startStencil(){
+  clearBloom();
   const pixels=stencil.getImageData(0,0,400,400).data;
-  if(portraitPath)selectStroke(0);
-  route=portraitPath?[]:guidePath(pixels);waypoint=0;dwell=0;reveal=0;
-  baseFoam.clearRect(0,0,400,400);
-  const edge=baseFoam.createRadialGradient(195,202,128,200,200,200);
-  edge.addColorStop(0,'#fff3db');edge.addColorStop(.82,'#f9ddaf');edge.addColorStop(1,'#b5672822');
-  circle(baseFoam,200,200,198,edge);
-  art.clearRect(0,0,400,400);
-  art.drawImage(stencil.canvas,0,0);
-  // Break up the uniform edge of the print with tiny pores in the foam.
-  const img=art.getImageData(0,0,400,400);
-  for(let i=3;i<img.data.length;i+=4)img.data[i]*=.80+Math.random()*.20;
-  art.putImageData(img,0,0);
-  $('pour').disabled=true;setHeight(portraitPath?1.5:7);cueText();
+  portraitPath=null;
+  route=guidePath(pixels);waypoint=0;dwell=0;reveal=0;
+  $('pour').disabled=true;setHeight(7);cueText();
 }
 function heightOK(){return route[waypoint].h>4?manualHeight>=4:manualHeight<=3}
 function cueText(){
-  if(portraitPath)return traceHint();
+
   if(waypoint>=route.length)return;
   const high=route[waypoint].h>4;
   const action=waypoint===0?'按住金圈，先混匀':waypoint===8?'提壶向下收线':'贴近杯面，跟住金圈';
@@ -89,7 +80,7 @@ function cueText(){
   $('pour').textContent='注奶 '+(waypoint+1)+' / '+route.length;
 }
 function drawCue(){
-  if(portraitPath)return traceCue();
+
   const p=route[waypoint];if(!p)return;
   const x=239+p.x*R/C,y=250+p.y*R/C;
   ctx.save();ctx.translate(x,y);
@@ -117,19 +108,8 @@ function follow(dt){
   cueText();
 }
 function finishStencil(){
-    pointer=null;sound(false);reveal=.001;note('收线完成 · 等奶泡浮起来');
-    $('message').textContent='';$('pour').textContent='显影中';wake();
-}
-function showStencil(){
-  const f=reveal*reveal*(3-2*reveal);
-  ctx.save();ctx.translate(239,250);
-  ctx.beginPath();ctx.arc(0,0,R-2,0,TAU);ctx.clip();
-  ctx.globalAlpha=.90*f;
-  ctx.drawImage(baseFoam.canvas,-R,-R,R*2,R*2);
-  ctx.globalAlpha=sat((f-.12)/.88);
-  const size=R*(.94+.06*f);
-  ctx.drawImage(art.canvas,-size,-size,size*2,size*2);
-  ctx.globalAlpha=.72*f;ctx.drawImage(topcoat.canvas,-R,-R,2*R,2*R);ctx.restore();
+    pointer=null;sound(false);reveal=.001;syncStudio();note('收线完成 · 奶泡正沿着奶迹散开');
+    $('message').textContent='完成后可放大查看细节';$('pour').textContent='正在成形';wake();
 }
 $('patterns').onclick=()=>{leave();$('menu').showModal()};
 $('close').onclick=()=>$('menu').close();
@@ -201,5 +181,5 @@ $('apply').onclick=()=>{
   const pixels=draft.getImageData(0,0,400,400).data;
   if(!pixels.some((v,i)=>i%4===3&&v>50)){$('privacy').textContent='图案为空，请调整取景或深浅';return}
   stencil.clearRect(0,0,400,400);stencil.drawImage(draft.canvas,0,0);
-  portraitPath=null;designName='自选图片';$('menu').close();enterArt(4);
+  portraitPath=null;designName='自选图片';$('menu').close();if(station!==4)go(4);enterArt(4);
 };
