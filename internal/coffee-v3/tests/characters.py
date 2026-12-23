@@ -45,25 +45,31 @@ with sync_playwright() as pw:
     p.mouse.down()
     p.clock.fast_forward(900)
     assert p.evaluate('!traced && !reveal')
-    move(dict(x=0,y=0))
-    assert p.evaluate('traced<8 && !reveal')
     p.mouse.up()
     p.click('#reset')
-    move(path[0])
-    p.mouse.down()
-    for i in range(0,len(path)-1,3):
-        move(path[i])
-        if i==60:
-            p.mouse.up()
-            saved=p.evaluate('traced')
-            p.clock.fast_forward(800)
-            assert saved>55 and p.evaluate('traced')==saved
-            shot('轮廓跟练')
-            p.mouse.down()
-        if i<len(path)-6:
-            assert p.evaluate('!reveal && !done')
-    move(path[-1])
-    p.mouse.up()
+    paths=p.evaluate('strokes')
+    assert len(paths)==6
+    for index,stroke in enumerate(paths):
+        pts=stroke['path']
+        assert p.evaluate('strokeIndex')==index
+        if index==4:shot('眼线跟练')
+        move(pts[0])
+        p.mouse.down()
+        for i in range(0,len(pts),3):
+            move(pts[i])
+            if index==0 and i==12:
+                p.mouse.up()
+                saved=p.evaluate('traced')
+                p.clock.fast_forward(800)
+                assert saved>8 and p.evaluate('traced')==saved
+                shot('发丝跟练')
+                p.mouse.down()
+        move(pts[-1])
+        if index<len(paths)-1:
+            assert p.evaluate('waitingLift && !reveal && !done')
+            p.clock.fast_forward(500)
+            assert p.evaluate('strokeIndex')==index
+        p.mouse.up()
     p.clock.run_for(1100)
     assert p.evaluate('done && reveal===1')
     shot('角色出杯')
@@ -82,25 +88,28 @@ with sync_playwright() as pw:
     p.locator('#gallery button').first.click()
     assert p.evaluate('!portraitPath && route.length===9')
     stats=p.evaluate('''async ()=>{
-      const g=layer(400),paths=new Set(),sizes=[];
+      const paths=new Set(),sizes=[];
       for(const r of portraits){
-        const im=new Image();im.src=r.image;await im.decode();
-        g.clearRect(0,0,400,400);g.drawImage(im,0,0,400,400);
-        const line=portraitContour(g.getImageData(0,0,400,400).data);
-        if(!line.every(pt=>Math.hypot(pt.x,pt.y)<144)||line[0]!==line.at(-1))throw Error(r.name);
-        portraitPath=line;traced=0;lostTrace=false;reveal=0;
-        for(let i=0;i<line.length-1;i+=4){
-          advanceTrace(line[i],line[Math.min(i+4,line.length-1)]);
-          if(i+4<line.length-4&&reveal)throw Error('early '+r.name);
+        strokes=buildStrokes(r.record_no);reveal=0;
+        sizes.push(strokes.length);
+        paths.add(JSON.stringify(strokes));
+        for(let k=0;k<strokes.length;k++){
+          selectStroke(k);
+          const line=portraitPath;
+          if(!line.every(pt=>Math.hypot(pt.x,pt.y)<144)||line.length<6)throw Error(r.name);
+          for(let i=0;i<line.length-1;i+=3){
+            advanceTrace(line[i],line[Math.min(i+3,line.length-1)]);
+            if(i+3<line.length-4&&reveal)throw Error('early '+r.name);
+          }
+          if(k<strokes.length-1&&(!waitingLift||reveal))throw Error('lift '+r.name+' '+k);
         }
         if(!reveal)throw Error('stuck '+r.name);
         cancelAnimationFrame(artRAF);artRAF=0;
-        paths.add(JSON.stringify(line));sizes.push(line.length);
       }
       return [paths.size,Math.min(...sizes),Math.max(...sizes)];
     }''')
-    print('unique curves and sample range',stats)
-    assert stats[0]>400 and stats[1]>60
+    print('unique portraits and stroke range',stats)
+    assert stats==[433,4,6]
     assert not errors
     print('433 portraits, five games, search, reveal and replay OK')
     b.close()

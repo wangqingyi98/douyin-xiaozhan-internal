@@ -48,7 +48,7 @@
     stencil.clearRect(0,0,400,400);
     stencil.drawImage(img,0,0,400,400);
     const frame=stencil.getImageData(0,0,400,400),d=frame.data;
-    portraitPath=portraitContour(d);
+    strokes=buildStrokes(r.record_no);selectStroke(0);
     const lum=new Float32Array(160000);
     for(let i=0;i<lum.length;i++){
       const k=i*4;

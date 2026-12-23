@@ -318,13 +318,16 @@ $('reset').onclick=()=>{if(station===4)enterArt(pattern);else go(station)};
 // One advection pass per animation frame, independent of the number of pointer events.
 // The swept segment deposits milk continuously, even on a fast swipe.
 function pourFrame(dt){
+  if(kind==="stencil"&&portraitPath&&waitingLift)return;
   const dx=target.x-pos.x,dy=target.y-pos.y,d2=dx*dx+dy*dy;
   const speed=Math.sqrt(d2)/dt;
   pourSpeed+=(sat(speed/390)-pourSpeed)*(1-Math.exp(-dt*30));
   const high=sat((manualHeight-.5)/6);
   const spread=(1-high)*(1-.82*pourSpeed)*quality;
-  const radius=1.8+spread*7.4;
-  const rate=dt*30*(1.4+36*spread+high*17*(1-pourSpeed));
+  const sketch=kind==="stencil"&&portraitPath;
+  const detail=sketch&&strokes[strokeIndex].name==="眼线";
+  const radius=detail?1.3+spread*3:sketch?1.6+spread*4.6:1.8+spread*7.4;
+  const rate=(sketch?(detail ? .14 : .31):1)*dt*30*(1.4+36*spread+high*17*(1-pourSpeed));
   const spin=high*.12*Math.sin(amount*.08+.7)*dt*30;
   const dark=.12+sat(((batch[2]??36)-24)/25)*.14;
   const white=sat(1-high+.76*high*pourSpeed);
@@ -383,9 +386,16 @@ canvas.onpointermove=e=>{
 function lift(){
   if(pointer===null)return;
   if((kind==='manual'||kind==='stencil')&&(target!==pos||!amount))pourFrame(1/60);
-  pointer=null;sound(false);if(ready)paint();
+  pointer=null;sound(false);
+  if(kind==="stencil"&&portraitPath&&waitingLift)nextStroke();
+  if(ready)paint();
 }
-canvas.onpointerup=canvas.onpointercancel=e=>{if(e.pointerId===pointer)lift()};
+canvas.onpointerup=e=>{
+  if(e.pointerId!==pointer)return;
+  if(kind==='stencil'&&portraitPath)target=point(e);
+  lift();
+};
+canvas.onpointercancel=e=>{if(e.pointerId===pointer)lift()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&station===4&&kind==='stencil'&&reveal>0&&!done)wake()});
 function wake(){if(!artRAF)artRAF=requestAnimationFrame(frame)}
 function frame(t){
@@ -404,5 +414,5 @@ function frame(t){
     autoHeight+=((step<mixSteps||step>mixSteps+drawSteps?8:1)-autoHeight)*.21;
     paint();
   }
-  if(running||pointer!==null)wake();
+  if(running||(pointer!==null&&!(kind==="stencil"&&portraitPath&&waitingLift)))wake();
 }

@@ -64,7 +64,8 @@ function guidePath(data){
 }
 function startStencil(){
   const pixels=stencil.getImageData(0,0,400,400).data;
-  traced=0;lostTrace=false;route=portraitPath?[]:guidePath(pixels);waypoint=0;dwell=0;reveal=0;
+  if(portraitPath)selectStroke(0);
+  route=portraitPath?[]:guidePath(pixels);waypoint=0;dwell=0;reveal=0;
   baseFoam.clearRect(0,0,400,400);
   const edge=baseFoam.createRadialGradient(195,202,128,200,200,200);
   edge.addColorStop(0,'#fff3db');edge.addColorStop(.82,'#f9ddaf');edge.addColorStop(1,'#b5672822');
