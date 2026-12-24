@@ -87,7 +87,7 @@ python tests/carpet.py
 
 ## 选题库
 
-[查看 61 个游戏选题与 15 个 Steam 机制参考](research/game-ideas.md)。按首次操作、反馈和复玩动机整理，含首轮选题顺序及验证方法。
+[查看 62 个游戏选题与 15 个 Steam 机制参考](research/game-ideas.md)。按首次操作、反馈和复玩动机整理，含首轮选题顺序及验证方法。
 
 ## 水杯极限挑战
 
