@@ -3,7 +3,8 @@
     python tests/play_movie.py GAME.html out.mp4
     python tests/play_movie.py GAME.html out.mp4 --check
 
-Requires Chrome, Playwright and imageio-ffmpeg. --check exercises the same
+Requires Chrome, Playwright, Pillow, NumPy and imageio-ffmpeg.
+--check exercises the same
 gestures and audio without creating a movie. --stills DIR saves checkpoints.
 The browser is offline and muted. No screen, system audio, or microphone input.
 """
@@ -17,6 +18,7 @@ import subprocess
 import tempfile
 from imageio_ffmpeg import get_ffmpeg_exe
 from playwright.sync_api import sync_playwright
+from movie_audit import MovieAudit
 
 FPS = 30
 RATE = 48000
@@ -74,10 +76,11 @@ class Record:
         self.state = self.js('workshop.inspect()')
         assert self.state['name']=='open' and self.state['count']==0, self.state
         if not self.check:
-            # Identical device-scale JPEG to page.screenshot, bypassing repeated
-            # locator and font checks on each of the ~750 frames.
+            # Do not resize the viewport to capture. The canvas can vanish
+            # between clock ticks while the count and linen remain visible.
+            self.audit=MovieAudit(VIEWPORT,FPS)
             self.cdp=p.context.new_cdp_session(p)
-            self.shot=dict(format='jpeg',quality=96,fromSurface=True,captureBeyondViewport=True,
+            self.shot=dict(format='jpeg',quality=97,fromSurface=True,captureBeyondViewport=False,
                            clip=dict(x=0,y=0,scale=2,**VIEWPORT))
             self.proc = subprocess.Popen([
                 FF, '-loglevel','error', '-f','image2pipe', '-vcodec','mjpeg',
@@ -93,7 +96,8 @@ class Record:
             t = self.n
             self.p.clock.run_for(round((t+1)*1000/FPS) - round(t*1000/FPS))
             if self.proc:
-                jpg = base64.b64decode(self.cdp.send('Page.captureScreenshot',self.shot)['data'])
+                jpg = self.audit.capture(self.js, lambda: base64.b64decode(
+                    self.cdp.send('Page.captureScreenshot',self.shot)['data']))
                 self.proc.stdin.write(jpg)
             self.n += 1
         self.state = self.js('workshop.inspect()')
@@ -285,10 +289,11 @@ class Record:
             FF,'-loglevel','error','-i',str(self.silent),'-f','s16le',
             '-ar',str(RATE),'-ac','2','-i','pipe:0','-map','0:v','-map','1:a',
             '-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart',
-            '-metadata','title=掌心拼豆 · 双眼款 · 离线实机演示','-y',str(staged)
+            '-metadata','title=掌心拼豆 · 双眼款 · 离线试玩实录','-y',str(staged)
         ],input=pcm[:need],check=True)
         subprocess.run([FF,'-v','error','-xerror','-threads','3','-i',str(staged),
                         '-map','0:v','-map','0:a','-f','null','-'],check=True)
+        self.audit.verify(staged)
         out.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(staged,out)
         print(out, out.stat().st_size, 'bytes',flush=True)
@@ -305,7 +310,9 @@ def main():
         ap.error('Choose an .mp4 path')
     with tempfile.TemporaryDirectory(prefix='beads-take-') as tmp, sync_playwright() as pw:
         work=Path(tmp)
-        browser=pw.chromium.launch(channel='chrome',args=['--mute-audio'])
+        browser=pw.chromium.launch(channel='chrome',args=[
+            '--mute-audio', '--disable-accelerated-2d-canvas', '--disable-gpu',
+            '--disable-threaded-animation', '--disable-threaded-scrolling'])
         rec=Record(browser,opts,work)
         try:
             rec.play()
