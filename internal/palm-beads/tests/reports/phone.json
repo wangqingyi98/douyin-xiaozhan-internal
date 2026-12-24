@@ -1,0 +1,510 @@
+{
+  "steps": [
+    {
+      "name": "00-start",
+      "state": {
+        "phase": "lay",
+        "name": "open",
+        "count": 0,
+        "total": 2717,
+        "remaining": 2714,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "01-preview",
+      "state": {
+        "phase": "lay",
+        "name": "open",
+        "count": 0,
+        "total": 2717,
+        "remaining": 2714,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "01-single",
+      "state": {
+        "phase": "lay",
+        "name": "open",
+        "count": 1,
+        "total": 2717,
+        "remaining": 2713,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "02-stroke",
+      "state": {
+        "phase": "lay",
+        "name": "open",
+        "count": 592,
+        "total": 2717,
+        "remaining": 2122,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "03-undo",
+      "state": {
+        "phase": "lay",
+        "name": "open",
+        "count": 0,
+        "total": 2717,
+        "remaining": 2714,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "04-resume",
+      "state": {
+        "phase": "lay",
+        "name": "open",
+        "count": 611,
+        "total": 2717,
+        "remaining": 2103,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "04-reopened",
+      "state": {
+        "phase": "lay",
+        "name": "open",
+        "count": 611,
+        "total": 2717,
+        "remaining": 2103,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "05-fill",
+      "state": {
+        "phase": "lay",
+        "name": "open",
+        "count": 2534,
+        "total": 2717,
+        "remaining": 180,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "06-detail",
+      "state": {
+        "phase": "detail",
+        "name": "open",
+        "count": 2714,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0,
+        "peel": 0,
+        "dot": {
+          "x": 340.1649007418383,
+          "y": 451.15244395414584
+        },
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "07-ready",
+      "state": {
+        "phase": "ready",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "08-paper",
+      "state": {
+        "phase": "cover",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "09-iron",
+      "state": {
+        "phase": "iron",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "10-heated",
+      "state": {
+        "phase": "iron",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0.4876131232748294,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "11-idle",
+      "state": {
+        "phase": "iron",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0.4876131232748294,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "11-next-pass",
+      "state": {
+        "phase": "iron",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0.6980466575601532,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "11-undo-heat",
+      "state": {
+        "phase": "iron",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0.48761063068400895,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "11-heat-reopened",
+      "state": {
+        "phase": "iron",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0.4876081606731763,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "12-sweep-0",
+      "state": {
+        "phase": "cool",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "13-peel",
+      "state": {
+        "phase": "peel",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0.045,
+        "dot": null,
+        "handle": {
+          "x": 901.8612591672762,
+          "y": 875.6613472162362
+        },
+        "replay": false
+      }
+    },
+    {
+      "name": "14-half",
+      "state": {
+        "phase": "peel",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0.49041820210948633,
+        "dot": null,
+        "handle": {
+          "x": 498.0359095167384,
+          "y": 498.16396116777827
+        },
+        "replay": false
+      }
+    },
+    {
+      "name": "14-half-reopened",
+      "state": {
+        "phase": "peel",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0.49041820210948633,
+        "dot": null,
+        "handle": {
+          "x": 498.0359095167384,
+          "y": 498.16396116777827
+        },
+        "replay": false
+      }
+    },
+    {
+      "name": "15-finish",
+      "state": {
+        "phase": "finish",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0.9071141347676828,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "16-done",
+      "state": {
+        "phase": "done",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 1,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "17-export",
+      "state": {
+        "phase": "done",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 1,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      },
+      "file": "昔涟-双眼款-掌心拼豆.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "bytes": 5981328
+    },
+    {
+      "name": "18-done-reopened",
+      "state": {
+        "phase": "done",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 1,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "19-brief",
+      "state": {
+        "phase": "lay",
+        "name": "open",
+        "count": 363,
+        "total": 2717,
+        "remaining": 2273,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": true
+      }
+    },
+    {
+      "name": "20-replay-detail",
+      "state": {
+        "phase": "detail",
+        "name": "open",
+        "count": 2715,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0,
+        "peel": 0,
+        "dot": {
+          "x": 660.1341977311929,
+          "y": 403.12891900242494
+        },
+        "handle": null,
+        "replay": true
+      }
+    },
+    {
+      "name": "21-replay-iron",
+      "state": {
+        "phase": "iron",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 0.5626363123145167,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": true
+      }
+    },
+    {
+      "name": "22-replay-peel",
+      "state": {
+        "phase": "peel",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0.3133819444451685,
+        "dot": null,
+        "handle": {
+          "x": 665.2502715944545,
+          "y": 654.4765469148681
+        },
+        "replay": true
+      }
+    },
+    {
+      "name": "23-replayed",
+      "state": {
+        "phase": "done",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 1,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "24-replay-reopened",
+      "state": {
+        "phase": "done",
+        "name": "open",
+        "count": 2717,
+        "total": 2717,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 1,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "25-new-game",
+      "state": {
+        "phase": "lay",
+        "name": "open",
+        "count": 0,
+        "total": 2717,
+        "remaining": 2714,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    }
+  ],
+  "errors": [],
+  "external": []
+}

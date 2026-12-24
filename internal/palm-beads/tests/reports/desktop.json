@@ -1,0 +1,510 @@
+{
+  "steps": [
+    {
+      "name": "00-start",
+      "state": {
+        "phase": "lay",
+        "name": "wink",
+        "count": 0,
+        "total": 3042,
+        "remaining": 3039,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "01-preview",
+      "state": {
+        "phase": "lay",
+        "name": "wink",
+        "count": 0,
+        "total": 3042,
+        "remaining": 3039,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "01-single",
+      "state": {
+        "phase": "lay",
+        "name": "wink",
+        "count": 1,
+        "total": 3042,
+        "remaining": 3038,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "02-stroke",
+      "state": {
+        "phase": "lay",
+        "name": "wink",
+        "count": 609,
+        "total": 3042,
+        "remaining": 2430,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "03-undo",
+      "state": {
+        "phase": "lay",
+        "name": "wink",
+        "count": 0,
+        "total": 3042,
+        "remaining": 3039,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "04-resume",
+      "state": {
+        "phase": "lay",
+        "name": "wink",
+        "count": 614,
+        "total": 3042,
+        "remaining": 2425,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "04-reopened",
+      "state": {
+        "phase": "lay",
+        "name": "wink",
+        "count": 614,
+        "total": 3042,
+        "remaining": 2425,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "05-fill",
+      "state": {
+        "phase": "lay",
+        "name": "wink",
+        "count": 2776,
+        "total": 3042,
+        "remaining": 263,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "06-detail",
+      "state": {
+        "phase": "detail",
+        "name": "wink",
+        "count": 3039,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0,
+        "peel": 0,
+        "dot": {
+          "x": 240.36059991728786,
+          "y": 553.2622706603411
+        },
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "07-ready",
+      "state": {
+        "phase": "ready",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "08-paper",
+      "state": {
+        "phase": "cover",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "09-iron",
+      "state": {
+        "phase": "iron",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "10-heated",
+      "state": {
+        "phase": "iron",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0.44700772848323667,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "11-idle",
+      "state": {
+        "phase": "iron",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0.44700772848323667,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "11-next-pass",
+      "state": {
+        "phase": "iron",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0.6696013449999353,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "11-undo-heat",
+      "state": {
+        "phase": "iron",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0.4470175034514446,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "11-heat-reopened",
+      "state": {
+        "phase": "iron",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0.4470175709994715,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "12-sweep-0",
+      "state": {
+        "phase": "cool",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "13-peel",
+      "state": {
+        "phase": "peel",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0.045,
+        "dot": null,
+        "handle": {
+          "x": 901.8612591672762,
+          "y": 875.6613472162362
+        },
+        "replay": false
+      }
+    },
+    {
+      "name": "14-half",
+      "state": {
+        "phase": "peel",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0.49041822658662043,
+        "dot": null,
+        "handle": {
+          "x": 498.0358863975852,
+          "y": 498.16393955591093
+        },
+        "replay": false
+      }
+    },
+    {
+      "name": "14-half-reopened",
+      "state": {
+        "phase": "peel",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0.49041822658662043,
+        "dot": null,
+        "handle": {
+          "x": 498.0358863975852,
+          "y": 498.16393955591093
+        },
+        "replay": false
+      }
+    },
+    {
+      "name": "15-finish",
+      "state": {
+        "phase": "finish",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0.907114183916901,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "16-done",
+      "state": {
+        "phase": "done",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 1,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "17-export",
+      "state": {
+        "phase": "done",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 1,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      },
+      "file": "昔涟-眨眼款-掌心拼豆.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "bytes": 6024837
+    },
+    {
+      "name": "18-done-reopened",
+      "state": {
+        "phase": "done",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 1,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "19-brief",
+      "state": {
+        "phase": "lay",
+        "name": "wink",
+        "count": 402,
+        "total": 3042,
+        "remaining": 2545,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": true
+      }
+    },
+    {
+      "name": "20-replay-detail",
+      "state": {
+        "phase": "detail",
+        "name": "wink",
+        "count": 3040,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0,
+        "peel": 0,
+        "dot": {
+          "x": 556.7694045287355,
+          "y": 432.0672332185093
+        },
+        "handle": null,
+        "replay": true
+      }
+    },
+    {
+      "name": "21-replay-iron",
+      "state": {
+        "phase": "iron",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 0.5620990599413368,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": true
+      }
+    },
+    {
+      "name": "22-replay-peel",
+      "state": {
+        "phase": "peel",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 0.31931249999945643,
+        "dot": null,
+        "handle": {
+          "x": 659.6487407167681,
+          "y": 649.240215748372
+        },
+        "replay": true
+      }
+    },
+    {
+      "name": "23-replayed",
+      "state": {
+        "phase": "done",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 1,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "24-replay-reopened",
+      "state": {
+        "phase": "done",
+        "name": "wink",
+        "count": 3042,
+        "total": 3042,
+        "remaining": 0,
+        "heat": 1,
+        "peel": 1,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    },
+    {
+      "name": "25-new-game",
+      "state": {
+        "phase": "lay",
+        "name": "wink",
+        "count": 0,
+        "total": 3042,
+        "remaining": 3039,
+        "heat": 0,
+        "peel": 0,
+        "dot": null,
+        "handle": null,
+        "replay": false
+      }
+    }
+  ],
+  "errors": [],
+  "external": []
+}

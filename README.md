@@ -1,3 +1,15 @@
+# 掌心拼豆 · 昔涟轻松版
+
+**[下载离线试玩](internal/palm-beads/dist/掌心拼豆-昔涟-轻松版-离线试玩.html)**　·　[27 秒有声实录](internal/preview/palm-beads.mp4)　·　[源码与复测](internal/palm-beads/README.md)　·　[项目交接](HANDOFF.md)
+
+打开试玩文件页，点 **Download raw file**，下载后双击 HTML。选双眼款或眨眼款，沿着底稿来回滑动，最后亲手点上眼睛和嘴角。移动熨斗把豆子熨成一片，再从右下角慢慢揭开纸。两张图纸可分别续玩，成品支持放大、制作回放和 PNG 导出。
+
+<img src="internal/preview/palm-beads-lay.png" width="23%" alt="滑动铺豆"> <img src="internal/preview/palm-beads-iron.png" width="23%" alt="纸下的豆子逐渐熔合"> <img src="internal/preview/palm-beads-peel.png" width="23%" alt="从右下角揭开纸"> <img src="internal/preview/palm-beads-done.png" width="23%" alt="取下双眼款成品">
+
+离线内部试玩。桌面鼠标和 Chrome 模拟触控已跑通，尚未在真机或抖音小站内验证。
+
+---
+
 ## [抖音小站正式版 0.0.3 与 B04 测试版](internal/coffee-douyin/README.md)
 
 2026-12-24 17:03 正式版已投稿，最终审核结果未核实。B04 仅供测试。

@@ -1,0 +1,4 @@
+dist/*.html -text -diff
+*.npy binary
+*.webp binary
+*.png binary
