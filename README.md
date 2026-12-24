@@ -1,3 +1,7 @@
+## [抖音小站正式版 0.0.3 与 B04 测试版](internal/coffee-douyin/README.md)
+
+2026-12-24 17:03 正式版已投稿，最终审核结果未核实。B04 仅供测试。
+
 # 角色拉花 V3.3 · 一笔一画
 
 **[下载离线试玩](internal/cappuccino-characters.html)**　·　[24 秒逐笔演示](internal/preview/coffee-v33.mp4)　·　[源码与复测](internal/coffee-v3/README.md)　·　[项目交接](HANDOFF.md)

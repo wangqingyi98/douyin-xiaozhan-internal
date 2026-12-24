@@ -2,19 +2,21 @@
 
 ## 12 月 24 日进展
 
-- 抖音小站独立测试草稿 B04 以小猫为默认图案，详情页有绿色 B04 标记。用户扫码后反馈正常。草稿未投稿、未发布。小站适配代码在本机 outputs/coffee-pour-b04，和仓库中的离线版分开存放。
+- [抖音小站正式版 0.0.3](internal/coffee-douyin/README.md) 于 17:03 由用户投稿，标题为「阿姨说要一杯卡布奇诺，没说要一杯芙宁娜啊！」。平台显示已投稿，最终审核结果未核实。后续小站开发以 release-003 为基准。
+
+- 抖音小站独立测试草稿 B04 以小猫为默认图案，详情页有绿色 B04 标记。用户扫码后反馈正常。草稿未投稿、未发布。[B04 源码](internal/coffee-douyin/test-b04) 已存档，和仓库中的离线版分开存放。
 - [在线拼豆](research/game-ideas.md#02清洁解压和修复) 只记录选题，暂不开发，玩法为候选建议。
 
 ## 离线版本 V3.3
 
-- 用户已认可逐笔手绘的效果，并同意同步到私有 GitHub。下一次开发从 [internal/coffee-v3](internal/coffee-v3/README.md) 开始。根目录 games/cappuccino 保留公开 V2。
+- 用户已认可逐笔手绘的效果，并同意同步到私有 GitHub。离线版开发从 [internal/coffee-v3](internal/coffee-v3/README.md) 开始。根目录 games/cappuccino 保留公开 V2。
 - [下载离线版](internal/cappuccino-characters.html)　·　[查看 24 秒操作实录](internal/preview/coffee-v33.mp4)。默认画芙宁娜。从金环画到菱形，抬手换笔。手绘模式出杯只保留实际画过的部分，原图仅供参考。支持关闭底稿、局部放大、中断续笔、跳过留白、四种工具、撤销重做、回放和本机最近一杯草稿。
 - 433 张头像来自此前用户提供的角色素材库。六张精选由单独的笔画文件定义，其余用 compile_score.py 从原有头像和旧版的定位数据生成。每张有 32 至 40 个步骤，共 15,578 笔。自动提线可能缺少局部细节，短笔在手抖时可能提前结束。原图索引与核验记录保持原样。
 - 已检查全部图片解码和全库路径，使用离线桌面 Chrome 对六个精选及三个普通角色逐笔出杯。对芙宁娜和米卡做了模拟触控与 PNG 对比。重开页面恢复草稿、暂停续画、跳过、自由补画和回放均已测试。浏览器禁用存储时只能在当前页面保留草稿。
 
 <img src="internal/preview/v33-start.png" width="30%" alt="首笔跟画"> <img src="internal/preview/v33-mid.png" width="30%" alt="角色逐笔成形"> <img src="internal/preview/v33-cup.png" width="30%" alt="芙宁娜出杯">
 
-- 用户要求先内部测试，不公开发布。此仓库为私有副本。公开仓库 [douyin-xiaozhan-lab](https://github.com/wangqingyi98/douyin-xiaozhan-lab) 截至这次交接仍保留在 8aee137。不要把内测内容当成公开发布授权。
+- 小站正式版由用户在抖音投稿。GitHub 仓库继续保持私有。公开仓库 [douyin-xiaozhan-lab](https://github.com/wangqingyi98/douyin-xiaozhan-lab) 截至这次交接仍保留在 8aee137。不要把内测内容当成公开发布授权。
 - 用户偏好直接实现、少反复确认。重视写实材质、真实手感、连贯动画、能马上打开的单文件和实测截图。此前希望用并行协作提速。
 
 ## 产品反馈与版本演变
