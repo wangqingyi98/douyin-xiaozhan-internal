@@ -1,3 +1,11 @@
+# 掌心拼豆 · 抖音小站内测 0.0.9
+
+**[小站工程](internal/palm-beads-douyin/test-009)**　·　[运行与验证](internal/palm-beads-douyin/README.md)　·　[最新交接](HANDOFF.md)
+
+81 张图纸和三种自由拼尺寸。修复进入图纸库时的无限等待，保留立体豆子、分阶段熨烫、揭纸和回放。仅更新测试草稿，待手机复测，未投稿。
+
+---
+
 # 掌心拼豆 · 昔涟轻松版
 
 **[下载离线试玩](internal/palm-beads/dist/掌心拼豆-昔涟-轻松版-离线试玩.html)**　·　[27 秒有声实录](internal/preview/palm-beads.mp4)　·　[源码与复测](internal/palm-beads/README.md)　·　[项目交接](HANDOFF.md)

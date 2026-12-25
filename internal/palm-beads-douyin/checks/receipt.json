@@ -1,0 +1,69 @@
+{
+  "version": "0.0.9",
+  "tested_sha256": "34b0a2a011898a349b3839ea3eaadb11a62e931be165e374969f13e36da9a89c",
+  "upload_sha256": "450bc6be8fe1760ded52dd9c03e230b0276db393245d3422d01342cabdd9bcb4",
+  "crc_verified": true,
+  "files": 59,
+  "identical_js": 19,
+  "identical_media": 36,
+  "metadata_only_differences": 2,
+  "status": "未投稿",
+  "processing": "处理成功",
+  "qr_verified": true,
+  "first_screen_accepted": true,
+  "tests": {
+    "charts": 81,
+    "startup_cases": 7,
+    "cloud_conflict_check": true,
+    "simulator": {
+      "iron": [
+        {
+          "device_pixel_ratio": 1,
+          "startup": "passed",
+          "stability": "passed",
+          "actions": "passed",
+          "round_trip": "passed"
+        },
+        {
+          "device_pixel_ratio": 2,
+          "startup": "passed",
+          "stability": "passed",
+          "actions": "passed",
+          "round_trip": "passed"
+        }
+      ],
+      "final": [
+        {
+          "device_pixel_ratio": 1,
+          "startup": "passed",
+          "stability": "passed",
+          "actions": "passed",
+          "round_trip": "passed"
+        },
+        {
+          "device_pixel_ratio": 2,
+          "startup": "passed",
+          "stability": "passed",
+          "actions": "passed",
+          "round_trip": "passed"
+        }
+      ],
+      "direct": [
+        {
+          "device_pixel_ratio": 1,
+          "startup": "passed",
+          "stability": "passed",
+          "actions": "not_covered",
+          "round_trip": "not_covered"
+        },
+        {
+          "device_pixel_ratio": 2,
+          "startup": "passed",
+          "stability": "passed",
+          "actions": "not_covered",
+          "round_trip": "not_covered"
+        }
+      ]
+    }
+  }
+}

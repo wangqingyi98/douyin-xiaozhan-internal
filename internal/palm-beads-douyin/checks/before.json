@@ -1,0 +1,51 @@
+[
+  {
+    "label": "old-normal",
+    "times": {
+      "ready": 225.39999997615814,
+      "gallery": 161.70000004768372
+    },
+    "scene": "detail",
+    "writes": 1,
+    "buttons": 22,
+    "held": [],
+    "warnings": []
+  },
+  {
+    "label": "old-cloud",
+    "times": {
+      "ready": 216.89999997615814
+    },
+    "scene": "",
+    "writes": 0,
+    "buttons": 0,
+    "held": [],
+    "warnings": []
+  },
+  {
+    "label": "old-glyph",
+    "times": {
+      "ready": 189.29999995231628
+    },
+    "scene": "",
+    "writes": 0,
+    "buttons": 0,
+    "held": [
+      "/detail/assets/glyph.png"
+    ],
+    "warnings": []
+  },
+  {
+    "label": "old-pack",
+    "times": {
+      "ready": 51.5
+    },
+    "scene": "",
+    "writes": 0,
+    "buttons": 0,
+    "held": [
+      "/scenes/detail.js"
+    ],
+    "warnings": []
+  }
+]

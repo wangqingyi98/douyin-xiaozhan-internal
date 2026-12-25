@@ -1,0 +1,152 @@
+{
+  "scope": "内部测试，仅含图纸来源，禁止将本包公开部署。",
+  "classic": "原图纸《昔涟-2》 @在我羽翼丰满时，实物参考 @fjw071018",
+  "portrait": "用户所附角色素材库-433.zip。截取角色特写，重绘剪影，104格取色。未引入006的图纸。",
+  "expression": "用户所附立绘，参照原版尺寸重新创作情绪和姿势。非官方表情包。",
+  "entries": [
+    {
+      "key": "h00",
+      "game": "星穹铁道",
+      "name": "昔涟",
+      "id": "160346",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/160346/5eee007a0dfed905de285d89e137c2f1_4676439374288781329.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "2e26b9f4f5c2c4c696574fa06e2e7ed665f815d8d8da513604f88868e372c057"
+    },
+    {
+      "key": "h01",
+      "game": "星穹铁道",
+      "name": "流萤",
+      "id": "123957",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/123957/8f37dbc91598d1eebdadca8e9d22a6f6_6237269238409818844.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "59de31403db163c34541cd666aa3170242c75a60dca026a7044568acb4edfbf0"
+    },
+    {
+      "key": "h02",
+      "game": "星穹铁道",
+      "name": "花火",
+      "id": "122124",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/122124/84bd682c90a39b3c6901849af41908ea_7056823722039367369.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "fc84a14ee860513322fc11c59df00ec81a28b5c567881433b25aa0171d357ea7"
+    },
+    {
+      "key": "h03",
+      "game": "星穹铁道",
+      "name": "三月七",
+      "id": "124841",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/124841/70f9cc3cb4d0c0deff2bdae077b389ff_1056449609531264267.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "bacec51db8b202c5feb05d22cb8cc5a48df2947982b236dcc1c98f2b1424e668"
+    },
+    {
+      "key": "h04",
+      "game": "星穹铁道",
+      "name": "白厄",
+      "id": "157029",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/157029/5a2d9757f4655bccc089d05e61804e27_7310391169525954032.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "9dfc5c28b7efd403875d4b41ebfcac676a92227a859e048dfa0313ed408be658"
+    },
+    {
+      "key": "h05",
+      "game": "星穹铁道",
+      "name": "知更鸟",
+      "id": "123309",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/123309/3f80dfa726771a7d4d20055b574476db_879451039983639304.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "599a4a5c23b6e2b2a73702b1d7fec75afc05434afdb6d192548efeca860a6482"
+    },
+    {
+      "key": "h06",
+      "game": "星穹铁道",
+      "name": "遐蝶",
+      "id": "155153",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/155153/5a1b2aadf803c47a60c908790245d72a_1317402231424096870.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "3f1b5a12da8fae99efbba00aaec09e9a54762fb7b65b8cb7e1bed75879c8a243"
+    },
+    {
+      "key": "h07",
+      "game": "星穹铁道",
+      "name": "星期日",
+      "id": "127020",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/127020/67b14db668381cfc99ae18a9448f29c8_649203999223816806.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "7dce59b0d9b75cf0c00723627cb4a9338803900fa95d34e3de1716167e2d41ac"
+    },
+    {
+      "key": "h08",
+      "game": "星穹铁道",
+      "name": "卡芙卡",
+      "id": "101871",
+      "official_image": "https://webstatic.hoyoverse.com/upload/op-public/2022/04/11/d9ab700ee0713acf78eb04d930f5c3fc_4622587084501383915.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "9ef85a1e5b670d9ea92e60cfebd8b9fa50a06dc8a8a7029c73da245ed038996b"
+    },
+    {
+      "key": "s00",
+      "name": "流萤",
+      "game": "星穹铁道",
+      "id": "123957",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/123957/8f37dbc91598d1eebdadca8e9d22a6f6_6237269238409818844.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "59de31403db163c34541cd666aa3170242c75a60dca026a7044568acb4edfbf0"
+    },
+    {
+      "key": "s01",
+      "name": "三月七",
+      "game": "星穹铁道",
+      "id": "101856",
+      "official_image": "https://webstatic.hoyoverse.com/upload/op-public/2023/01/20/5c8d609b828268900487a5bfa7d09216_750547321424347801.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "079626b25c23cedbdc2a0561c932771e8edd4f4edbff3bd7bb539ef9ffc7ea34"
+    },
+    {
+      "key": "s02",
+      "name": "花火",
+      "game": "星穹铁道",
+      "id": "122124",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/122124/84bd682c90a39b3c6901849af41908ea_7056823722039367369.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "fc84a14ee860513322fc11c59df00ec81a28b5c567881433b25aa0171d357ea7"
+    },
+    {
+      "key": "s03",
+      "name": "知更鸟",
+      "game": "星穹铁道",
+      "id": "123309",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/123309/3f80dfa726771a7d4d20055b574476db_879451039983639304.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "599a4a5c23b6e2b2a73702b1d7fec75afc05434afdb6d192548efeca860a6482"
+    },
+    {
+      "key": "s04",
+      "name": "藿藿",
+      "game": "星穹铁道",
+      "id": "113549",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/113549/750f02527721ee6d47d39d7f18d41490_3729511778385396642.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "7877be0b3a86c7bb03a722c8ea7d8ceec12af0c19d00604f4337bf9744947175"
+    },
+    {
+      "key": "s05",
+      "name": "白厄",
+      "game": "星穹铁道",
+      "id": "157029",
+      "official_image": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/157029/5a2d9757f4655bccc089d05e61804e27_7310391169525954032.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "9dfc5c28b7efd403875d4b41ebfcac676a92227a859e048dfa0313ed408be658"
+    },
+    {
+      "key": "s06",
+      "name": "卡芙卡",
+      "game": "星穹铁道",
+      "id": "101871",
+      "official_image": "https://webstatic.hoyoverse.com/upload/op-public/2022/04/11/d9ab700ee0713acf78eb04d930f5c3fc_4622587084501383915.png",
+      "source": "https://sg-public-api-static.hoyoverse.com/content_v2_user/app/113fe6d3b4514cdd/getContentList?iChanId=242&iPageSize=100&iPage=1&sLangKey=zh-cn",
+      "actual_sha256": "9ef85a1e5b670d9ea92e60cfebd8b9fa50a06dc8a8a7029c73da245ed038996b"
+    }
+  ]
+}

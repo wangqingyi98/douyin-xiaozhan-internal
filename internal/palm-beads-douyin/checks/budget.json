@@ -1,0 +1,55 @@
+{
+  "p8": {
+    "total": 12277988,
+    "parts": {
+      "candy": 1378642,
+      "craft": 2597678,
+      "detail": 2627964,
+      "dream": 1412565,
+      "first": 306597,
+      "inkset": 2070500,
+      "memo": 1875288
+    },
+    "mainFiles": [
+      "dy-build-meta.json",
+      "dy-web-chunks/index.js",
+      "dy-web-env.js",
+      "dy-web-game.js",
+      "dy-web-package-entries.js",
+      "game.js",
+      "game.json",
+      "linen.jpg",
+      "project.config.json",
+      "prompt.png",
+      "welcome.png"
+    ],
+    "testMainZip": 306827
+  },
+  "p9": {
+    "total": 12281945,
+    "parts": {
+      "candy": 1378642,
+      "craft": 2597678,
+      "detail": 1039668,
+      "dream": 1412565,
+      "first": 448203,
+      "inkset": 2070500,
+      "memo": 1875288,
+      "prints": 1450327
+    },
+    "mainFiles": [
+      "dy-build-meta.json",
+      "dy-web-chunks/index.js",
+      "dy-web-env.js",
+      "dy-web-game.js",
+      "dy-web-package-entries.js",
+      "game.js",
+      "game.json",
+      "linen.jpg",
+      "project.config.json",
+      "prompt.png",
+      "welcome.png"
+    ],
+    "testMainZip": 448636
+  }
+}

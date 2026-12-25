@@ -1,0 +1,120 @@
+[
+  {
+    "label": "new-glyph",
+    "times": {
+      "ready": 314.2000000476837,
+      "gallery": 39.60000002384186
+    },
+    "scene": "detail",
+    "writes": 0,
+    "buttons": 22,
+    "held": [
+      "/prints/assets/glyph.png"
+    ],
+    "free16": 256,
+    "heat": 0.4975839561522512,
+    "reenter": true,
+    "warnings": []
+  },
+  {
+    "label": "new-normal",
+    "times": {
+      "ready": 343.7999999523163,
+      "gallery": 46.10000002384186
+    },
+    "scene": "detail",
+    "writes": 0,
+    "buttons": 22,
+    "held": [],
+    "free16": 256,
+    "heat": 0.4975839561522512,
+    "reenter": true,
+    "warnings": []
+  },
+  {
+    "label": "new-cloud",
+    "times": {
+      "ready": 308.90000009536743,
+      "gallery": 37.59999990463257
+    },
+    "scene": "detail",
+    "writes": 0,
+    "buttons": 22,
+    "held": [],
+    "free16": 256,
+    "heat": 0.4975839561522512,
+    "reenter": true,
+    "warnings": []
+  },
+  {
+    "label": "new-offline",
+    "times": {
+      "ready": 289.5,
+      "gallery": 40.39999997615814
+    },
+    "scene": "detail",
+    "writes": 0,
+    "buttons": 22,
+    "held": [
+      "/scenes/prints.js",
+      "/scenes/kit.js",
+      "/scenes/dream.js"
+    ],
+    "free16": 256,
+    "heat": 0.4975839561522512,
+    "reenter": true,
+    "warnings": []
+  },
+  {
+    "label": "new-pack",
+    "times": {
+      "ready": 231.39999997615814,
+      "gallery": 42.5
+    },
+    "scene": "detail",
+    "writes": 0,
+    "buttons": 22,
+    "held": [
+      "/scenes/prints.js",
+      "/scenes/kit.js"
+    ],
+    "free16": 256,
+    "heat": 0.4975839561522512,
+    "reenter": true,
+    "warnings": []
+  },
+  {
+    "label": "new-offline-direct",
+    "times": {
+      "ready": 235.39999997615814,
+      "gallery": 41.10000002384186
+    },
+    "scene": "detail",
+    "writes": 0,
+    "buttons": 22,
+    "held": [
+      "/scenes/prints.js",
+      "/scenes/kit.js",
+      "/scenes/dream.js"
+    ],
+    "free16": 256,
+    "heat": 0.4975839561522512,
+    "reenter": true,
+    "warnings": []
+  },
+  {
+    "label": "new-normal-direct",
+    "times": {
+      "ready": 105.70000004768372,
+      "gallery": 37.90000009536743
+    },
+    "scene": "detail",
+    "writes": 0,
+    "buttons": 22,
+    "held": [],
+    "free16": 256,
+    "heat": 0.4975839561522512,
+    "reenter": true,
+    "warnings": []
+  }
+]

@@ -1,0 +1,246 @@
+[
+  {
+    "tag": "p9",
+    "rateMbps": 12,
+    "delayMs": 1600,
+    "bytes": 448636,
+    "transfer": 388,
+    "extracted": 409,
+    "interactive": 433,
+    "clothVisible": false,
+    "events": [
+      [
+        "welcome.png",
+        421
+      ],
+      [
+        "prompt.png",
+        421
+      ]
+    ],
+    "click": "enter-detail",
+    "clothReturned": true
+  },
+  {
+    "tag": "p8",
+    "rateMbps": 12,
+    "delayMs": 1600,
+    "bytes": 306827,
+    "transfer": 290,
+    "extracted": 304,
+    "interactive": 318,
+    "clothVisible": false,
+    "events": [
+      [
+        "welcome.png",
+        311
+      ],
+      [
+        "prompt.png",
+        311
+      ]
+    ],
+    "click": "enter-detail",
+    "clothReturned": true
+  },
+  {
+    "tag": "p8",
+    "rateMbps": 4,
+    "delayMs": 0,
+    "bytes": 306827,
+    "transfer": 701,
+    "extracted": 713,
+    "interactive": 738,
+    "clothVisible": true,
+    "events": [
+      [
+        "welcome.png",
+        724
+      ],
+      [
+        "linen.jpg",
+        724
+      ],
+      [
+        "prompt.png",
+        724
+      ]
+    ],
+    "click": "enter-detail"
+  },
+  {
+    "tag": "p9",
+    "rateMbps": 4,
+    "delayMs": 0,
+    "bytes": 448636,
+    "transfer": 984,
+    "extracted": 998,
+    "interactive": 1022,
+    "clothVisible": true,
+    "events": [
+      [
+        "welcome.png",
+        1008
+      ],
+      [
+        "linen.jpg",
+        1008
+      ],
+      [
+        "prompt.png",
+        1008
+      ]
+    ],
+    "click": "enter-detail"
+  },
+  {
+    "tag": "p9",
+    "rateMbps": 4,
+    "delayMs": 0,
+    "bytes": 448636,
+    "transfer": 993,
+    "extracted": 1009,
+    "interactive": 1032,
+    "clothVisible": true,
+    "events": [
+      [
+        "welcome.png",
+        1018
+      ],
+      [
+        "linen.jpg",
+        1019
+      ],
+      [
+        "prompt.png",
+        1019
+      ]
+    ],
+    "click": "enter-detail"
+  },
+  {
+    "tag": "p8",
+    "rateMbps": 4,
+    "delayMs": 0,
+    "bytes": 306827,
+    "transfer": 710,
+    "extracted": 723,
+    "interactive": 746,
+    "clothVisible": true,
+    "events": [
+      [
+        "welcome.png",
+        732
+      ],
+      [
+        "linen.jpg",
+        732
+      ],
+      [
+        "prompt.png",
+        732
+      ]
+    ],
+    "click": "enter-detail"
+  },
+  {
+    "tag": "p8",
+    "rateMbps": 4,
+    "delayMs": 0,
+    "bytes": 306827,
+    "transfer": 715,
+    "extracted": 729,
+    "interactive": 752,
+    "clothVisible": true,
+    "events": [
+      [
+        "welcome.png",
+        737
+      ],
+      [
+        "linen.jpg",
+        737
+      ],
+      [
+        "prompt.png",
+        738
+      ]
+    ],
+    "click": "enter-detail"
+  },
+  {
+    "tag": "p9",
+    "rateMbps": 4,
+    "delayMs": 0,
+    "bytes": 448636,
+    "transfer": 995,
+    "extracted": 1010,
+    "interactive": 1032,
+    "clothVisible": true,
+    "events": [
+      [
+        "welcome.png",
+        1024
+      ],
+      [
+        "linen.jpg",
+        1024
+      ],
+      [
+        "prompt.png",
+        1024
+      ]
+    ],
+    "click": "enter-detail"
+  },
+  {
+    "tag": "p8",
+    "rateMbps": 12,
+    "delayMs": 0,
+    "bytes": 306827,
+    "transfer": 304,
+    "extracted": 322,
+    "interactive": 400,
+    "clothVisible": true,
+    "events": [
+      [
+        "welcome.png",
+        389
+      ],
+      [
+        "linen.jpg",
+        389
+      ],
+      [
+        "prompt.png",
+        389
+      ]
+    ],
+    "click": "enter-detail"
+  },
+  {
+    "tag": "p9",
+    "rateMbps": 12,
+    "delayMs": 0,
+    "bytes": 448636,
+    "transfer": 385,
+    "extracted": 400,
+    "interactive": 422,
+    "clothVisible": true,
+    "events": [
+      [
+        "linen.jpg",
+        409
+      ],
+      [
+        "prompt.png",
+        409
+      ],
+      [
+        "welcome.png",
+        409
+      ]
+    ],
+    "click": "enter-detail"
+  }
+]

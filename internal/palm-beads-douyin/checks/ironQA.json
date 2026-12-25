@@ -1,0 +1,85 @@
+{
+  "previous": {
+    "name": "p00",
+    "phase": "iron",
+    "rows": 1,
+    "count": 3678,
+    "heat": 0.506008501258837,
+    "rendered": 1978,
+    "heated": 1978,
+    "full": 1744,
+    "vib": 2,
+    "at": 848
+  },
+  "loaded": {
+    "name": "p00",
+    "phase": "iron",
+    "rows": 1,
+    "count": 3678,
+    "heat": 0.5059655183443689,
+    "rendered": 1975,
+    "heated": 1975,
+    "full": 1744,
+    "vib": 0,
+    "at": 848
+  },
+  "second": {
+    "name": "p00",
+    "phase": "iron",
+    "rows": 2,
+    "count": 3678,
+    "heat": 0.8554425359050634,
+    "rendered": 3212,
+    "heated": 3212,
+    "full": 3079,
+    "vib": 1,
+    "at": 848
+  },
+  "undo": {
+    "name": "p00",
+    "phase": "iron",
+    "rows": 1,
+    "count": 3678,
+    "heat": 0.5060042320853081,
+    "rendered": 1979,
+    "heated": 1979,
+    "full": 1744,
+    "vib": 1,
+    "at": 848
+  },
+  "empty": {
+    "name": "p00",
+    "phase": "iron",
+    "rows": 0,
+    "count": 3678,
+    "heat": 0,
+    "rendered": 0,
+    "heated": 0,
+    "full": 0,
+    "vib": 1,
+    "at": 259
+  },
+  "cancelled": {
+    "name": "p00",
+    "phase": "iron",
+    "rows": 3,
+    "count": 3678,
+    "heat": 0.8895277629674672,
+    "rendered": 3328,
+    "heated": 3328,
+    "full": 3207,
+    "vib": 2,
+    "at": 277
+  },
+  "spots": {
+    "n": 10,
+    "phase": "peel",
+    "heat": 1
+  },
+  "replay": {
+    "press": 71,
+    "phase": "done",
+    "extra": 0,
+    "visible": true
+  }
+}

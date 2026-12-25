@@ -1,0 +1,35 @@
+[
+  {
+    "choice": "保留上次",
+    "old": 9,
+    "after": 9,
+    "oldKeptWhilePending": true
+  },
+  {
+    "choice": "保留这次",
+    "old": 9,
+    "after": 256,
+    "oldKeptWhilePending": true
+  },
+  {
+    "pg": 3,
+    "restoredMute": true,
+    "noWrite": true
+  },
+  {
+    "basic": [
+      1280,
+      256
+    ],
+    "high": [
+      2560,
+      256
+    ]
+  },
+  {
+    "name": "free16",
+    "phase": "edit",
+    "count": 0,
+    "modal": ""
+  }
+]
