@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; connect-src 'none'">
+<title>毛球澡堂 · 离线试玩</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Ccircle cx='30' cy='30' r='30' fill='%23fff5df'/%3E%3Cg fill='%23ee8b38'%3E%3Cellipse cx='30' cy='38' rx='14' ry='11'/%3E%3Cellipse cx='22' cy='17' rx='5' ry='7'/%3E%3Cellipse cx='38' cy='17' rx='5' ry='7'/%3E%3Cellipse cx='11' cy='26' rx='4' ry='6'/%3E%3Cellipse cx='49' cy='26' rx='4' ry='6'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;background:#c9e7d8;--bg:none}
+*{box-sizing:border-box;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+body{margin:0;height:100vh;height:100dvh;overflow:hidden;overscroll-behavior:none;touch-action:none;font-family:system-ui,"Microsoft YaHei",sans-serif}
+#room{position:absolute;inset:0;overflow:hidden;display:flex;justify-content:center;align-items:center;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#room:before{content:"";position:absolute;inset:-8%;background:var(--bg) center 51%/cover;filter:blur(36px) saturate(.77);opacity:.64;pointer-events:none}
+#room:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#fffae340 15%,#4d817124 100%);pointer-events:none}
+#play{position:relative;isolation:isolate;z-index:1;overflow:hidden;box-shadow:0 25px 85px #18584736,0 0 0 1px #fff9;background:#d6ebcd;touch-action:none}
+#field{display:block;width:100%;height:100%;touch-action:none;outline:none;cursor:grab}
+#field:active{cursor:grabbing}
+#field:focus-visible{outline:3px solid white;outline-offset:-5px}
+button{position:absolute;display:block;padding:0;outline:0;box-shadow:none;color:transparent;cursor:pointer;border:0;background:none;touch-action:manipulation}
+button:focus-visible{outline:2px solid #13614e;outline-offset:1px;border-radius:25px;background:#ffffff20}
+button:hover{background:#ffffff13;border-radius:28px}
+button:active{background:#70462715;border-radius:28px}
+[hidden]{display:none!important}
+#load{position:absolute;inset:0;background:linear-gradient(145deg,#fff5cf,#a9e4d3);display:grid;place-items:center;font-weight:800;font-size:20px;color:#395c51;text-align:center}
+#status{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+</style>
+</head>
+<body>
+<main id="room"><div id="play">
+<canvas id="field" tabindex="0" role="application" aria-label="毛球澡堂。按住并来回滑动洗小动物，或用方向键和空格操作。"></canvas>
+<button id="sound" aria-label="关闭声音" hidden></button>
+<button id="album" aria-label="打开毛球图鉴" hidden></button>
+<button id="again" aria-label="再洗一只" hidden></button>
+<button id="photo" aria-label="拍张照，保存到本机" hidden></button>
+<button id="closeBook" aria-label="关闭图鉴" hidden></button>
+<button id="backBook" aria-label="返回图鉴" hidden></button>
+<button id="albumPhoto" aria-label="保存这张照片" hidden></button>
+<button id="prevPage" aria-label="图鉴上一页" hidden></button>
+<button id="nextPage" aria-label="图鉴下一页" hidden></button>
+<div id="load">正在放洗澡水…</div>
+<div id="status" aria-live="polite"></div>
+</div></main>
+<script>
+/* LICENSE: Original local game. All art and sounds embedded here, no external requests. */
+const DATA=__BATH_DATA__;
+/*__BATH_SOURCE__*/
+</script>
+</body>
+</html>
+

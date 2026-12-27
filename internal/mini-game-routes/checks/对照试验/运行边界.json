@@ -1,0 +1,66 @@
+{
+  "sha": "09ab4ff94002fa61f03a463a2f9873b3f0f7b825d06f3b298fd876fbfc49b37f",
+  "imagesOnly": {
+    "all": {
+      "count": 92,
+      "rawBytes": 8369521,
+      "oneRGBAcopy": 132007508
+    },
+    "first": {
+      "count": 5,
+      "rawBytes": 2172866,
+      "oneRGBAcopy": 14997508
+    }
+  },
+  "cases": {
+    "ordinary": {
+      "ready": true,
+      "requestedImages": 5,
+      "console": [],
+      "storage": true,
+      "webaudio": {
+        "active": true,
+        "peak": 0.19505953788757324
+      }
+    },
+    "noImageDecode": {
+      "ready": true,
+      "requestedImages": 5,
+      "console": [],
+      "storage": true
+    },
+    "noRoundRect": {
+      "ready": true,
+      "requestedImages": 5,
+      "console": [],
+      "storage": true
+    },
+    "noLocalStorage": {
+      "ready": true,
+      "requestedImages": 5,
+      "console": [],
+      "storage": false
+    },
+    "missingLastEar": {
+      "ready": true,
+      "requestedImages": 5,
+      "console": [],
+      "storage": true
+    }
+  },
+  "recording": {
+    "width": 840,
+    "height": 1600,
+    "duration": 21.216666666666665,
+    "fps": 60,
+    "chapters": {
+      "mud": 0.017,
+      "soap": 4.233,
+      "rinse": 8.65,
+      "dry": 12.233,
+      "burst": 16.683,
+      "done": 18.233
+    },
+    "game_sha256": "84bc3678905097956b978a5d5bd65ebc84aba62b82015a222521950752da62ec"
+  }
+}

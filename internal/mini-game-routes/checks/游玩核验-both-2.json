@@ -1,0 +1,42 @@
+{
+  "sha": "26d5ab13c85d24840c97066f6c41e06994b31834eb16b982b863948225d644a1",
+  "prefix": "https://test.invalid/toy/bath-lab/",
+  "networkMode": "offline / zip entries fulfilled locally",
+  "runs": {
+    "phone": {
+      "passAll": true,
+      "rounds": 2,
+      "guests": [
+        0,
+        25
+      ],
+      "reviewed": [
+        0,
+        25
+      ],
+      "photos": 2,
+      "stages": 8,
+      "externals": [],
+      "errors": [],
+      "served": 94
+    },
+    "desktop": {
+      "passAll": true,
+      "rounds": 2,
+      "guests": [
+        0,
+        26
+      ],
+      "reviewed": [
+        0,
+        26
+      ],
+      "photos": 2,
+      "stages": 8,
+      "externals": [],
+      "errors": [],
+      "served": 94
+    }
+  },
+  "chrome": "159.0.8154.113"
+}

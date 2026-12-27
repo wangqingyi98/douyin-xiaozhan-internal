@@ -1,3 +1,11 @@
+# 小游戏跨平台调研 · 毛球澡堂
+
+**[查看报告与复测说明](internal/mini-game-routes/README.md)**　·　[离线报告](internal/mini-game-routes/dist/小游戏多平台发布调研-20261227.html)　·　[按需加载网页包](internal/mini-game-routes/dist/毛球澡堂-按需加载验证包.zip)　·　[21 秒实录](internal/preview/fluff-bath.mp4)　·　[网页源码](internal/fluff-bath/README.md)
+
+2026-12-27 · 比较 B 站 Toy、小红书小工具、知乎 AI Works、微信小游戏和抖音兴趣卡。首局需要加载的图片由 92 张降到 5 张，模拟触屏跑完 30 只动物和 120 个操作阶段。两份 ZIP 供内部验证，尚未在新平台投稿或完成真机验收。
+
+---
+
 # 掌心拼豆 · 抖音小站内测 0.0.9
 
 **[小站工程](internal/palm-beads-douyin/test-009)**　·　[运行与验证](internal/palm-beads-douyin/README.md)　·　[最新交接](HANDOFF.md)

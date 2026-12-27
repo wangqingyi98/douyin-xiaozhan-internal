@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="referrer" content="no-referrer">
+<title>小游戏还能发到哪里？｜四款作品与五个入口</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:16px}body{margin:0;color:#20372e;background:#f6f6ee;font-family:system-ui,"Microsoft YaHei","PingFang SC",sans-serif;font-size:16px;line-height:1.73}
+main,nav,header{width:min(1040px,92%);margin:auto}
+header,nav,.between{display:flex;align-items:center;justify-content:space-between;gap:13px;flex-wrap:wrap}header{font-size:14px;padding:22px 0;border-bottom:1px solid #cfd9cc}header b{display:flex;gap:9px;align-items:center}
+header i{background:#186149;color:white;font-size:18px;display:inline-grid;place-items:center;border-radius:8px;width:31px;height:31px;font-style:normal}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}h1,h2,h3,h4{line-height:1.32;text-wrap:balance}h1{letter-spacing:-1px;font-size:clamp(32px,4.1vw,48px);margin:14px 0 20px}h2{font-size:clamp(23px,3vw,30px);margin:0 0 19px}h3{font-size:20px;margin-bottom:8px}h4{font-size:16px}p+p{margin-top:8px}
+a{color:#006447;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:#974828}a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #cb6322;outline-offset:4px}b,strong{color:#133f32}
+.intro{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(300px,.87fr);gap:38px;align-items:center;padding:32px 0}
+.lede{font-size:18px;max-width:31em}.eyebrow{font-size:14px;color:#96511b;font-weight:700;letter-spacing:.05em}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:13px;max-width:376px;justify-self:center}.pics img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 8px 24px #2f3a271d}.pics figcaption{text-align:center;font-size:13px;color:#4d655b;margin-top:9px}
+.cta,button{display:inline-block;border-radius:8px;padding:9px 16px;background:#125e49;color:#fff;text-decoration:none;font-weight:650;font-size:15px;border:none;cursor:pointer;font-family:inherit;line-height:1.6}.cta:hover,button:hover{background:#0c4738;color:white}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:22px}.note,small,.meta{font-size:14px;color:#52695f} .note{margin-top:16px}
+nav{justify-content:flex-start;padding:13px 0;border-block:1px solid #cfd9cc;column-gap:30px;row-gap:5px;font-size:15px;font-weight:640}nav a{text-decoration:none}
+section{padding:35px 0;border-bottom:1px solid #cfd9cc}.route{display:grid;grid-template-columns:200px 1fr;gap:23px;padding:19px 0;border-bottom:1px solid #dce2d6}.route:last-of-type{border-bottom:none}.route h3{margin:2px 0 8px}.badge{display:inline-block;font-size:13px;background:#dfece0;border-radius:7px;padding:3px 9px;color:#185442;font-weight:660}.tag{color:#915019;background:#fae8cc}
+.refs{display:flex;flex-wrap:wrap;column-gap:17px;row-gap:5px;font-size:14px;margin-top:9px}.aside{background:#e7ecdf;border-radius:14px;padding:18px 21px;margin-top:16px}
+.panel{background:#fffefa;border:1px solid #d8ddcf;border-radius:18px;padding:23px}.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:0 0 23px;border-bottom:1px solid #d8dfd4;margin:4px 0 19px}.numbers small{display:block}.numbers strong{font-size:clamp(26px,3.8vw,37px);color:#155e49;line-height:1.4;font-variant-numeric:tabular-nums}.numbers span{font-size:.55em}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}.chart div{display:grid;grid-template-columns:70px 1fr 75px;gap:12px;align-items:center;padding:5px 0;font-size:14px}.chart i{display:block;background:#e5e8de;border-radius:5px;overflow:hidden;height:13px}.chart i:before{display:block;content:'';height:100%;width:var(--value);background:var(--ink,#187357)}.chart b{text-align:right}.chart p{font-size:14px;color:#536456;margin-top:8px}details{margin-top:17px}summary{font-weight:650;color:#185743;cursor:pointer;margin:4px 0 11px}ul,ol{padding-left:1.38em}li+li{margin-top:7px}
+table{border-collapse:collapse;font-size:15px;width:100%;margin:12px 0}td,th{border-bottom:1px solid #d3dbcf;text-align:left;vertical-align:top;padding:14px 10px}th{background:#e9eee3}td:nth-child(2),td:nth-child(3),th:nth-child(2),th:nth-child(3){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td:first-child{font-weight:680;min-width:139px}td:last-child{padding-left:21px}
+.snippet{margin:14px 0 3px;border-radius:13px;background:#fffdf8;border:1px solid #d9dccc;padding:17px 20px}.snippet button{font-size:13px;padding:6px 11px}.snippet p{margin-top:10px;white-space:pre-wrap}
+footer{padding:28px 0 44px;font-size:13px;color:#576e63}code{font-size:.91em;overflow-wrap:anywhere}time{color:#52695f}
+@media(max-width:790px){.intro{grid-template-columns:1fr;gap:23px}.pics{width:min(340px,95%)}.split{grid-template-columns:1fr;gap:20px}.route{grid-template-columns:1fr;gap:11px}.route>div:first-child{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.route h3{margin:0}.panel{padding:18px}.numbers{gap:9px}.numbers strong{font-size:24px}.numbers small{font-size:13px}.lede{font-size:17px}nav{column-gap:16px}th,td{padding:11px 5px}header{padding:15px 0}.actions{margin-top:16px}table,tbody,tr,td{display:block}thead{display:none}tr{padding:12px 0;border-bottom:1px solid #d3dbcf}td,td:last-child{border:0;padding:3px 0}td:nth-child(2),td:nth-child(3){display:inline-block;font-size:14px;color:#53655e;margin-right:12px}td[data-k]:before{content:attr(data-k);padding-right:5px}td:first-child{font-size:17px}}
+@media(max-width:460px){.numbers{grid-template-columns:1fr}.numbers>div{display:flex;justify-content:space-between;align-items:center}.numbers small{font-size:14px}.panel{padding:15px}header{font-size:13px}body{font-size:15px}.chart div{grid-template-columns:60px 1fr 68px;gap:7px}h1{font-size:30px}section{padding:26px 0}.cta{font-size:14px}.snippet{padding:15px}}
+@media print{body{background:white;font-size:10.5pt}header,main,nav{width:100%}.intro{grid-template-columns:1.5fr 1fr}.pics{max-width:255px}.route,.panel,.snippet,tr{break-inside:avoid}button,nav{display:none}section{padding:18px 0}a{color:#195542}}
+</style></head>
+<body><header id="top"><b><i aria-hidden="true">↗</i>小游戏发行研究</b><time datetime="2026-12-27">2026 年 12 月 27 日</time></header>
+<main>
+<div class="intro"><div><div class="eyebrow">4 款现有作品　/　5 个国内入口</div>
+<h1>先让《毛球澡堂》<br>走出抖音。</h1>
+<p class="lede">先申请 B 站 Toy，同时确认小红书「小工具」入口。哪边先有权限，就先在哪边试。第一轮都让玩家洗同一只橘猫，看看洗完之后有多少人愿意接着洗。</p>
+<div class="actions"><a class="cta" href="https://www.bilibili.com/toy/intro">B 站 Toy 申请入口 ↗</a><a href="https://creator.xiaohongshu.com/new/red-app">查看小红书小工具 ↗</a></div>
+<p class="note">已做本地网页包实验。没有登录新账号、申请权限、上传或发布。游戏截图来自本次模拟测试。</p>
+</div>
+<div class="pics"><figure><img src="@@BEFORE@@" alt="冲泥之前，带着绿芽的泥团泡在水里" width="390" height="844"><figcaption>第一眼 · 猜猜是谁</figcaption></figure><figure><img src="@@AFTER@@" alt="毛球吹干后露出小橘猫麦芽" width="390" height="844"><figcaption>洗完 · 橘猫麦芽</figcaption></figure></div>
+</div></main>
+<nav aria-label="本页目录"><a href="#routes">五个入口</a><a href="#check">实测结果</a><a href="#catalog">四款游戏</a><a href="#plan">首发实验</a><a href="#draft">文案草稿</a></nav>
+<main>
+
+<section id="routes"><h2>先找新增用户，再看是否值得移植</h2>
+<p>以下顺序按能否接触抖音以外的玩家、能否复用现有网页代码、有没有可验证的分发入口来排。账号已开通哪种权限，会直接改变先后次序。</p>
+<div class="route"><div><h3>01　B 站 Toy</h3><span class="badge">第一选择　·　改动较少</span></div>
+<div><p><b>用一条 21 秒的现成实录，把看完的人带进游戏。</b> 先申请发布权限。获得权限后，按游戏分类提交，先用「链接访问」验证手机端，再改为公开，绑定本人发布的视频。公开 Toy 可进广场，玩家也可以从视频下方进入。</p>
+<p>千粉和 UP 主权益等级 4 级是官号联合投稿的要求。普通 Toy 权限另行申请，能否获批要看账号。官方 FAQ 写明游戏分类会限制未成年用户游玩，评估受众时要考虑这一点。</p>
+<p>普通包上限 50 MB，解压后的入口上限 1 MB。首版验证触控、图鉴与保存图片，跨设备同步再评估云存档。Toy 本身没有直接收益，不能靠第三方广告变现，也不要求独家。已有作品仍要核对原平台约定。</p>
+<div class="refs"><a href="https://www.bilibili.com/toy/intro">申请入口</a><a href="https://www.bilibili.com/toy/publish">发布工作台</a><a href="https://www.bilibili.com/opus/1241171666570051585">官方 FAQ</a><a href="https://github.com/bilibili/toy/blob/main/skills/toy/references/content-checklist.md">包体检查</a><a href="https://github.com/bilibili/toy">数据能力</a></div></div></div>
+<div class="route"><div><h3>02　小红书小工具</h3><span class="badge">同步核对权限　·　改动适中</span></div>
+<div><p><b>第一篇笔记让大家猜泥团，第二篇让大家晒洗出来的小动物。</b> 创作服务平台的 Builder Hub 里查看「小工具」。官方把短局小游戏列为离线网页示例，审核后可通过笔记挂载。创作者协议要求年满 18 周岁且具有完全民事行为能力，平台可审核资格。此次打开创服跳到登录页，账号权限尚未核实。</p>
+<p>走你给的创服入口。另一个「小程序开放平台」的独立小游戏文档，12 月 4 日仍标注暂不支持接入。两条路径的接入规则不同。</p>
+<p>按当前上传页工具检查。CLI 公布的上限为压缩 10 MiB、解压 30 MiB、2,000 个条目。还要把图鉴改存到容器，照片调用相册接口，调整顶部按钮和滑动手势。客户端 9.53.3 及以上有赞赏接口，还要看具体作品的开关，不能据此估计收入。</p>
+<div class="refs"><a href="https://creator.xiaohongshu.com/new/red-app">创服入口</a><a href="https://miniapp-sandbox.xiaohongshu.com/minitool/guide/">小工具指南</a><a href="https://agree.xiaohongshu.com/h5/terms/ZXXY20260630004/-1">创作者协议</a><a href="https://miniapp-sandbox.xiaohongshu.com/minitool/guide/docs/h5-zip">打包规则</a><a href="https://miniapp-sandbox.xiaohongshu.com/minitool/doc">存档与相册</a><a href="https://miniapp-sandbox.xiaohongshu.com/minitool/guide/docs/fullscreen-experience">全屏笔记</a><a href="https://fe-video-qc.xhscdn.com/fe-platform-file/104101b8322bpulog7u06f48k3g2740000000016rhrpc6">挂载说明</a><a href="https://miniapp-sandbox.xiaohongshu.com/minitool/guide/docs/platform-api-reward">赞赏</a><a href="https://miniapp.xiaohongshu.com/doc/DC102989">独立小游戏现状</a></div></div></div>
+<div class="route"><div><h3>03　知乎 AI Works</h3><span class="badge">适合带问题的项目</span></div>
+<div><p><b>用篮球加点解释一个有争议的问题。</b> 例如「同样 10 点，优先加防守和优先加速度，哪种更能防住突破？」保留两台机甲，用相同难度和赛制展示结果，说明胜率只代表游戏设定。项目页配一篇实测过程，适合收集玩家对数值平衡的反馈。</p>
+<p>已有网页游戏项目案例。技术合作方披露一键部署要识别工程结构、构建方式与入口，能预览并在审核后提供体验链接。创建页这次要求登录，接收哪些压缩包、体积和当前账号权限待核实。</p>
+<div class="refs"><a href="https://www.zhihu.com/project/create?step=1">创建入口</a><a href="https://www.zhihu.com/project/detail/90576">游戏项目案例</a><a href="https://cloudbase.cloud.tencent.com/blog/2026/11/17/zhihu-ai-works-cloudbase">腾讯云部署说明</a><a href="https://tech.cnr.cn/techgd/20260904/t20260904_527804663.shtml">功能报道</a></div></div></div>
+<div class="route"><div><h3>04　微信小游戏</h3><span class="badge tag">有复玩证据再移植</span></div>
+<div><p><b>适合能让玩家连续回来收集的版本。</b> 微信官方示例使用 <code>game.js</code>、<code>game.json</code> 和适配器。当前网页依赖 HTML 按钮、浏览器存储和图片下载，要保留 Canvas 绘制、清洗和收集逻辑，另接界面、触控、声音、生命周期与存档。</p>
+<p>本次浏览器安全策略限制了注册页和开发文档的访问。技术判断依据是微信官方公开代码。个人能否以当前主体和类目发布、备案及其他资质、包体与商业化条件均须在后台核对。当前不据此承诺上线或估算费用。</p>
+<div class="refs"><a href="https://mp.weixin.qq.com/wxopen/waregister?action=step1">用户提供的注册入口</a><a href="https://github.com/wechat-miniprogram/miniprogram-game-quickstart">微信官方小游戏示例</a><a href="https://github.com/wechat-miniprogram/minigame-demo">组件与 API</a></div></div></div>
+<div class="route"><div><h3>补充　抖音兴趣卡</h3><span class="badge tag">同一平台的玩法试验</span></div>
+<div><p><b>「抢三球，2 比 2，对手压低重心。你堵突破、贴外线，还是顶背打？」</b> 卡面点一下立即揭晓，落地页再分配 10 点重打一球。用同一套机甲设定测试哪种选择最吸引人。</p>
+<p>首登需实名账号走抖音创作者中心的 AI 工坊。卡面和落地页都要有，持续滑动等操作放在落地页。能增加抖音内的发现机会，仍然依赖同一个平台。官方产品介绍所述收益尚在内测。</p>
+<div class="refs"><a href="https://developer.open-douyin.com/interest-cards">开放平台</a><a href="https://developer.open-douyin.com/forum/share/post/6b0ceac84a08e2f447d2a5f0">官方产品介绍</a></div></div></div>
+<aside class="aside"><b>如果两个创作入口都在等权限</b><p>也可把网页包用于海外小范围验证。itch.io 支持 HTML5 和相对路径 ZIP，可先用草稿预览。先测网络可达性、手机嵌入和英文引导。海外分发是备选项，不能据此推算国内流量。</p><div class="refs"><a href="https://itch.io/docs/creators/html5">itch.io 网页游戏规则</a><a href="https://itch.io/docs/creators/access-control">可见性选项</a></div></aside>
+</section>
+<section id="check"><h2>《毛球澡堂》网页包实测</h2>
+<div class="panel">
+<div class="numbers"><div><small>压缩后的网页包</small><strong>@@ZIP@@ <span>MiB</span></strong></div><div><small>解压后的入口</small><strong>@@HTML@@ <span>字节</span></strong></div><div><small>触屏模拟已收集</small><strong>30 <span>/ 30 只</span></strong></div></div>
+<div class="split"><div class="chart"><h3>第一局只等 5 张图</h3>
+<div>原始拆包<i style="--value:100%;--ink:#b17640"></i><b>92 张</b></div><div>按需加载<i style="--value:5.435%"></i><b>5 张</b></div>
+<p>背景、泥团、橘猫的两张毛发图和耳朵先到齐就开局，其他角色等换宠或翻图鉴时再读。整包仍有全部 92 张原图。</p>
+</div><div><h3>第 30 只缺图，第一只也能洗</h3><p>故意让最后一只动物的耳朵图加载失败，原始拆包进不了第一局，按需加载版可进。模拟没有图片解码接口或圆角绘制接口时，新版也能打开。缺失的那只动物仍需要完整素材。</p></div></div>
+<details><summary>展开本地核验的范围和复查方法</summary>
+<ul><li>从《毛球澡堂》源码重建单文件，与当前离线试玩版逐字比对。首个网页包只改变资源组织，第二个实验包增加按需加载与兼容处理。两份 ZIP 都是私有本地文件。原游戏源码、抖音版本和离线成品保持不变。</li>
+<li>新版压缩 @@ZBYTES@@ 字节，解压 @@UNZIP@@ MiB，共 94 个文件。根目录只有一个 HTML 入口，脚本外置，资源使用相对路径。两版对照检查了 ZIP 完整性和图片字节。<a href="https://github.com/bilibili/toy/blob/main/skills/toy/references/content-checklist.md">B 站结构要求</a> · <a href="https://miniapp-sandbox.xiaohongshu.com/minitool/guide/docs/h5-zip">小红书体积要求</a></li>
+<li>在电脑 Chrome @@CHROME@@ 新建断网测试环境，以内存映射在嵌套网址路径加载 ZIP，未启动对外服务。新版触屏模拟完成 30 轮共 120 个洗护步骤，翻过 5 页图鉴，刷新后逐只查看。鼠标模式另跑 2 轮。没有观测到站外请求或正常流程脚本错误。</li>
+<li>对 1、10、30 号动物分别在刚洗完和刷新后的图鉴导出 PNG，逐像素比对相同。测试了声音开关和 Web Audio 输出信号，未做手机听感测试。禁用浏览器存储时可开局，跨次图鉴无法保证。</li>
+<li>首次需读取的图片文件从 7.98 MiB 变为 2.07 MiB。按图片宽 × 高 × 4 估算，单份像素数据从 125.9 MiB 降到 14.3 MiB。这个数字仅描述首批图片的理论像素量。整包下载量、游戏总内存和手机启动耗时分别需要实测。</li>
+<li>推荐实验包的 SHA-256 为 <code>@@SHA@@</code>。浏览器复测应解压后以同源静态网页方式打开。双击试玩请继续用原离线 HTML，分文件版本直接从本地打开可能限制画布导出。</li></ul></details>
+</div>
+<p class="note"><b>还没做平台验收。</b> 当前通过的是本地网页流程。B 站的真实嵌入、手机保存图片、应用切后台和声音恢复仍需测试。小红书还需接容器存储与相册、处理安全区与手势、按上传页当前规则预检，用同一包在 Android 和 iOS 真机验收。<a href="https://miniapp-sandbox.xiaohongshu.com/minitool/guide/docs/webgl-boundaries">图形验收要求</a></p>
+</section>
+<section id="catalog"><h2>四款现有游戏，哪款值得先搬？</h2>
+<p>四款原版入口都超过 B 站的 1 MB 限制。先拆出脚本和素材，再看哪些内容有权跨平台使用。</p>
+<table><thead><tr><th>本地版本</th><th>单文件 HTML</th><th>拆包体积</th><th>发之前先解决</th></tr></thead><tbody>@@TABLE@@</tbody></table>
+<p class="meta">单位均为 MiB。《毛球澡堂》是实际 ZIP，另外三款只测算容量。把单文件中的标准 Base64 资源去重、还原为二进制，分别压缩并加上剩余页面的压缩体积，未计入完整 ZIP 目录开销、平台适配和后续删减。估计值不能当成上传结果。</p>
+<aside class="aside"><b>跨平台保留同一套源文件</b><p>玩法、绘图、音效和有相应授权的素材可以共用，分平台处理启动、存档、保存照片、分享和退出。抖音小站协议第四条涉及平台服务权利和推广授权。跨发前复核原素材授权及活动的独家条款，保留出处和许可文件，生成新包时排除平台专属 SDK。</p><div class="refs"><a href="https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/webcast_game/doubridge-publish.html">抖音互动内容发布协议</a><a href="https://www.bilibili.com/opus/1241171666570051585">Toy 版权与自由上传规则</a></div></aside>
+</section>
+<section id="plan"><h2>首发只回答两个问题</h2>
+<div class="split"><div><h3>有多少人愿意进来玩？</h3><p>用同一段橘猫实录。B 站把 Toy 绑到本人视频，小红书在笔记里挂载小工具。第一条先露泥团，第二条试一下先露半秒吹干后的橘猫，其他内容尽量一致。</p></div>
+<div><h3>洗完第一只，还会想洗第二只吗？</h3><p>如果有合规的统计条件，用首洗完成人数除以开局人数，再用开始洗第二只的人数除以首洗完成人数。若后台没有这些事件，就做小范围观察，记录真实人数和卡住的位置。</p></div></div>
+<ol style="margin-top:18px"><li><b>发布前</b>　核对权限和素材，邀请 5 位未玩过的人内测。不给操作提示，观察他们会不会主动滑动、能否洗完、是否自己点「再洗一只」。</li>
+<li><b>上线后 48 小时</b>　分别记视频或笔记播放、入口点击和独立玩家数。只有同来源、同口径的曝光与点击才计算点击率。广场流量和视频流量混在一起时，分别报数，避免高估视频效果。</li>
+<li><b>满 7 天</b>　同平台看独立访客、次日留存和反馈。有人看却少人点，先换开场。点进来就走，先修加载和首个动作。能洗完却不再洗，先试下一只的剪影或收集目标。等复玩得到验证，再投入微信版本。</li></ol>
+<p class="note">这是建议的试验安排。5 人只用来找操作障碍，不能推算真实转化率。两条内容也会受发布时间和推荐差异影响。B 站官方工具列明了访问量、访客数和次日留存，其他指标以各账号实际可见范围为准。<a href="https://github.com/bilibili/toy">查看 Toy 官方工具说明</a></p>
+</section>
+<section id="draft"><h2>可直接改用的文案草稿</h2>
+<p class="meta">均未发送。权限申请页如有作品描述栏，可用第一段。后两段适用于作品通过审核并成功绑定或挂载后。</p>
+<div class="snippet"><div class="between"><h4>B 站 Toy 申请说明</h4><button type="button" data-copy="d1">复制说明</button></div><p id="d1">我做了一款叫《毛球澡堂》的网页小游戏。玩家用手指给小泥团冲水、搓泡泡、冲净、吹干，最后会发现一只藏在泥巴里的小动物。一共可以收集 30 只。我想把它和自己的洗猫实录绑在一起，让观众看完就能亲手试一局，也想听听大家最想洗哪一只。</p></div>
+<div class="snippet"><div class="between"><h4>B 站视频</h4><button type="button" data-copy="d2">复制文案</button></div><p id="d2">我给这团长了芽的泥洗了个澡，吹干后它变了样
+
+冲掉一点泥的时候，你猜到它是谁了吗？我把另外 29 只也藏进了游戏里。点视频下方的《毛球澡堂》，看看第二只你能洗出谁。
+
+#毛球澡堂 #解压小游戏 #独立游戏 #萌宠</p></div>
+<div class="snippet"><div class="between"><h4>小红书笔记</h4><button type="button" data-copy="d3">复制文案</button></div><p id="d3">洗到吹风机那一步，我又点了「再洗一只」🫧
+
+先别看最后一张，猜猜这颗长了芽的泥团是什么小动物？
+
+手指来回搓出泡泡，冲干净，再把毛吹蓬。第一只叫麦芽。点笔记里的「毛球澡堂」就能玩，想知道你第二只遇见了谁。
+
+#毛球澡堂 #解压小游戏 #治愈日常 #萌宠 #小红书小工具</p></div>
+<p class="note">视频可沿用现有约 21.2 秒的橘猫实录。冲泥约 0–4 秒，打泡 4–9 秒，冲洗 9–12 秒，吹干 12–17 秒，最后 4 秒揭晓和展示下一局入口。小红书若用图文，最后一张放吹干图。填写各平台要求的分类和生成内容声明。</p><div role="status" id="copyStatus" class="note"></div></section>
+<footer class="between"><span>规则核对截至 2026 年 12 月 27 日。正文可离线读，查看平台原文需要联网。</span><a href="#top">回到顶部 ↑</a></footer>
+</main><script>
+document.querySelectorAll('button[data-copy]').forEach(function(b){b.addEventListener('click',async function(){var t=document.getElementById(b.dataset.copy),m=document.getElementById('copyStatus');try{await navigator.clipboard.writeText(t.innerText);m.textContent='已复制，尚未发送。';var old=b.textContent;b.textContent='已复制';setTimeout(function(){b.textContent=old},1600)}catch(e){var r=document.createRange();r.selectNodeContents(t);var sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent='已选中，请复制';m.textContent='浏览器限制了剪贴板。可按 Ctrl+C 或长按复制。'}})})
+</script></body></html>

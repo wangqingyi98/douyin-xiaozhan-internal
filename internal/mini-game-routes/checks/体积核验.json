@@ -1,0 +1,100 @@
+{
+  "sample": {
+    "name": "毛球澡堂-网页可行性测试包.zip",
+    "sha": "26d5ab13c85d24840c97066f6c41e06994b31834eb16b982b863948225d644a1",
+    "zipBytes": 8221110,
+    "extractedBytes": 8525603,
+    "entries": 94,
+    "indexBytes": 3304,
+    "codeBytes": 152778,
+    "assets": 92,
+    "matchesSource": true,
+    "originalMatchesRelease": true,
+    "assetsUnchanged": true,
+    "crcOK": true
+  },
+  "games": [
+    {
+      "name": "毛球澡堂-离线试玩.html",
+      "sha": "84bc3678905097956b978a5d5bd65ebc84aba62b82015a222521950752da62ec",
+      "bytes": 11318598,
+      "inlineData": {
+        "image/png": 31,
+        "image/webp": 61
+      },
+      "unique": 92,
+      "uniqueBytes": 8369521,
+      "remaining": 159317,
+      "roughDeflatedBytes": 8209188,
+      "keywords": {
+        "localStorage": 2,
+        "toDataURL": 1,
+        "download=": 1,
+        "canvas": 10
+      }
+    },
+    {
+      "name": "掌心拼豆-惊喜工坊-离线试玩.html",
+      "sha": "5f70dac659dbbb411716c1ec57b0731925b913c8458104de9141b65e1b41b25f",
+      "bytes": 16476295,
+      "inlineData": {
+        "image/png": 24,
+        "audio/mpeg": 14,
+        "image/jpeg": 1
+      },
+      "unique": 39,
+      "uniqueBytes": 11979506,
+      "remaining": 503661,
+      "roughDeflatedBytes": 12047413,
+      "keywords": {
+        "昔涟": 9,
+        "自由拼": 5,
+        "localStorage": 2,
+        "download=": 2,
+        "new Audio": 1,
+        "canvas": 17
+      }
+    },
+    {
+      "name": "你防詹姆斯-离线试玩.html",
+      "sha": "a57c8403d546d93fd1567c928848d2931e97860cc70de3255cda46155f66e8bb",
+      "bytes": 9310637,
+      "inlineData": {
+        "font/woff2": 2,
+        "image/png": 2
+      },
+      "unique": 4,
+      "uniqueBytes": 6879778,
+      "remaining": 137603,
+      "roughDeflatedBytes": 6817804,
+      "keywords": {
+        "詹姆斯": 7,
+        "localStorage": 2,
+        "canvas": 21,
+        "虚构": 1
+      }
+    },
+    {
+      "name": "咖啡拉花-V3.3-一笔一画-离线试玩.html",
+      "sha": "79d2834d1298064f9bafec6c6ed3ad498dc5dd24697fda106a28baad6717d3d6",
+      "bytes": 24931431,
+      "inlineData": {
+        "image/png": 3,
+        "image/webp": 433
+      },
+      "unique": 436,
+      "uniqueBytes": 17385050,
+      "remaining": 1751674,
+      "roughDeflatedBytes": 17569177,
+      "keywords": {
+        "昔涟": 2,
+        "星穹": 91,
+        "原神": 125,
+        "localStorage": 2,
+        "download=": 1,
+        "new Audio": 1,
+        "canvas": 49
+      }
+    }
+  ]
+}

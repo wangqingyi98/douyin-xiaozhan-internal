@@ -1,0 +1,13 @@
+{
+  "sample": {
+    "name": "毛球澡堂-按需加载验证包.zip",
+    "sha": "09ab4ff94002fa61f03a463a2f9873b3f0f7b825d06f3b298fd876fbfc49b37f",
+    "zipBytes": 8221963,
+    "extractedBytes": 8528133,
+    "entries": 94,
+    "indexBytes": 3304,
+    "codeBytes": 155308,
+    "assetsUnchanged": true,
+    "crcOK": true
+  }
+}

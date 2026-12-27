@@ -1,0 +1,37 @@
+[
+  {
+    "path": "dist/小游戏多平台发布调研-20261227.html",
+    "bytes": 1126133,
+    "sha256": "b4a0b59279fd504cd5c5a73602bbcbf43932e62c832f065b36874515169d602d"
+  },
+  {
+    "path": "dist/毛球澡堂-按需加载验证包.zip",
+    "bytes": 8221963,
+    "sha256": "09ab4ff94002fa61f03a463a2f9873b3f0f7b825d06f3b298fd876fbfc49b37f"
+  },
+  {
+    "path": "dist/毛球澡堂-网页可行性测试包.zip",
+    "bytes": 8221110,
+    "sha256": "26d5ab13c85d24840c97066f6c41e06994b31834eb16b982b863948225d644a1"
+  },
+  {
+    "path": "../preview/fluff-bath.mp4",
+    "bytes": 15838513,
+    "sha256": "2df5b9e73f6ceeacb666115f658dbcdc716f5533f7ba0906e2e18102cf8b2fa3"
+  },
+  {
+    "path": "checks/shots/01-entry.png",
+    "bytes": 394601,
+    "sha256": "57082e0ecf5149386beba0c61624d853cb47ab45d2fa98248ce4c7d1979445c0"
+  },
+  {
+    "path": "checks/shots/10-done-01.png",
+    "bytes": 429946,
+    "sha256": "dd540c9cc31f802169ff25350468cae396cd8ebe999b28f75b149631b727441c"
+  },
+  {
+    "path": "checks/shots/71-page-5.png",
+    "bytes": 127025,
+    "sha256": "fac2278a778c4601318c9be9c58bbe47d0b2480ca3a41f89a003a6eeaf7d31be"
+  }
+]

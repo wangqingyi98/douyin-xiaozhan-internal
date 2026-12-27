@@ -1,0 +1,73 @@
+{
+  "sha": "26d5ab13c85d24840c97066f6c41e06994b31834eb16b982b863948225d644a1",
+  "imagesOnly": {
+    "all": {
+      "count": 92,
+      "rawBytes": 8369521,
+      "oneRGBAcopy": 132007508
+    },
+    "first": {
+      "count": 5,
+      "rawBytes": 2172866,
+      "oneRGBAcopy": 14997508
+    }
+  },
+  "cases": {
+    "ordinary": {
+      "ready": true,
+      "requestedImages": 92,
+      "console": [],
+      "storage": true,
+      "webaudio": {
+        "active": true,
+        "peak": 0.19505953788757324
+      }
+    },
+    "noImageDecode": {
+      "ready": false,
+      "requestedImages": 92,
+      "console": [
+        "TypeError: i.decode is not a function\n    at loadImg (https://test.invalid/toy/bath-lab/game.a35e72237a1d.js:3323:40)\n"
+      ],
+      "visibleError": "浴室没能打开，请用新版浏览器重试"
+    },
+    "noRoundRect": {
+      "ready": false,
+      "requestedImages": 92,
+      "console": [
+        "TypeError: g.roundRect is not a function\n    at rect (https://test.invalid/toy/bath-lab/game.a35e72237a1d.js:28:52)\n  "
+      ],
+      "visibleError": "浴室没能打开，请用新版浏览器重试"
+    },
+    "noLocalStorage": {
+      "ready": true,
+      "requestedImages": 92,
+      "console": [],
+      "storage": false
+    },
+    "missingLastEar": {
+      "ready": false,
+      "requestedImages": 92,
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "EncodingError: The source image cannot be decoded."
+      ],
+      "visibleError": "浴室没能打开，请用新版浏览器重试"
+    }
+  },
+  "recording": {
+    "width": 840,
+    "height": 1600,
+    "duration": 21.216666666666665,
+    "fps": 60,
+    "chapters": {
+      "mud": 0.017,
+      "soap": 4.233,
+      "rinse": 8.65,
+      "dry": 12.233,
+      "burst": 16.683,
+      "done": 18.233
+    },
+    "game_sha256": "84bc3678905097956b978a5d5bd65ebc84aba62b82015a222521950752da62ec"
+  }
+}
