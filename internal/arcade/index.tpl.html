@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f8f3e8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; frame-src 'self' about:; connect-src data: blob:; img-src data: blob:; font-src data:; style-src 'unsafe-inline'; base-uri 'none'">
+<title>这次轮到你了 · 十二款小游戏</title>
+<style>__CSS__</style></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol viewBox="0 0 24 24" id="go"><path d="m8 4 12 8-12 8a1 1 0 0 1-2-1V5a1 1 0 0 1 2-1Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol viewBox="0 0 24 24" id="heart"><path d="M12 21 C10 19 2 14 2 8.5A5.4 5.4 0 0 1 12 5.6 5.4 5.4 0 0 1 22 8.5C22 14 14 19 12 21Z"/></symbol>
+ <symbol viewBox="0 0 24 24" id="back"><path d="m14 5-7 7 7 7"/></symbol>
+ <symbol viewBox="0 0 24 24" id="star"><path d="M12 1.5l3.1 6.8 7.4.8-5.4 5.2 1.4 7.5-6.5-3.7-6.5 3.7 1.4-7.5-5.4-5.2 7.4-.8Z" fill="currentColor" stroke-width="1.3"/></symbol>
+ <symbol viewBox="0 0 24 24" id="die"><rect x="2.65" y="2.65" width="18.7" height="18.7" rx="4.75"/><g fill="currentColor" stroke="none"><circle cx="7.8" cy="7.8" r="1.62"/><circle cx="16.2" cy="7.8" r="1.62"/><circle cx="12" cy="12" r="1.62"/><circle cx="7.8" cy="16.2" r="1.62"/><circle cx="16.2" cy="16.2" r="1.62"/></g></symbol>
+</svg>
+<main id="shelf">
+ <header>
+ <div class="mark">
+ <svg class="pad" viewBox="0 0 84 70" aria-hidden="true">
+  <path d="M28 17C7 10 6 29 4 48C2 70 18 71 29 54H55C66 72 83 70 80 48C76 23 76 12 55 17Z" stroke-width="3.8" stroke="#29241e" fill="#da583b"/>
+  <path d="M28 12C8 6 6 24 4 44C2 64 18 65 29 48H55C66 66 83 64 80 44C76 18 76 6 55 12Z" stroke-width="3.8" stroke="#29241e" fill="#ffba32"/>
+  <path d="M15 19Q19 13 27 16M34 17H52" stroke-width="3.5" stroke="#fff1ae"/>
+  <path d="M23 24V40M15 32H31" stroke-width="5" stroke="#28251e"/>
+  <circle cx="57" cy="35" r="4.7" fill="#fff9df" stroke="#28251e" stroke-width="2.7"/>
+  <circle cx="68" cy="25" r="4.7" fill="#f46953" stroke="#28251e" stroke-width="2.7"/>
+  <path d="M37 31v2m10-2v2m-8 5q3 4 6 0" stroke="#34291d" stroke-width="2.8"/>
+ </svg>
+ <div><h1>这次轮到你了</h1><p><span>12 款小游戏</span><i></i><span id="tally">共 432 关</span><span id="sum" hidden></span></p></div></div>
+ <button id="draw" type="button"><svg aria-hidden="true"><use href="#die"/></svg>随机开玩</button>
+ </header>
+ <nav aria-label="筛选游戏">
+ <div id="types"><button data-filter="0" aria-pressed="true">全部</button><button data-filter="1" aria-pressed="false">换位挑战</button><button data-filter="2" aria-pressed="false">日常救场</button><button data-filter="3" aria-pressed="false">手作</button><button data-filter="4" aria-pressed="false">找线索</button></div>
+ <button id="favs" type="button" aria-label="只看收藏" aria-pressed="false"><svg aria-hidden="true"><use href="#heart"/></svg><span>收藏</span><b>0</b></button>
+ </nav>
+ <button id="resume" type="button" hidden><i></i><span></span><strong>接着玩<svg aria-hidden="true"><use href="#go"/></svg></strong></button>
+ <div id="games" aria-label="游戏列表">__CARDS__</div>
+ <section id="empty" hidden><svg aria-hidden="true"><use href="#heart"/></svg><h2>还没有收藏的游戏</h2><p>点封面右上角的爱心，下次就能直接找到。</p><button type="button">看全部游戏</button></section>
+ <footer><span>__FOOTER__</span><span id="offline">本地试玩</span></footer>
+ <div id="announcement" aria-live="polite" class="sr"></div>
+</main>
+<section id="stage" hidden aria-label="正在玩">
+ <div class="bar"><button id="home" type="button"><svg aria-hidden="true"><use href="#back"/></svg>选游戏</button><strong id="current"></strong><span id="stats"></span></div>
+ <div id="room"><div id="wait" role="status">正在打开…</div></div>
+</section>
+<noscript>请在允许 JavaScript 的浏览器中打开。</noscript>
+<script type="application/json" id="catalog">__META__</script>
+__PACK__
+<script>__JS__</script>
+<!-- __OFL__ -->
+</body></html>

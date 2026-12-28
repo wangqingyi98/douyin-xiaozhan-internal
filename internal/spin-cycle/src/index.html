@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#98cfc0">
+<title>这件毛衣不能洗！</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<main id="app" aria-label="这件毛衣不能洗">
+ <canvas id="washer" aria-label="按住蓄力，指针进入绿区就松手，毛衣会飞向亮灯的凸条。空格键也能玩。"></canvas>
+ <header id="title">
+  <div id="label"><span id="sub">这件毛衣</span><h1 id="name">不能洗！</h1></div>
+  <p id="hint">按住蓄力，指针进绿区就松手</p>
+ </header>
+ <nav aria-label="游戏控制">
+  <button id="choose" aria-label="选关"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="7.6" height="7.6" rx="2"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2"/></svg><span id="number">01<small> / 36</small></span></button>
+  <span></span>
+  <button id="sound" aria-label="静音"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3z" fill="currentColor"/><path class="loud" d="M16.8 8a6 6 0 0 1 0 8M20 5a10 10 0 0 1 0 14"/><path class="hush" d="m16 9 6 6m0-6-6 6"/></svg></button>
+  <button id="retry" aria-label="重试"><svg viewBox="0 0 24 24"><path d="M4 9a8.5 8.5 0 1 1 .8 8M4 3v6h6"/></svg></button>
+  <button id="pause" aria-label="暂停"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><rect x="5" y="4" width="5" height="16" rx="1.6"/><rect x="14" y="4" width="5" height="16" rx="1.6"/></svg></button>
+ </nav>
+ <div id="dock">
+  <div id="meter">
+   <div id="row">
+    <span id="steps"><svg viewBox="0 0 24 24"><path d="M8 5C8 0 16 1 15 5c0 1-3 2-3 4v1L2 17q-1 2 2 2h16q3 0 2-2l-10-7"/></svg><b id="count">0 / 2</b></span>
+    <span id="timer"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8.9"/><path d="M12 8v5l3.8 2.7M9 1.4h6M12 1.6v2"/></svg><b id="time">14.0</b></span>
+    <span id="life" aria-label="剩余机会"><i>♥</i><i>♥</i><i>♥</i></span>
+   </div>
+   <div id="power">
+    <span id="zone"></span>
+    <span id="shine"></span>
+    <span id="needle"></span>
+   </div>
+  </div>
+  <button id="trigger" aria-label="按住蓄力，绿灯松手">
+   <svg viewBox="0 0 24 24" class="down"><path d="m4 5 8 7 8-7M4 12l8 7 8-7"/></svg>
+   <b id="labelButton">按住蓄力</b>
+   <svg viewBox="0 0 24 24" class="down"><path d="m4 5 8 7 8-7M4 12l8 7 8-7"/></svg>
+  </button>
+ </div>
+ <section id="veil" hidden>
+  <div id="sheet" role="dialog" aria-modal="true" aria-labelledby="caption">
+   <div id="capNo"></div>
+   <button id="close" aria-label="返回">×</button>
+   <h2 id="caption"></h2>
+   <div id="stars"></div>
+   <div id="desc"></div>
+   <div id="progress"></div>
+   <div id="levels"></div>
+   <div id="actions"></div>
+  </div>
+ </section>
+ <aside id="boot">正在放水…</aside>
+</main>
+<script>/*JS*/</script>
+</body>
+</html>

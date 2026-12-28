@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1a2738"><meta name="description" content="一只系着领结的小蚊子，偷喝一口甜露就溜。36 关单指反应游戏。">
+<title>这只蚊子有点礼貌</title><style>/*CSS*/</style></head>
+<body>
+<main id="game" aria-label="这只蚊子有点礼貌">
+<canvas id="art" aria-hidden="true"></canvas>
+<div id="field">
+ <header>
+  <button id="levels" type="button" aria-label="选择关卡"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><strong id="levelNum">01</strong><small>/ 36</small></button>
+  <div class="toggles">
+   <button id="mute" aria-label="关闭音效" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M2 9Q2 8 3 8H6L11 4Q13 3 13 5V19Q13 21 11 20L6 16H3Q2 16 2 15Z"/><path class="loud" d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/><path class="quiet" d="M17 9L22 15M17 15L22 9"/></svg></button>
+   <button id="retry" type="button" aria-label="重新开始"><svg viewBox="0 0 24 24"><path d="M4 11A8.3 8.3 0 1 1 6 18M3 5V11H9"/></svg></button>
+   <button id="pause" type="button" aria-label="暂停"><svg viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" stroke-width="4.6"/></svg></button>
+  </div>
+ </header>
+ <div id="cover"><h1><span>这只蚊子</span><b>有点礼貌</b></h1></div>
+ <section id="ribbon" hidden>
+  <h2 id="levelName"></h2>
+  <div id="beads" aria-hidden="true"></div>
+  <div id="meter" role="progressbar" aria-label="这一口的进度" aria-valuemin="0" aria-valuemax="100"><i id="power"></i></div>
+  <output id="hazard"></output>
+ </section>
+ <div id="speech" aria-hidden="true"></div>
+ <footer>
+  <div id="status" aria-live="polite"></div>
+  <div id="action" role="button" tabindex="0" aria-label="按住喝一口"><span class="seed"></span><b id="bigText">按住喝一口</b></div>
+  <div id="lanes" hidden>
+   <div role="button" tabindex="0" data-lane="0"><span class="seed"></span><b>左</b></div>
+   <div role="button" tabindex="0" data-lane="1"><span class="seed"></span><b>中</b></div>
+   <div role="button" tabindex="0" data-lane="2"><span class="seed"></span><b>右</b></div>
+  </div>
+  <div id="tip"></div>
+ </footer>
+</div>
+<div id="shade" hidden>
+ <section class="sheet" id="menu" role="dialog" aria-modal="true" aria-labelledby="chapter" hidden>
+  <div class="row"><strong id="totalStars"></strong><button class="close" id="menuClose" aria-label="关闭选关">×</button></div>
+  <div id="chapters" class="row" aria-label="章节"></div>
+  <h2 id="chapter"></h2><p id="chapterHint"></p>
+  <div id="cards"></div><p class="fine" id="memory"></p>
+ </section>
+ <section class="sheet compact" id="paused" role="dialog" aria-modal="true" aria-labelledby="pauseTitle" hidden>
+  <h2 id="pauseTitle">歇一会儿</h2>
+  <p id="pauseNote"></p>
+  <button id="resume" class="main">继续玩</button>
+  <div class="row"><button id="pauseRetry">重新开始</button><button id="pauseLevels">选择关卡</button></div>
+ </section>
+ <section class="sheet compact" id="result" role="dialog" aria-modal="true" aria-labelledby="finish" hidden>
+  <div id="earned" class="stars"></div><h2 id="finish"></h2>
+  <p id="report"></p>
+  <button id="next" class="main"></button>
+  <div class="row"><button id="again">再玩一次</button><button id="resultLevels">选择关卡</button></div>
+ </section>
+</div>
+</main>
+<script>/*SCRIPTS*/</script>
+<!-- LICENSE -->
+</body></html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#c5dfc2">
+<title>客人说了不要葱</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="menu" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1.8 7M4.3 4.4 4 10l5.7-.1"/></symbol>
+<symbol id="audioOn" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8.5q3 3.5 0 7M19 5q6 7 0 14"/></symbol>
+<symbol id="audioOff" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16.2 9l5.5 6M16.2 15l5.5-6"/></symbol>
+<symbol id="pauseIcon" viewBox="0 0 24 24"><rect x="5.7" y="4.5" width="4.1" height="15" rx="1" stroke="none" fill="currentColor"/><rect x="14.2" y="4.5" width="4.1" height="15" rx="1" stroke="none" fill="currentColor"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8.5"/><path d="M12 8v5l3 2M9 1.7h6M18.5 6.1l1.8-1.8"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m8.6 5 7 7-7 7"/></symbol>
+</defs></svg>
+<div id="insets"></div>
+<main id="app" aria-label="客人说了不要葱">
+<canvas id="pan" aria-label="按下葱圈往外划，在碗沿外松手。可以用手指或鼠标操作。" role="application" tabindex="0"></canvas>
+<header id="tools">
+<button id="choose" aria-label="自由选关"><svg><use href="#menu"/></svg><span>选关</span><strong id="counter">01</strong><small>/36</small></button>
+<span class="spacer"></span>
+<button id="retry" aria-label="重新开始本关"><svg><use href="#repeat"/></svg></button>
+<button id="pause" aria-label="暂停"><svg><use href="#pauseIcon"/></svg></button>
+<button id="mute" aria-label="静音"><svg><use id="audioIcon" href="#audioOn"/></svg></button>
+</header>
+<section id="headline">
+<h1><span id="name">客人说了不要葱</span><span id="seal">忌口</span></h1>
+<div id="hint">按住葱圈，划出碗沿再松手</div>
+</section>
+<footer id="deck">
+<div id="plateGroup">
+<span id="leftTag">葱花碟</span><span id="rightTag" hidden>香菜碟</span>
+</div>
+<div id="receipt">
+<div id="order"><span id="orderNum">01</span><strong id="request">不要葱花</strong></div>
+<div id="metrics"><span>还剩 <b id="counterLeft">3</b> 片</span><span><svg><use href="#clock"/></svg><b id="seconds">24</b> 秒</span></div>
+<div id="bar"><div id="progress"></div></div>
+</div>
+</footer>
+<div id="veil" hidden>
+<section class="panel" id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+<button id="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button>
+<div id="overline"></div><h2 id="dialogTitle"></h2>
+<div id="pages" hidden>
+<nav><button id="back" aria-label="上一章"><svg class="flip"><use href="#arrow"/></svg></button>
+<span id="chapter"></span><button id="forward" aria-label="下一章"><svg><use href="#arrow"/></svg></button></nav>
+<div id="grid"></div><div id="jump"></div>
+</div>
+<div id="result" hidden>
+<div id="medals" aria-label="星级"></div><p id="message"></p><div id="stats"></div>
+<button id="primary" class="primary"></button><div class="twins">
+<button id="again">再来一次</button><button id="all">自由选关</button>
+</div>
+</div>
+</section>
+</div>
+<div id="loading" role="status">正在下面…</div>
+</main>
+<script>
+(()=>{'use strict';
+const assets=@@ASSETS@@;
+@@CODE@@
+})();
+</script>
+<!-- Ma Shan Zheng. @@LICENSE@@ -->
+</body></html>

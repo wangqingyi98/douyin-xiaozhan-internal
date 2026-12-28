@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#330b1b"><title>婚礼直播消音师</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<svg style="position:absolute;pointer-events:none" width="0" height="0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M5 2v5m0 5v10M12 2v11m0 5v4M19 2v4m0 5v11"/><rect x="2" y="7" width="6" height="5" rx="2"/><rect x="9" y="13" width="6" height="5" rx="2"/><rect x="16" y="6" width="6" height="5" rx="2"/></symbol>
+ <symbol id="again" viewBox="0 0 24 24"><path d="M3 5v6h6M4 10a8.5 8.5 0 1 1 1.7 7.4" /></symbol>
+ <symbol id="pauseI" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+ <symbol id="loud" viewBox="0 0 24 24"><path d="M3 10v4h3l5 5V5L6 10ZM15 9q3 3 0 6M18.5 5.5q6 6.5 0 13" /></symbol>
+ <symbol id="mutedI" viewBox="0 0 24 24"><path d="M3 10v4h3l5 5V5L6 10Zm13-1 5 6m0-6-5 6"/></symbol>
+ <symbol id="go" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="star" viewBox="0 0 24 24"><path d="m12 1.9 3.2 6.3 7 1-5.1 5 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5-5 6.9-1Z" /></symbol>
+</svg>
+<div id="safe"></div>
+<main id="screen">
+ <canvas id="play" tabindex="0" width="420" height="820" role="application" aria-label="红色台词按住消音，绿色台词要松手。单麦可用空格，双麦使用左右键或 A D。L 选关，P 暂停，R 重来，M 静音，回车继续。"></canvas>
+ <div id="ui">
+  <header><button id="choose"><svg><use href="#menu"/></svg>选关<span id="counter">01 / 36</span></button>
+   <button id="retry" aria-label="重玩本关"><svg><use href="#again"/></svg></button>
+   <button id="pause" aria-label="暂停游戏"><svg><use href="#pauseI"/></svg></button>
+   <button id="mute" aria-label="关掉声音"><svg><use id="loudIcon" href="#loud"/></svg></button>
+  </header>
+  <div id="finish" hidden><div id="outcome"></div><div id="medals"></div>
+   <div class="choices"><button id="aux"></button><button id="advance"></button></div>
+  </div>
+  <section id="sheet" role="dialog" aria-modal="true" aria-label="婚礼节目单" hidden>
+   <div class="ticket" id="receipt">
+    <header><strong>节目单</strong><span id="total"></span><button class="x" id="close" aria-label="关闭">×</button></header>
+    <div class="cupTabs" id="tabs"></div>
+    <section id="intro"><h2 id="course"></h2><p id="desc"></p></section>
+    <div id="rows"></div>
+    <p class="note">红句消音 · 绿句放行 · 双麦可以左右滑动切换</p>
+   </div>
+   <div class="ticket" id="pauseCard" hidden>
+    <div class="badge" aria-hidden="true"><i></i><i></i></div>
+    <h2>直播暂停</h2><p id="pausedText"></p><button class="primary" id="resume">接着玩</button>
+    <div class="choices"><button id="pauseAgain">重新开始</button><button id="pausePick">选关</button></div>
+   </div>
+  </section>
+  <div aria-live="polite" class="sr" id="say"></div>
+ </div>
+ <div id="loading"><div class="badge"><i></i><i></i></div><span>正在接通直播…</span></div>
+</main>
+<script>
+const BLEEP_IMG=@@ASSETS@@,BleepLines=@@LINES@@,BLEEP_MP3=@@SPEECH@@;
+@@CODE@@
+</script>
+<!-- Embedded typeface license
+@@LICENSE@@
+-->
+</body></html>

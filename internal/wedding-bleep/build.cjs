@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path');
+const read=(f,enc='utf8')=>fs.readFileSync(path.join(__dirname,f),enc);
+const files=['reception','console','mixer','stage','start'];
+const body=files.map(f=>{const part=read('src/'+f+'.js').replace(/\r\n/g,'\n');new Function(part);return part}).join('\n;\n');
+const assets=Object.fromEntries(['stage','cast'].map(k=>[k,'data:image/webp;base64,'+read('assets/'+k+'.webp','base64')]));
+const tokens={SPEECH:JSON.stringify(read("assets/talk.mp3","base64")),LINES:read("assets/takes.json").trim(),ASSETS:JSON.stringify(assets),FONT:read('assets/display.woff2','base64'),LICENSE:read('assets/OFL.txt'),STYLE:read('src/style.css'),CODE:body};
+const html=read('src/frame.html').replace(/@@STYLE@@/g,()=>tokens.STYLE).replace(/@@(\w+)@@/g,(_,k)=>{if(!tokens[k])throw Error(k);return tokens[k]}).replace(/\r\n/g,'\n');
+const dest=path.join(__dirname,'dist');fs.mkdirSync(dest,{recursive:true});
+fs.writeFileSync(path.join(dest,'index.html'),html);console.log('Wedding Bleep',Buffer.byteLength(html),'bytes');

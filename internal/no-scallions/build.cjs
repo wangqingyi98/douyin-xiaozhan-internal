@@ -1,0 +1,22 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path');
+const read=name=>fs.readFileSync(path.resolve(__dirname,name),'utf8').replace(/\r\n/g,'\n');
+const b64=name=>fs.readFileSync(path.resolve(__dirname,'assets',name)).toString('base64');
+const tag=(text,name,value)=>{
+ const token='@@'+name+'@@';
+ if(text.split(token).length!==2)throw Error('Template token '+token);
+ return text.replace(token,()=>value);
+};
+const pictures={};
+for(const name of ['table','bowl','greens','hand'])pictures[name]='data:image/webp;base64,'+b64(name+'.webp');
+const parts=['orders','service','soup','view','sound','start'].map(name=>read('src/'+name+'.js'));
+for(const script of parts)new Function(script);
+const css=tag(read('src/style.css'),'FONT',b64('display.woff2'));
+let output=read('src/index.html');
+for(const [name,value] of [['STYLE',css],['ASSETS',JSON.stringify(pictures)],['CODE',parts.join('\n;\n')],['LICENSE',read('assets/OFL.txt').replace(/--/g,'—')]])output=tag(output,name,value);
+if(/@@\w+@@/.test(output))throw Error('Missing template substitution');
+for(const match of output.matchAll(/<script>([\s\S]+?)<\/script>/g))new Function(match[1]);
+const target=path.resolve(__dirname,'dist/index.html');
+fs.mkdirSync(path.dirname(target),{recursive:true});
+fs.writeFileSync(target,output,'utf8');
+console.log(path.relative(process.cwd(),target),Buffer.byteLength(output),'bytes');

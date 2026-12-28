@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#091835"><title>给月亮补个洞</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<svg style="position:absolute;pointer-events:none" width="0" height="0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M20 14A9 9 0 0 1 10 3a9 9 0 1 0 10 11Z"/><path d="M17 3v6m-3-3h6"/></symbol>
+ <symbol id="again" viewBox="0 0 24 24"><path d="M3 5v6h6M4 10a8.5 8.5 0 1 1 1.7 7.4" /></symbol>
+ <symbol id="pauseI" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+ <symbol id="loud" viewBox="0 0 24 24"><path d="M3 10v4h3l5 5V5L6 10ZM15 9q3 3 0 6M18.5 5.5q6 6.5 0 13" /></symbol>
+ <symbol id="mutedI" viewBox="0 0 24 24"><path d="M3 10v4h3l5 5V5L6 10Zm13-1 5 6m0-6-5 6"/></symbol>
+ <symbol id="go" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="star" viewBox="0 0 24 24"><path d="m12 1.9 3.2 6.3 7 1-5.1 5 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5-5 6.9-1Z" /></symbol>
+</svg>
+<div id="safe"></div>
+<main id="screen">
+ <canvas id="play" tabindex="0" width="420" height="820" role="application" aria-label="沿着月亮缺口滑动修补，空格按住画笔，方向键移动。H 提示，C 换色。L 选关，P 暂停，R 重来，M 静音，回车继续。"></canvas>
+ <div id="ui">
+  <header><button id="choose"><svg><use href="#menu"/></svg>月册<span id="counter">01 / 36</span></button>
+   <button id="retry" aria-label="重玩本关"><svg><use href="#again"/></svg></button>
+   <button id="pause" aria-label="暂停游戏"><svg><use href="#pauseI"/></svg></button>
+   <button id="mute" aria-label="关掉声音"><svg><use id="loudIcon" href="#loud"/></svg></button>
+  </header>
+  <div id="finish" hidden>
+   <div id="medals"></div><div id="outcome"></div>
+   <div class="extras"><button id="ink">换线色</button><button id="sky">换夜景</button><button id="print">存明信片</button></div>
+   <div class="choices"><button id="aux"></button><button id="advance"></button></div>
+  </div>
+  <section id="sheet" role="dialog" aria-modal="true" aria-label="月册" hidden>
+   <div class="ticket" id="receipt">
+    <header><strong>月册</strong><span id="total"></span><button class="x" id="close" aria-label="关闭">×</button></header>
+    <div class="cupTabs" id="tabs"></div>
+    <section id="intro"><h2 id="course"></h2><p id="desc"></p></section>
+    <div id="shelf"><button id="list">选关</button><button id="album">作品</button></div>
+    <div id="rows"></div>
+    <p class="note">已修好的月亮可以在作品中重新导出</p>
+   </div>
+   <div id="souvenir" hidden class="ticket">
+     <button class="x" id="hideCard" aria-label="关闭明信片">×</button>
+     <img id="canvasArt" alt="月亮金缮明信片" draggable="true">
+     <p>可长按图片保存，或点击下方下载</p>
+     <a id="download" download>下载原图 · PNG</a>
+   </div>
+   <div class="ticket" id="pauseCard" hidden>
+    <div class="badge" aria-hidden="true"><i></i><i></i></div>
+    <h2>歇一会儿</h2><p id="pausedText"></p><button class="primary" id="resume">接着玩</button>
+    <div class="choices"><button id="pauseAgain">重新开始</button><button id="pausePick">选关</button></div>
+   </div>
+  </section>
+  <div aria-live="polite" class="sr" id="say"></div>
+ </div>
+ <div id="loading"><div class="badge"><i></i><i></i></div><span>正在点亮月色…</span></div>
+</main>
+<script>
+const MOON_IMG=@@ASSETS@@;
+@@CODE@@
+</script>
+<!-- Embedded typeface license
+@@LICENSE@@
+-->
+</body></html>

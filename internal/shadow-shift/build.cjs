@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('node:fs');
+const path=require('node:path');
+const file=(p,encoding='utf8')=>fs.readFileSync(path.join(__dirname,p),encoding);
+const images=Object.fromEntries(['morning','evening','glass'].map(id=>[id,file('assets/'+id+'.webp','base64')]));
+const css=file('src/styles.css').replace('/*FONT*/',file('assets/display.woff2','base64'));
+const script=['space','models','levels','lights','game','audio','actors','scene','main'].map(id=>file('src/'+id+'.js')).join('\n');
+const js='globalThis.ShiftAssets='+JSON.stringify(images)+';\n'+script;
+const license='\n<!-- ZCOOL KuaiLe\n'+file('assets/OFL.txt').replace(/--/g,'—')+'\n-->\n';
+const page=file('src/index.html').replace('/*CSS*/',()=>css).replace('/*JS*/',()=>js).replace('</head>',()=>license+'</head>');
+if(page.length>2.6*1024*1024)throw Error('输出包超出约 2.6 MB。');
+const target=path.join(__dirname,'dist');
+fs.mkdirSync(target,{recursive:true});
+fs.writeFileSync(path.join(target,'index.html'),page);
+console.log('dist/index.html '+Buffer.byteLength(page)+' bytes');
