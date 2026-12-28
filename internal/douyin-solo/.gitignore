@@ -1,0 +1,14 @@
+.douyin-interact-bridge-cli/
+.env
+.env.*
+**/node_modules/
+**/*.log
+**/*.zip
+**/qrcode*
+**/QR*
+**/qr/
+**/uploads/
+**/project.config.json
+**/dy-build-meta.json
+**/.DS_Store
+local-checks/

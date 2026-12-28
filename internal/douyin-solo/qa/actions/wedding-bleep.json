@@ -1,0 +1,119 @@
+{
+ "steps": [
+  {
+   "id": "feed-enter-detail",
+   "name": "点首屏进入婚礼直播消音师",
+   "scene": "feed",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  },
+  {
+   "id": "instructions",
+   "name": "打开具体玩法",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.119,
+    "y": 0.19
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.225,
+     "y": 0.38,
+     "width": 0.55,
+     "height": 0.23,
+     "min_fraction": 0.58
+    }
+   }
+  },
+  {
+   "id": "understood",
+   "name": "关闭玩法说明",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.695
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.225,
+     "y": 0.38,
+     "width": 0.55,
+     "height": 0.23,
+     "min_fraction": 0.58
+    }
+   }
+  },
+  {
+   "id": "play8",
+   "name": "操作婚礼直播消音师",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.82
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.15,
+     "y": 0.68,
+     "width": 0.7,
+     "height": 0.19,
+     "min_fraction": 0.108
+    }
+   }
+  },
+  {
+   "id": "mute-voice",
+   "name": "按住第一路麦克风消音",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.812
+   },
+   "gesture": {
+    "type": "hold",
+    "duration_ms": 1980
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.23,
+     "y": 0.76,
+     "width": 0.54,
+     "height": 0.149,
+     "min_fraction": 0.027
+    }
+   }
+  },
+  {
+   "id": "feed-return-reenter",
+   "name": "回到推荐后再进同一款",
+   "scene": "feed-return",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  }
+ ]
+}

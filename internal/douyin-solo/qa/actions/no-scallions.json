@@ -1,0 +1,100 @@
+{
+ "steps": [
+  {
+   "id": "feed-enter-detail",
+   "name": "点首屏进入客人说了不要葱",
+   "scene": "feed",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  },
+  {
+   "id": "instructions",
+   "name": "打开具体玩法",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.119,
+    "y": 0.19
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.225,
+     "y": 0.38,
+     "width": 0.55,
+     "height": 0.23,
+     "min_fraction": 0.58
+    }
+   }
+  },
+  {
+   "id": "understood",
+   "name": "关闭玩法说明",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.695
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.225,
+     "y": 0.38,
+     "width": 0.55,
+     "height": 0.23,
+     "min_fraction": 0.58
+    }
+   }
+  },
+  {
+   "id": "play7",
+   "name": "操作客人说了不要葱",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.704,
+    "y": 0.653
+   },
+   "gesture": {
+    "type": "drag",
+    "dx": -133,
+    "dy": 117,
+    "duration_ms": 603
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.1,
+     "y": 0.754,
+     "width": 0.79,
+     "height": 0.141,
+     "min_fraction": 0.016
+    }
+   }
+  },
+  {
+   "id": "feed-return-reenter",
+   "name": "回到推荐后再进同一款",
+   "scene": "feed-return",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  }
+ ]
+}

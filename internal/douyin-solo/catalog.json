@@ -1,0 +1,146 @@
+[
+  {
+    "id": "last-pearl",
+    "title": "救命，我是最后一颗珍珠",
+    "hint": "滑动珍珠，躲开吸管",
+    "cta": "救救珍珠",
+    "tips": [
+      "贴近冰块，借它挡住吸力",
+      "松手后还会随奶茶漂动"
+    ],
+    "levels": 36,
+    "cover": "covers/last-pearl.png"
+  },
+  {
+    "id": "hotpot-escape",
+    "title": "火锅里别装熟",
+    "hint": "贴住冻豆腐，给虾滑降温",
+    "cta": "下锅救虾滑",
+    "tips": [
+      "拖着虾滑靠近两块冻豆腐",
+      "留意熟度，别让自己煮熟了"
+    ],
+    "levels": 36,
+    "cover": "covers/hotpot-escape.png"
+  },
+  {
+    "id": "polite-mosquito",
+    "title": "这只蚊子有点礼貌",
+    "hint": "按住喝一口，变绿就松手",
+    "cta": "偷偷喝一口",
+    "tips": [
+      "轻按住，等信号变绿就放开",
+      "看到巴掌再跑就晚了"
+    ],
+    "levels": 36,
+    "cover": "covers/polite-mosquito.png"
+  },
+  {
+    "id": "yolk-run",
+    "title": "我不想变成荷包蛋",
+    "hint": "拖动手柄，倾斜平底锅",
+    "cta": "开锅试试",
+    "tips": [
+      "移动左下角圆盘，控制蛋的滑向",
+      "对准目标，右下角还能颠锅"
+    ],
+    "levels": 36,
+    "cover": "covers/yolk-run.png"
+  },
+  {
+    "id": "candle-dash",
+    "title": "求你别吹了",
+    "hint": "左右滑动，把火苗传下去",
+    "cta": "守住火苗",
+    "tips": [
+      "看风向，赶在蜡烛熄灭前移开",
+      "把火苗带到旁边，替它重新点亮"
+    ],
+    "levels": 36,
+    "cover": "covers/candle-dash.png"
+  },
+  {
+    "id": "spin-cycle",
+    "title": "这件毛衣不能洗",
+    "hint": "按住蓄力，在绿区松手",
+    "cta": "捞出小毛衣",
+    "tips": [
+      "等指针落进绿色区间再放手",
+      "注意剩余次数和滚筒转速"
+    ],
+    "levels": 36,
+    "cover": "covers/spin-cycle.png"
+  },
+  {
+    "id": "no-scallions",
+    "title": "客人说了不要葱",
+    "hint": "夹住葱花，拖到碗外",
+    "cta": "我来挑葱",
+    "tips": [
+      "从葱花上按下，拖到碗外再松手",
+      "看一眼小票，别夹错配菜"
+    ],
+    "levels": 36,
+    "cover": "covers/no-scallions.png"
+  },
+  {
+    "id": "wedding-bleep",
+    "title": "婚礼直播消音师",
+    "hint": "红句按住消音，绿句放行",
+    "cta": "来救场",
+    "tips": [
+      "点开始直播，按住拦下红色台词",
+      "绿句及时放手，双麦时可左右滑动"
+    ],
+    "levels": 36,
+    "cover": "covers/wedding-bleep.png"
+  },
+  {
+    "id": "bag-exit",
+    "title": "电梯到了，我的包还没到",
+    "hint": "拖动橙色背包，挤出电梯",
+    "cta": "帮我取包",
+    "tips": [
+      "按住橙色背包，绕过乘客和行李",
+      "从下方亮起的门出去，中途可以松手"
+    ],
+    "levels": 36,
+    "cover": "covers/bag-exit.png"
+  },
+  {
+    "id": "hedgehog-salon",
+    "title": "给刺猬烫个头",
+    "hint": "顺着箭头卷，做个新发型",
+    "cta": "开始做造型",
+    "tips": [
+      "按住亮点，沿白色箭头卷到末端",
+      "做好后拍照，选关页还能回看"
+    ],
+    "levels": 36,
+    "cover": "covers/hedgehog-salon.png"
+  },
+  {
+    "id": "moon-mender",
+    "title": "给月亮补个洞",
+    "hint": "顺着裂缝，补回一轮满月",
+    "cta": "开始补月亮",
+    "tips": [
+      "从发亮的缺口开始，沿着缝隙慢慢走",
+      "填缝、磨平，再为月亮描金"
+    ],
+    "levels": 36,
+    "cover": "covers/moon-mender.png"
+  },
+  {
+    "id": "shadow-shift",
+    "title": "我的影子不想上班",
+    "hint": "移动太阳，找出偷懒的影子",
+    "cta": "找出偷懒的人",
+    "tips": [
+      "左右拖动太阳，观察每个人的影子",
+      "点影子不对劲的那个人"
+    ],
+    "levels": 36,
+    "cover": "covers/shadow-shift.png"
+  }
+]

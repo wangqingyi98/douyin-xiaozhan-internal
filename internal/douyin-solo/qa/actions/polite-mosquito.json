@@ -1,0 +1,98 @@
+{
+ "steps": [
+  {
+   "id": "feed-enter-detail",
+   "name": "点首屏进入这只蚊子有点礼貌",
+   "scene": "feed",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  },
+  {
+   "id": "instructions",
+   "name": "打开具体玩法",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.119,
+    "y": 0.19
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.225,
+     "y": 0.38,
+     "width": 0.55,
+     "height": 0.23,
+     "min_fraction": 0.58
+    }
+   }
+  },
+  {
+   "id": "understood",
+   "name": "关闭玩法说明",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.695
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.225,
+     "y": 0.38,
+     "width": 0.55,
+     "height": 0.23,
+     "min_fraction": 0.58
+    }
+   }
+  },
+  {
+   "id": "play3",
+   "name": "操作这只蚊子有点礼貌",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.86
+   },
+   "gesture": {
+    "type": "hold",
+    "duration_ms": 620
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.13,
+     "y": 0.72,
+     "width": 0.73,
+     "height": 0.155,
+     "min_fraction": 0.05
+    }
+   }
+  },
+  {
+   "id": "feed-return-reenter",
+   "name": "回到推荐后再进同一款",
+   "scene": "feed-return",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  }
+ ]
+}

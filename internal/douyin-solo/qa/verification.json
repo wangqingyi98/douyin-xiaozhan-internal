@@ -1,0 +1,1532 @@
+{
+  "tested": "2026-12-28",
+  "cli": "1.3.1",
+  "sdk": "3.0.0",
+  "orientation": "portrait",
+  "games": [
+    {
+      "id": "last-pearl",
+      "title": "救命，我是最后一颗珍珠",
+      "levels": 36,
+      "package_sha256": "0777ddec47d36a3f17b450dacd77a41cbd053291e6c54dd411c37ae6cbb14239",
+      "code_sha256": "400e686323cd0a0e59020a5e18f38b17d3a523952186961eba942b7e72043b4c",
+      "zip_bytes": 1466569,
+      "main_bytes": 284761,
+      "cover_sha256": "2b55516fd9eefb4f47e5046da1b4f62ab61672d1ad01c90befd261b1a2d88865",
+      "feed_sha256": "c711ddfa37b2bf377fe96efd53d7ee694470ef1ad002e9e1c1b0afd7ac6b1226",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/block.mp3": "487a5a9f4c06b875a22d4594eecec4cc0fde3d88724a366e88985e35a83b1ae2",
+        "detail/assets/bump.mp3": "38512042675f02363d2572398b3029779438deaae5c942b71cfbcf31dfa316e7",
+        "detail/assets/caught.mp3": "f6a512977faef08b22a9cc0808d35561468a572596d42f8082a690086b89f892",
+        "detail/assets/eddy.mp3": "033c54e71cff83531ec9763b26b1dc343737393423dd916fa75be54d602eec51",
+        "detail/assets/glass.jpg": "9b54c78269d15ba9ad1343980c7880ae7b431e2577305d0f186c8568b4f76346",
+        "detail/assets/glass.mp3": "e68b4ba811b5cd170af287f0f235accd25257ce35f6d52e3c01e781759d2f62b",
+        "detail/assets/gulp.mp3": "37298252d51b5ea12fbbbe77ba1350e2b4b315b3d8962a67cf1e079c2e621173",
+        "detail/assets/ice.mp3": "869b64f8e712608c1de6949da94f202e5dd5f8136cd7e9cf99a62588a474b778",
+        "detail/assets/ice.png": "7e8b88952048f7a3fe2443eeb6b174e3eae1ad71ecc1d36539165925ac382de6",
+        "detail/assets/lose.mp3": "3a7ee2982466d701bc5665ec568596b25a14d55023f471d23ae41222d501fc0a",
+        "detail/assets/pop.ttf": "3e7900388fb7cd47b823e31b4821e9d8f43324a345042ade4922787b8cd704bb",
+        "detail/assets/release.mp3": "dcffd566629a8db3b70bd58c593b8f4b44966e0ba93705d28feae42f2f375fb7",
+        "detail/assets/reset.mp3": "f5fc82d46e0faa5093748978a4110ea22e6cbb62d1b30f61aa01275a046f997f",
+        "detail/assets/sans.ttf": "befe29b6270b8838890cad0bb4ee2ecd481d249566dd3615b27a44412e4b9b8d",
+        "detail/assets/shake.mp3": "0f1535042db2ba691b0ad69897d2e446009de3ec3e4186ce8bcbeb9071e750a8",
+        "detail/assets/slurp.mp3": "17cc9dcd34ea6da8d1cf824cd8ec8d848f6766c3eeec7db65249c46d54f2eb06",
+        "detail/assets/start.mp3": "fc2e4328d60e92d9d9cce46c067ab1a57cd21ee20d3480b22542bf61465971ae",
+        "detail/assets/tap.mp3": "a41da795ef6ccf9375596a466cf679fb86daeb7336d7b6bc2ce9a4a83ec715d7",
+        "detail/assets/tea.jpg": "d10fabe72df92d332dbd4c3e79bdc627e239f3e2c4f4761c3fbaa810a51a7681",
+        "detail/assets/tilt.mp3": "aeab3bc8413da363f20371e9a448e29f472ab74a4c8732ccc44b711d3169f7e7",
+        "detail/assets/tube.mp3": "48050b71f2577c0c688860e51661cb36e6e2cd95c8fd3171e73e29f5f4018ecc",
+        "detail/assets/warn.mp3": "644108585d0b4c5f3bc22225898a9b6086e1b187bc9d7ef1485c92af2751528d",
+        "detail/assets/win.mp3": "2694f762f8e8913a3c70fd6eb1a393dfdf004f5dc2175b009896985317a97b98",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "47dd5cbbd24746bcf69180ffeb7acdf5f989b8e91d0d8252ab48e8da8f815897",
+        "fonts/heading.ttf": "b1c590e11340569a36d34b2acfcab06750641aef47ec866e9c08642fbd92205c",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "d463c73b43134496633f3bc489146bce9f69ef28070bda451ecc26b1a96a254f",
+        "index.html": "26b370fdaffd9d700a8bace384105f71e82de39df7411a3037d3854f468086a0",
+        "main.js": "d3dcf17b5e11014bcd547377cc1092c042e10f522b357cf32453c51b6ed86ae6",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "1758cede7e9cefa1269d0d45b18a44ca7c096d73f0303089488b2b14fc4fc8ea",
+        "scenes/feed.js": "7a130b418e4ff46741153ba90c6a4d5be7fb19904caf9ad26cff0487eee290d6",
+        "scenes/game.js": "68989f81e702b64c212e5a461f527a1585fa2f8724180e9155dafa03c0204567",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "container.canvas2d-gradient-alpha-bleed": 1,
+        "container.offscreen-canvas-allocation-burst": 1,
+        "api.escape": 4
+      },
+      "assets": 21,
+      "mp3": 18,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 0.999
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 11,
+            "sent_events": 30,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 0.999,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 11,
+            "sent_events": 30,
+            "center_non_black_ratio": {
+              "feed": 0.999,
+              "detail": 0.998,
+              "feed-return": 0.999,
+              "reenter-detail": 1
+            }
+          }
+        ],
+        "extra": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 6,
+            "sent_events": 20,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 0.998,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 6,
+            "sent_events": 20,
+            "center_non_black_ratio": {
+              "feed": 0.999,
+              "detail": 0.998,
+              "feed-return": 0.999,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    },
+    {
+      "id": "hotpot-escape",
+      "title": "火锅里别装熟",
+      "levels": 36,
+      "package_sha256": "d64a0655ee303f742e64bf456221b45203453fee3c52dfda9d979e3a3fbaf9d1",
+      "code_sha256": "b68910b0f31913d3a81f139e31c880a1b02889441647de59de1bfca05954e97f",
+      "zip_bytes": 1325646,
+      "main_bytes": 295783,
+      "cover_sha256": "f2dec96d0e98f9672428819a1f9f9c386a5263b076a7295b1bbcfc04c5f3a3dc",
+      "feed_sha256": "9f10dd760d22800e00bfb7f2cef80d7caf1d1a4bb8485e732d4fd1d33aff04e1",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/atlas.png": "d8c6583a82d7c7b859a65ac847cf6c03be2fdcbc5b20f1f4abb8031c52a7c9ba",
+        "detail/assets/boil.mp3": "79c788db321e3f8968598b7c4ecd0cef1ad54c4b45d974770b1fc57669353149",
+        "detail/assets/broth.mp3": "f32607be1ad5a26acc06ae65fe1edf871ec33554c030aae52328dccdbeaa814b",
+        "detail/assets/bump.mp3": "6beebc65d48ff0f855d64e0617073f07514e37ce88396e818bbb86e5b2b9e27a",
+        "detail/assets/caught.mp3": "ae6196b58fce646c7c69c947081f54bd996325d39a090c5ee3621fba673ca556",
+        "detail/assets/click.mp3": "7be800681225d8fe844a90dc29d8a10cf22455af64806c8b3278e2ee91ba0f35",
+        "detail/assets/cool.mp3": "413c671b6dc05a7a473b279ac282cd26bc334f00ece60f4206cc8f7a7e1da8ca",
+        "detail/assets/escape.mp3": "1c38491edc4e95318f9a2a3e60915b9f6535b9921a3d98c6c9190b4e6ae693bc",
+        "detail/assets/frost.mp3": "7d9577a7ebdb11d95e870e823060747aa51a5a0d8c37e5a533adf301292b311c",
+        "detail/assets/ladle.mp3": "7c5d605c84379b831c1de6257a3dde0ef5858daca5751e1cfda948864577f8cf",
+        "detail/assets/lock.mp3": "3d0f74c966fe74885c1ab1f8c2912b71d1a3049521e90cb9b5d66008e45161eb",
+        "detail/assets/lose.mp3": "ff3b0875c8972d942fa159b1509eed204954a93db0728fadb02ed387cf94f076",
+        "detail/assets/pop.ttf": "df2d20c1daa2ff3ea45b26d0d217c3ede1c7e147187d08d6b5c35a234d46f6bf",
+        "detail/assets/sans.ttf": "986e6356ce0114369ce0a917e4299b80da639afbb489d4ce209a018ff758de73",
+        "detail/assets/scoop.mp3": "30f88fc82b41ea9f996d32a3a6a1c8ac5752f4b2ebc398d4735167fb0e19625f",
+        "detail/assets/start.mp3": "ac304711865c8bb34c4457d94166bc08c15f5e89548347c55d69c78e33addedb",
+        "detail/assets/table.jpg": "401b727d3c939bb09bc250f78699f8054508e1f2127a28f8ccfb1a19c8fe403b",
+        "detail/assets/warn.mp3": "ce3eba5a438fc27bf35311373b12228342fbb7b57ca318acf55f2bbbc50e65e6",
+        "detail/assets/warning.mp3": "bb6de42d3363e90fb571f7565a4150210ad6df81a8122f1e5d55c18083c79d3e",
+        "detail/assets/win.mp3": "50adb2e1bbdb7ca508d36191771b246bcf6e292ffdd5a15a980fffc9c6ac3520",
+        "detail/assets/wrong.mp3": "9d1ecc096b60764455f070edddf465c6b5d362222a3668402308436918fb6783",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "f558d2ac869566bab1dcad505532473dfa2c17a45bad6b6ee872a1325a27cdd8",
+        "fonts/heading.ttf": "3eb70696da78bab4ea907df8982e43b7b71f7d81d00d3370f6c920f290745899",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "1a8eaf9c062d04cf18c1d21e2ff62f4f3af186f7ff90010b752726d78ca27df6",
+        "index.html": "8837eacd193ab8ad62a9ab9b52cd9074f12bb8a3649eb170512cefe6b718c6af",
+        "main.js": "9ae60c3114cd6adf8254c72f7c162f896411840521d903c4dac8a0f68e46d6da",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "8eb086253b46aac047b9679c8067e9b58f25a5614c503204ea339aa58801db9f",
+        "scenes/feed.js": "71e3d72dc3a5efe457f6b0c82a5b9f3d7afd59d9efd985c6a1aabdfe40e762fc",
+        "scenes/game.js": "a9628c646c6db69df34edeeda4ed4a5444e44e9b13ffcc872a1395f4c364a7b1",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "canvas2d.review-destination-in-bounds": 1,
+        "container.canvas2d-gradient-alpha-bleed": 1,
+        "container.offscreen-canvas-allocation-burst": 1,
+        "api.escape": 4
+      },
+      "assets": 19,
+      "mp3": 17,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 0.966
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 18,
+            "center_non_black_ratio": {
+              "feed": 0.994,
+              "detail": 0.968,
+              "feed-return": 0.994,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 18,
+            "center_non_black_ratio": {
+              "feed": 0.993,
+              "detail": 0.967,
+              "feed-return": 0.993,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    },
+    {
+      "id": "polite-mosquito",
+      "title": "这只蚊子有点礼貌",
+      "levels": 36,
+      "package_sha256": "92da1a2e1edb4ad80ae4e6d63a358f4bd0368454531e76fbd20cdc020d0af97f",
+      "code_sha256": "42af2ed59568a699893ba7850412984a9e395ea5e29b578453d94ba65d75b765",
+      "zip_bytes": 1130471,
+      "main_bytes": 232767,
+      "cover_sha256": "1da95e21d7e71e4ca9bf7fa3387949a17fadde0969e9557731f888d5a710dddd",
+      "feed_sha256": "245b7d10216d274c8ace84ac595249836ff4d9efc97cc9e8e03624bec7f4e10d",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/arrow.mp3": "c3524b6450e5d87c496444694ed984768018694fe9eb4b5881cf7f65a09ae9b3",
+        "detail/assets/bed.jpg": "8c06742155d721e92a425c049dd9f7620b24336f796100ff5afbba2c27e24ef8",
+        "detail/assets/both.mp3": "68dff2b76d08e9e02404ad61dd7518300ea219d8517010c3846140dc17e17660",
+        "detail/assets/bubble.mp3": "5fc73c092a736a05632cd99755fa354fcc4a2dcf582a5d3b7ca0f64bb130816d",
+        "detail/assets/early.mp3": "ffc1d989f730b8580cf8114d0473c77586ad364bafdc5668cf0121d22803df3b",
+        "detail/assets/full.mp3": "5371975c33864939ab89750a0dd2018fa7b617a62759c8b88fe27a70eb76dc86",
+        "detail/assets/garden.jpg": "f9ed6a593ff085982ca8ea09107514f89fb4147a855cc6ad99e5e0c55efcc3bd",
+        "detail/assets/hand.mp3": "018cf58e6b39d6ce404cb9561cae96d948051568a11491d15613d417bd2becf3",
+        "detail/assets/land.mp3": "4670c36152415636568ca45d683a17301b8987b604f680b152c3671ddf089f27",
+        "detail/assets/lift.mp3": "8891d6dce36ad1604032d0445570a57f7567f1b00ad3ca3069f717f428dbb1b3",
+        "detail/assets/loft.jpg": "21b70cf415416f06363f9e4de1f835c014e22703b60d5fdf1906a1688316be5f",
+        "detail/assets/lose.mp3": "5299d91f76fa688195e4f8e6e557d41d2ecdd8e6a1244574060dec1ae58e016e",
+        "detail/assets/move.mp3": "fbd7ac9793cdfe61607044d14305196a52e74ef97cc31a9b4e385cfd67c9fa5d",
+        "detail/assets/paw.mp3": "ca3efeac60b45b53b0d9909c2bfaf91e69440e2b92f6c7e90d11479c1c6061d0",
+        "detail/assets/pop.ttf": "e16b85ea5ebbaee6d246aa481ccd1766f46f381cf46f38785dfc676e2b0fb26c",
+        "detail/assets/safe.mp3": "c9e61ba7794b190f3eddeaf283e637a5efb5f7348070f3a606d5f5eabe1c2e7f",
+        "detail/assets/sans.ttf": "581acdfa2d9ee53cb866c6d58c9552d0de2a394edbfeba1f44f9656681e9245e",
+        "detail/assets/smack.mp3": "7b7efceb034ed6a6002ceeb98e2381877b413a93c5ebbcdba1ce24972051aba9",
+        "detail/assets/win.mp3": "827d5464e6a69cd9a7dfa057ea5ac137f141ba4710f5024b475ddbfa3b0eb5bd",
+        "detail/assets/wing.mp3": "7e532563a405777f3a37bcf7ccc25abf942250ef09a655ac8b756e057d56f7e4",
+        "detail/assets/wrong.mp3": "d44c3eb2d13b9d90a9fc773146e5d9d9bddb4c9eb7ffabee98f003766ae55652",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "2d1c241ec2781b1da340f4969838a43f851f8c6aff8da513ea5eb80a929c08b5",
+        "fonts/heading.ttf": "c438b09fb4feacba718b37f1c4b6d476adbb42b3d66f293d97fcad841dc83efa",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "117fae53d31d4590781a9f8266d6167ccff545dfa9cf5b3f92758c2168b0f64a",
+        "index.html": "05079c04c9b0174537178cc7b5116e48bceed5e8e119bada4957b287b0c1dde1",
+        "main.js": "fd1fe3e5dedb7461f0e4fe151c0c93033c1d27f63af34d64c692e4abac85b6f6",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "2a5defa36b02f170d8bbcefd053f218435974b89d7f8631f9018c6040b71158d",
+        "scenes/feed.js": "3f5987cc93f678e11426cbf7b637de0e0249f7d5dcdc3eb63303bfdc57320a09",
+        "scenes/game.js": "87cf5867d61b2d8e4a917aab4b8c88be7e60e199a4ef6a8a07174e8214571c39",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "container.canvas2d-gradient-alpha-bleed": 1,
+        "api.escape": 6
+      },
+      "assets": 19,
+      "mp3": 16,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 1
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 10,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 10,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          }
+        ],
+        "extra": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 10,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 10,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    },
+    {
+      "id": "yolk-run",
+      "title": "我不想变成荷包蛋",
+      "levels": 36,
+      "package_sha256": "5ae4b859574a8bcd11096216002ed846438fb8d5d534e290b10029b607f20a69",
+      "code_sha256": "c7af84e224ca074a25f94fa1b2ae339880d9e476c86ce1bff335164931e8ce22",
+      "zip_bytes": 1309246,
+      "main_bytes": 305564,
+      "cover_sha256": "e327a0d54c1143b3317e6a48071eb7920920416708be050441a4b8ba554c7966",
+      "feed_sha256": "1a64a836d9e5e8717c75c94a9e770bf3abca2226429e54662db9d10de94e8a02",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/ambient.mp3": "336b569645caa57c616f55ce4ab5e4296819a70b3accc2a7a7a78fd1b5a227d3",
+        "detail/assets/chive.mp3": "ed01e3254476812841e505ec493c70216ce393f8511ac8334e12040a08dae97b",
+        "detail/assets/clang.mp3": "0f9444fd21ecb3997d315f68624162bc087ac4f4369f69fdde7a030365a68800",
+        "detail/assets/crisp.mp3": "30cda7875c1e15d0b6be9c24e16a71c48361ab9863afb9c027f27b4d1651c6f5",
+        "detail/assets/fry.mp3": "c60d575b280afa077e7ab12e5d00b90e60a5d5918fec52d6c01db01db8b4cbf8",
+        "detail/assets/hit.mp3": "657958f37f57e88fa82901ebeb9ccdb9f9877fd7aac1693f8893ca2f47a18d35",
+        "detail/assets/hop.mp3": "30698a1ce0dab03c70dd7985391d52b857e78f9eb4debe9bfa92984143465b92",
+        "detail/assets/kitchen.png": "38cc42c02f2383605d7697b6149d1d5fe08b0315008a9c4730202555d2d58ea4",
+        "detail/assets/land.mp3": "92eeaf3d7f8215782358b245e67ed51ca3151e0cf5e36418571dfee04afc4b74",
+        "detail/assets/lose.mp3": "7702c6d434272975d493212cd6f7a9b6ced9744ca7355014feccd61444d562b5",
+        "detail/assets/pan.jpg": "798cf762c7ea6a8b83c05be9c950a6d63e4910b812bc15f5cdeeead284718961",
+        "detail/assets/pop.ttf": "55171e45f9f8b17839927cee300c4867b3bf702a98164db89f98995e08ef2be0",
+        "detail/assets/sans.ttf": "808256f0178b2eef5eadca94e7acfdb57ba009fbcf4fb9b8530c71e5bbf4007a",
+        "detail/assets/silk.jpg": "8fe4317aec3d10fb22dbadd8421f8b6151dc00d5f076762c7f214f22794c86da",
+        "detail/assets/start.mp3": "2027c4626592c43610b2df6ae99eb969a3d6db9ccf31206af921a58521509573",
+        "detail/assets/steel.mp3": "7f1613fca61c4cfc8b7448379ab145a8ddf8d89fe887ac38fe8daf0f0df4d4de",
+        "detail/assets/wall.mp3": "2227d14dca796cc9ca66a7611020b0b37b319f1157da3d5c0fb22ca1ccf015ae",
+        "detail/assets/warn.mp3": "47e1a08df9c9f829f4c6be513617f918607776eccf391d1194e54d59655b406a",
+        "detail/assets/win.mp3": "484d24ff6b8a21668e3c734391caa979f0282e72529a784ac9fe069a1b3bcacd",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "2db05ef4932263ffdfac7ccad4e2572c1b97f24fafc5622f53338cd1911526a9",
+        "fonts/heading.ttf": "b79eb619b0fda7a84f6655817675d88bbc208b18f3ffae070ff0af2df8b7d0ce",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "5c4e9171382ecb8ea05f2d093ce642162c31036d8333d5bc2beaedd42d8988df",
+        "index.html": "5b2e8dda72112e1a0b9a736bee90c970a35ebd9775d4b7dabb3bfb3b023639af",
+        "main.js": "cd2954af10c4a9063ddde7e1b226beac53d6c9939633015f0bf15cbcae665eee",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "cbce5a746bd30717b25b88593b9ed7766605b56ec1bccdaa4ef23f88ad13a06c",
+        "scenes/feed.js": "48438b954028e7be0cc2685afe270a56075de61da08afb4d14b5ecfbf8f68dfc",
+        "scenes/game.js": "e8466e8c2f806fed994a1073f025e317cf98c4b8d2787c9709e1ae2c1a89ccb8",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "container.offscreen-canvas-allocation-burst": 1,
+        "api.escape": 5
+      },
+      "assets": 17,
+      "mp3": 14,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 1
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 18,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 18,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    },
+    {
+      "id": "candle-dash",
+      "title": "求你别吹了",
+      "levels": 36,
+      "package_sha256": "b340aefd3a8acbadcbe30936428ddcb85ca9b9333d0abaf0317f3fda86e90459",
+      "code_sha256": "fcd00705d8bd55099139b3ae712616ea0c0cfd0b1a88c5a3f3ca78138ea96673",
+      "zip_bytes": 954331,
+      "main_bytes": 217619,
+      "cover_sha256": "34a5556926cb0609d5f288140907bc44af46c4a3e474b52bd3f360bff5a9d9f2",
+      "feed_sha256": "6ef3a817397e7ca23e1e235e815a49df047bad463670cce47317fbc0561f7303",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/begin.mp3": "88a5f1ed7ad2dc2e13045f4760ca90df465c5aab766f4dea46ffbec3c04bce86",
+        "detail/assets/berry.jpg": "ac1b90e0dc56339c244de31950f8ddabdaa38a55293e48391e2c3e95dd43fdd5",
+        "detail/assets/endWind.mp3": "bc4316c6462fd54364bede9e93cdce9b093b19cac9ed83e329a862fe7af27fa7",
+        "detail/assets/feint.mp3": "4749dcc76d27c4eb81b9d6328b792b5e414cfb01e378c90b5ebf377ac92dac82",
+        "detail/assets/gust.mp3": "26c649409d9134fefa6a72aedd58cba5b36963c11e81db8fdcdc710663e56fde",
+        "detail/assets/heat.mp3": "5c96c6f22f8d5c913a041eeadae3f1a325e2885a8c2432587d63f108f917ff51",
+        "detail/assets/inhale.mp3": "1ac4b6a0f10897ead5bd1cb9f407b163dd3a42e49e4cb562a31464bae284119a",
+        "detail/assets/light.mp3": "12653f1fae5a814d9f1d661b5379ef6209d93b61b0ab9e6b5dae695b0b09130e",
+        "detail/assets/lose.mp3": "e0e5cd9ddd701fd6ac195521e5e68432d88838c7b075fb31e85534cf02090f89",
+        "detail/assets/out.mp3": "e3a1e27023d6d016c25405415c05396f6118d1467c653d16bf63b2e86cd75deb",
+        "detail/assets/pass.mp3": "2ef320cbe1e46f93b770e17c803c05013e11da3b2773385ed128ddeefe26e319",
+        "detail/assets/pop.ttf": "b4b6525a334840d7dc4c7d196ab65719ad7cafd0e57ef906e6ad4481f12eb9b4",
+        "detail/assets/sans.ttf": "e7389c9643e7f3a5d268612b583a66f02b49c2d10437e7c0333b3875d1c7ee7e",
+        "detail/assets/save.mp3": "fd5a46897f1891c393c216cfd14d617626aba0198f0147672cd5a67ce85f4973",
+        "detail/assets/seasons.jpg": "ef75925b3d96bcda93e9fd04bbedf6a460732510235b86d8152431eb9287b183",
+        "detail/assets/strawberry.jpg": "954207adf7e120df0c7f31007919f439750fd07b82ddbd433828d9a1a6802ecf",
+        "detail/assets/win.mp3": "3a5deed16705573157449b4b6647dba3d968103817dc51f6921edb9d44520167",
+        "detail/assets/wind.mp3": "d5e7d1abd54dbf11bc648c79a555bab55089c7618d847f8114ed4a72dee7a86e",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "65ad19b0da2aa5fff056a3daa8927ad2f9c03eca1f960cb04be1738c35e0c6e5",
+        "fonts/heading.ttf": "2b25c34dfed1f2eab1100ec213f53e777da8d06a98eb6eb6f22926d8b83968a7",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "5fc4236286eca5acee09137a606744f23fa1b7fd61b986180943002c109baf6c",
+        "index.html": "bd6e9a2e7f28feba1422cd6a0c82973cdb6559ef2884e3ea8b6b9b014c03b80a",
+        "main.js": "92af3e9324cfa8c4449e85cc600ab37e1ced8c86643f41a11f49c07e1bf29261",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "adc112f878fd4a9e9a60e7272aba9aa557edbc1e9bb9bf8c23222432d181522e",
+        "scenes/feed.js": "08dd71bc7e5723899746250a6f05ec709ac9292443cbc074aaea2510b5c2d7d8",
+        "scenes/game.js": "672aa96b39a8e1b530b24d0d56668be3592e0c9cb40df15c588df992a507fef5",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "container.canvas2d-gradient-alpha-bleed": 1,
+        "api.escape": 4
+      },
+      "assets": 16,
+      "mp3": 13,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 1
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 18,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 18,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    },
+    {
+      "id": "spin-cycle",
+      "title": "这件毛衣不能洗",
+      "levels": 36,
+      "package_sha256": "d966d43a9f8618ecaaca23460f4f2a4b53ec48103775bda6c988636340fa1a3d",
+      "code_sha256": "fdef4d39bf512b518ce16c08ac74f5552b69fc2ca6ae059698e30d63bb7be67d",
+      "zip_bytes": 1435132,
+      "main_bytes": 266283,
+      "cover_sha256": "825af3158bd71ce94956610b5a46e8f4b523f5e8536c86f0dfaa3b1deb88adb1",
+      "feed_sha256": "cccaf6ea7aa56285bf1ab46b31a12ecacf1e40805565d5b1194116412af9e6d7",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/ambient.mp3": "fbb76eae67f8522607f1f3404ad0835610ca41314957978dfba5ea4a9faff381",
+        "detail/assets/brake.mp3": "52151c820d3e36ae0371b6015a65ddd44f6b0c7528936f9302fd03d732edd880",
+        "detail/assets/catch.mp3": "dee89876c8bf28c19fbff5defd61f994dc8d1e49bb77606d32a15533ba86e542",
+        "detail/assets/cloth.png": "5c4fc3017ee42761e328fba222fc48505d15e25537984e3c38024e3248698467",
+        "detail/assets/dunk.mp3": "d883a8d223393e79244574829253eed5064c440e1afdadf76f46e1c7091757d3",
+        "detail/assets/dye.mp3": "9be346aa9459186ee674d70edfe453719cd530ad2685536caa305a1f28495145",
+        "detail/assets/grab.mp3": "6269d40d84dd64b6ed9980cbecf6c72526b849f98b9b2dac58a78fc17737921c",
+        "detail/assets/green.mp3": "01538b6ac950ba07b761616207d22ec4e2d19861249741b18d4f69bb8f02a466",
+        "detail/assets/lose.mp3": "14d2de673b870bd7ca6abadead28131429ea7374def2cf6d00b1338c27099f8d",
+        "detail/assets/miss.mp3": "4990b6948016e2fafffe05958290ded07faf49730e7949514eaeb5db04c982b6",
+        "detail/assets/pop.ttf": "f76b43dbdcec7e274b21aec2658e2b24697d81d88cdc1739a8e09d4f854b8f44",
+        "detail/assets/sans.ttf": "1dfdccfa77386f0e0fae689da7f5f369dab34a19c730a38866aa9b9ac1015f84",
+        "detail/assets/short.mp3": "248a498bb8a753afbd857fb03a3568e5f25e7578f798ee58ea49ef8db3c6780c",
+        "detail/assets/splash.mp3": "f11e240df4509686dedf139c52a962843cad2deec23d02f18efcdacba93cff35",
+        "detail/assets/start.mp3": "a8efc43a6085ad8ad98ab94598a9234fcfff03b760ebc6794c24d8312398263f",
+        "detail/assets/throw.mp3": "cf5b55adfef10fe98c5c57aa99978a7d17c9df7eef830b182175848fa413e0fd",
+        "detail/assets/washer.jpg": "7b1276518da8a15b58548ae1970efc0acd5f57036cf7e8a3019c5f76fb3b5dca",
+        "detail/assets/win.mp3": "caa18f94affdbdbe77899aad63684ea9a7d1db42a6e28e94ae27cb507659343d",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "53ee92da860bfe702558042ff5e4c026805c5d65c27e286e240ab09aa8e6d1d2",
+        "fonts/heading.ttf": "05bca0acce6a751e51259a30ae37b6d47b34d96c4d591ec793e130b42b60746f",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "b55b13baa04ed36280fc9638a0e26a0b4ba8c298a2c60d47a5936092cf4a5c12",
+        "index.html": "e94d48e1491de3057754014b8999c44fd9758cbcd310b500db9407be1e896283",
+        "main.js": "1b04b448d8a40e1cf23b9ee4f49730b44e7793c343b3315985c853243e8bcae5",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "eaff0d6c6644aee72e6028c887799a788b33153ca2d8b5fc59db40cb259b8f83",
+        "scenes/feed.js": "ee24c25d0156a4915a7d1ac7cf868d270c303c8c38846a7376b397e367400700",
+        "scenes/game.js": "5c150d60e00db8991b6ba264b9cf77c5011ddf03353ea5452d9c8139780d2972",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "canvas2d.review-destination-in-bounds": 1,
+        "container.canvas2d-gradient-alpha-bleed": 1,
+        "container.offscreen-canvas-allocation-burst": 1,
+        "api.escape": 6
+      },
+      "assets": 16,
+      "mp3": 14,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 0.999
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 10,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 0.999,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 10,
+            "center_non_black_ratio": {
+              "feed": 0.999,
+              "detail": 0.998,
+              "feed-return": 0.999,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    },
+    {
+      "id": "no-scallions",
+      "title": "客人说了不要葱",
+      "levels": 36,
+      "package_sha256": "d99e611b4d7a034b3432a2f49d47828b0e124404f92683e9bd5682f55db375d8",
+      "code_sha256": "5febb03f9e8aed0282fbbe8f585a8cd22d05abe94eb0796ddbde7f2479de68a7",
+      "zip_bytes": 2107103,
+      "main_bytes": 276129,
+      "cover_sha256": "48bf77dcfca40368a66581844c20813eb99b354d8f7ae45ab0a9bc10e4f77190",
+      "feed_sha256": "6732951a000e2343fb7c47c77e4a2f450e4ff7d171b0194a0a6503ca146f06af",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/block.mp3": "32bb2bff745ebe0e7a2045a54cc72c65b044fd00331b7e2d518b5f4e790515b0",
+        "detail/assets/bowl.png": "9394081017815b3fa08f94f9f2c782ac6cfde545392446ff143d9f720bede6c9",
+        "detail/assets/clear.mp3": "7b42166b2061519401c03e606451f2cd8b2aa66b8a8e3b7486d6b1c392ceeb06",
+        "detail/assets/cover.mp3": "d278137682d1d2efb80d7dc69926c28dd664ac1c2c36edb7e242973837b5f827",
+        "detail/assets/dip.mp3": "a1a9a68ece7e6a792336ba51575577d6a2d1cf90d428a26ebc368828ac6422f7",
+        "detail/assets/greens.png": "811387bcca21b879ec5cec15f34fbdeb1663563f39c6ac5becbe8f7febae175f",
+        "detail/assets/hand.mp3": "97ebe00d3d51049e88b1f0ddfa120cdba8fd9eb476eef60eb1744e388cd85e27",
+        "detail/assets/hand.png": "cafe6f03cefdb896a39db5ec8dddecaafe400cd387475123ae0ed3e8eae896c4",
+        "detail/assets/late.mp3": "03392dcb4180d43f58862ec77975dc7c2fd83e9083dee1d1a52fa4766be15f81",
+        "detail/assets/lose.mp3": "e587ec63eb27c147318bc91c7979ddbc5d5e46248efba4bd1b48dc5e8ab2f439",
+        "detail/assets/mistake.mp3": "2a95f94b9b2d32b9a06f10040e516d3c26276ea92ed6ab1e73796a4bcfa1b72d",
+        "detail/assets/pinch.mp3": "e7c1c181dd609e92787a792e288c47f94a23eb9298fba4b2355b5ed70592972f",
+        "detail/assets/pop.ttf": "c4fa1807d60fed99a8a40ab44cc4d231d3e0edaf4bdd146f86e18cb106c8796b",
+        "detail/assets/pour.mp3": "77eb6c927f067ce5b36c62709c4c56f68f652477ac82e5f90f8e589676b89cc5",
+        "detail/assets/push.mp3": "487e2d4ee34e051acc138cd90747f22d4a8ef0975fb0b43088b5254e03e6d1c4",
+        "detail/assets/sans.ttf": "d6c8ef2b0c1683acc57184ea80a8f76663c61e5a9a42b834dc6c8874da1a22d0",
+        "detail/assets/serve.mp3": "194925d509eb6320edbb562492480154539f8a86e96f52badb0a32e5bcc2fa13",
+        "detail/assets/soup.mp3": "fb063b0b183295ca1ef54206860e6b03741315b904724ae5da2261168ff7df92",
+        "detail/assets/splash.mp3": "698cceee997197bf54b3f10e72cbfe906743d1347980b67293147bd06534923d",
+        "detail/assets/start.mp3": "2fcf9c31588b912b42ca1f2f50fc1bb27d26727d7d30229a45eb0184ec578d95",
+        "detail/assets/table.jpg": "ed47d3a0be28933ec4c5ea6d0973bc52b47cdb7e1a5498c74212a71b7e2c0bd5",
+        "detail/assets/tick.mp3": "fff09f0e05a25a40e3e88e681e60e2a1c79366083e490d2e494bdb5f2a394c3f",
+        "detail/assets/win.mp3": "88a29f15fb47ab5a5781a66a9ddb5f429783c60533e6ae6a1633c8d54249322b",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "c894383f340b8ea4c8e696494936330a2452ad18bcb6c0c456c3a349b22f578a",
+        "fonts/heading.ttf": "d6e49f6efb600309483ad883691f02d83f15069d7b540abdb386b52ca4cb5a6c",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "dadd4985d8943cdf114ad87e225e9ac4dfd6f1d784712a972bebc4507c9b203b",
+        "index.html": "581258df583f4655e1b2548e57765d80560f9dbaa1b308b53fbcde57db3478ed",
+        "main.js": "b0495d8e180211c0567607db4d9d539ab2857f5bfada3ce9ecf5543b03fdf108",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "ffe448eff4d352eccef2a66ddd89d72b4285dcd0eac6877e7a5e0dcb5fd0d022",
+        "scenes/feed.js": "732a24630158cef4a8d2f3e7b87692c2b5f3d4fac935c546dd1582ec490e320a",
+        "scenes/game.js": "1991a1f9cde5b22db93b1b54ae271c9ee8aef107eaf33058f29d8b9bdaebfc23",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "container.canvas2d-gradient-alpha-bleed": 1,
+        "container.offscreen-canvas-allocation-burst": 1,
+        "api.escape": 4
+      },
+      "assets": 21,
+      "mp3": 17,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 1
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 18,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 5,
+            "sent_events": 18,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    },
+    {
+      "id": "wedding-bleep",
+      "title": "婚礼直播消音师",
+      "levels": 36,
+      "package_sha256": "d14e52b5e45f2fd4e270a56a2ecab2e87e21ce658a766352a765068af43e93e2",
+      "code_sha256": "8fc3a92ece88fb447ca9d71dfdb9275404339ded8acfabf92bc67dd2a5501822",
+      "zip_bytes": 2018448,
+      "main_bytes": 277601,
+      "cover_sha256": "a487dd06cf30dc9397fc20eb6ed613e01251330f44a9d97c724a8123134449b7",
+      "feed_sha256": "4f983114779ba90c61ae8cef7431b812def65b4059366a8ac8644bd02717c471",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/begin.mp3": "e8a81fd2cd928d7c5cfe5189bba296ad7e6dbbb853af7e834cc85f16ed7ec730",
+        "detail/assets/bleep0.mp3": "f213281ea5281691690719d601b19a181f2f98d1e083713dbd2d09461a6506df",
+        "detail/assets/bleep1.mp3": "d0618f06f48069168b0340a2192a5f38996dc9a1cd5de35e65b7158f5f1f18cf",
+        "detail/assets/cast.png": "3ea84aa0bf9cd297635ab919db603948e0479d9778f7673cf44e0ae1588c2a6d",
+        "detail/assets/cut.mp3": "863f5101044cf141aa6f07b16b357514835f10637e5f7e95cf03f9a59934dc79",
+        "detail/assets/flip.mp3": "201bb05a58ce6551b3dababf86537e7c6ceea14c0d98b2dad2e3451b68c189f6",
+        "detail/assets/lose.mp3": "049d7cdf86cacdcfe2217d6f73bf106e1a921f8bd3a9eee8ae30cdb06c0cc2eb",
+        "detail/assets/ok0.mp3": "d283cbfa280daf406209a303c71805ceb48e0f9667da90ac127f888e90b9e9b0",
+        "detail/assets/ok1.mp3": "baeeff6b0a9dda28a79f33a2a77a508bdd4d4003cc7ea78ec26da30e1f346ae2",
+        "detail/assets/oops.mp3": "e1bb5e8433301a4b0f08dbf81eae88e86319304b155936e9d40fd11ffe913a45",
+        "detail/assets/open.mp3": "aefb5f3353c4a5e887d92589ef76c24b0ca6ac11afea6bb4e21d7a757790550f",
+        "detail/assets/pop.ttf": "7ba3ff316df9fbc08352451fc5420325f0a99b827940adf84e28f6f699c64cf4",
+        "detail/assets/reset.mp3": "16fa8bd826550c6f1fec8cb2a79da762ca5567b0574e19141f504f5fff4d57aa",
+        "detail/assets/sans.ttf": "4d37396801d0d3253db386e4915dee506826eebf947dd2071a3d30e1c555cb58",
+        "detail/assets/stage.jpg": "fda23ebae14adb8803eccc8323edeaf496ed80d33a09890228127ccff0527356",
+        "detail/assets/talk.mp3": "fb0afd37f6bf53e7c33613f59b31cc7b31337db9b1da2a92850cd35bc1c3120e",
+        "detail/assets/tap.mp3": "61dd98685a65237d6c51022a7d61c6df8204e2b8e22933b631356df3bb22ccd0",
+        "detail/assets/win.mp3": "4df3f35b30728739d6b10a37df9f36bec8abe5dbe39373956717db3bf397e754",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "00d42dcceaa2e77011e9f5d0331e28da3e83fbde499daf59b55c6276ea0cd552",
+        "fonts/heading.ttf": "79f489db1cfb1de67c5e345a665c2864ca0dca4afab2d9fd23c18b49aa83433b",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "834972a26c9f4e029c11a0760ba5f0395a4cc71107f88a6120b592245d6c1dbf",
+        "index.html": "e12b5a5b54f243325116ae0588778f798384632192a0bed06508753731edb0dd",
+        "main.js": "e773c025357c5d76ece615419cf790430bb2e5aac0d4145f0e4d1e4e9ca47be6",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "0cd13856e32cdc17851547147e73ae5351e8de1b3214149a1453162cdb3fdc6f",
+        "scenes/feed.js": "3611a887bf6292a06ffca1021efd85ae9364722ce5ab584a9db127242450b57d",
+        "scenes/game.js": "e1ac0700bc60355204c2a188115709677d2faf146195b26a3839c0d167dc4c2f",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "api.escape": 4
+      },
+      "assets": 16,
+      "mp3": 14,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 0.997
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 6,
+            "sent_events": 12,
+            "center_non_black_ratio": {
+              "feed": 0.999,
+              "detail": 0.998,
+              "feed-return": 0.999,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 6,
+            "sent_events": 12,
+            "center_non_black_ratio": {
+              "feed": 0.998,
+              "detail": 0.996,
+              "feed-return": 0.998,
+              "reenter-detail": 1
+            }
+          }
+        ],
+        "extra": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 7,
+            "sent_events": 22,
+            "center_non_black_ratio": {
+              "feed": 0.999,
+              "detail": 0.998,
+              "feed-return": 0.999,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 7,
+            "sent_events": 22,
+            "center_non_black_ratio": {
+              "feed": 0.998,
+              "detail": 0.996,
+              "feed-return": 0.998,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    },
+    {
+      "id": "bag-exit",
+      "title": "电梯到了，我的包还没到",
+      "levels": 36,
+      "package_sha256": "0f72969d679bb9fa85ad399ae67c9791e8710b3deb7884e4011b8e165c2911aa",
+      "code_sha256": "3f216c49dc36b8af83e472f712baf658b4ebbddabc42ac4d7dc5f2ea8d602a87",
+      "zip_bytes": 1224157,
+      "main_bytes": 231269,
+      "cover_sha256": "8507036862028cd9f7137a90b70257ca31885327d8e988e931a8eaea7314c9ce",
+      "feed_sha256": "a5659d6d5d01ad70e683d8f878e5f8c4b304c987ab1e2312bbc502333ea15c5c",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/box.mp3": "d5e059b9f0e730e18cb158d81ea4a92d4ea40e578d3521e2541b27a3eaa7c36f",
+        "detail/assets/bump.mp3": "5db8951e5be1af6ebd0986abe7a98817f1848db7efe90865bb73144614e82447",
+        "detail/assets/clear.mp3": "79fcefbd25c8c2b2e0817554ae64b37a9e71a7e85766691ee3af0b8a0ee7b1f5",
+        "detail/assets/free.mp3": "0140314058350ddb21ee621271a4b746678ccf5ca020b010cef357d40a3a5a1a",
+        "detail/assets/grip.mp3": "09d97bbbe89a0e692d9206700db59ae51cab4ee18dc2131c264fc23cd5f65b12",
+        "detail/assets/items.png": "45bd671f9f08a16f1a9a819b2c3f0bf541408f262cbe4b083fd8c89cb52e3b3a",
+        "detail/assets/leash.mp3": "2eda8d72a1365abbf39f75be98828e3f2fe6dca3dae2cccc08da83cca5eb535d",
+        "detail/assets/lose.mp3": "5299d91f76fa688195e4f8e6e557d41d2ecdd8e6a1244574060dec1ae58e016e",
+        "detail/assets/pop.ttf": "67c44c630b8278bcd35f91e4af360d9e6873d6c0c4126642faff1df74b224420",
+        "detail/assets/riders.png": "8c0205f1567b1eb9703f4b90b115947ece97116df8ab90911d0e1f1d42772d74",
+        "detail/assets/rush.mp3": "445d6d98bf0a44e5e4469ac84cfba1853679450304477c71e13196e074f1d516",
+        "detail/assets/sans.ttf": "4b0d65ba4c61d52ba1a758582311b081f89410fe38c44df24b48576f6de02880",
+        "detail/assets/shut.mp3": "18a5ff324db27038133f29a692f5ab40ca016c6c362fb08b357aeee1b24e7fcd",
+        "detail/assets/snag.mp3": "9734488d2173d9668fee6a5aedb7d508f1f779efba0058ca9a5a651a68374cfb",
+        "detail/assets/start.mp3": "2159d6b0b340e273df43630caf616dd51fef0461039a9162f4fc4b7cf55912a3",
+        "detail/assets/strap.mp3": "d66b5f3b05a03956d0872cc74d0f5b88cfe5a082a88e30fe752ac89769506753",
+        "detail/assets/tap.mp3": "e96f477630df00a89358463440194ca593c5af669f8da7ac307eaef35f78c66d",
+        "detail/assets/tick.mp3": "c4e2d3e341f9d1842a4b021a0a453e6e792a312971e3dd2ab1a518c44cabd65f",
+        "detail/assets/win.mp3": "1ae0965f30216506fba4a1000bbfefbd6951228fb44d513ecdd1d24aa38df71c",
+        "detail/assets/woof.mp3": "d86d84807655c9fbb860d27607b2cbd73423448024964ee84e6db8421304653e",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "0ca3204339d22688fe5c12318f48ab5e14cfb74684385437a12875a1542f890c",
+        "fonts/heading.ttf": "83143a2ae36dea273514bbbbd84a634f4712a53b088731e5f0d9bf9a49238103",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "e4ce11aaf2978838c2b23395c030f7dae3a7d422033e9a457216af0d1f233ff7",
+        "index.html": "05879041789d8bbf017ad649ddb33a10c74669ca2f37510f79b3d38aabd8f155",
+        "main.js": "b4df10c4c5d51fc69716a67384365f5d2200fe59ac7450ea6f6814b009fcda81",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "9ea90f676f2ba3b13f980ab64808bd77ac399aa4f84a648742ed399b07784d2d",
+        "scenes/feed.js": "6c073a93e7f1c1c53faad67213271b5e5ba364a22ad16039078c122242e70926",
+        "scenes/game.js": "0cd9901f4dfea22a458dffd1962cf0c2089ab2d90946cc8b24e9359147b7dadb",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "container.canvas2d-gradient-alpha-bleed": 1,
+        "api.escape": 6
+      },
+      "assets": 18,
+      "mp3": 16,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 1
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 6,
+            "sent_events": 28,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 6,
+            "sent_events": 28,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    },
+    {
+      "id": "hedgehog-salon",
+      "title": "给刺猬烫个头",
+      "levels": 36,
+      "package_sha256": "d14b447828d1c0f41e73872e4056fdfbd98cee37de1b4809662a8605c4c7feb3",
+      "code_sha256": "d358e2a962f067eb7175161bb4825b168450cd09ba771a231951c1d12b8169a6",
+      "zip_bytes": 3356601,
+      "main_bytes": 290755,
+      "cover_sha256": "0967ea2d76587c59a22094d3478f1a8005fc7028893aa13441007921240031b4",
+      "feed_sha256": "295bdfe4e9ab73a90f03d4ec3184e597663fe06fe233e90b947758dbee1cc376",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/ambient.mp3": "12ca4c99d38aed495eb7ec7d8f3592df3fe2c6dfe214ae006e87cb72ac43763c",
+        "detail/assets/boing.mp3": "e97a5421fe6ee0c53f54450bfafb90d0f6cc2f93f01ed5ce29233e4141399848",
+        "detail/assets/button.mp3": "d28dbb75c11beabbff1732d883d72e23e38d1ccefe12fdc0184daecbcd55faca",
+        "detail/assets/camera.mp3": "e4850d5c90f0d9c06f6608c785254c3a5f65dc8867602bca09dbbb99971b481a",
+        "detail/assets/clips.png": "4274322f2bb3b7c70e9b818b7e5b376013c87f3860fa5520561a0ee18328390f",
+        "detail/assets/comb.mp3": "9d1e434b6b34e8090d43270f658e54a5b89078b214984adb3283b6ae90847ab9",
+        "detail/assets/cream.png": "0e869174e117244733879ba0487601a205b92038d5e7fcedf3a66b9e8c3e7349",
+        "detail/assets/curl.mp3": "f8875544be97c76dad188ed3273a30178781b09def1d7cbc928ed861d836c82a",
+        "detail/assets/grab.mp3": "01f3c2ad2cf7b3510d1a0e4de858bf53fe3c090fa6851e519505aee384d2eae1",
+        "detail/assets/hazel.png": "a6e087a79a539fcd2058894c18a4dabadbee8252a888b1f1ef800f893478512d",
+        "detail/assets/pepper.png": "5867cbf6fd19a76fc07f32955e875f26604f9504463187938d04ea5493986e91",
+        "detail/assets/pop.ttf": "18fb075fef367d6f87dbbf4e08df4984b93e08c104f4156b6d2c329f58b30e92",
+        "detail/assets/salon.jpg": "f12268ac5d44881b5e61c1772084ddd14c0aff84f43ee3fb8dead7379777ab16",
+        "detail/assets/sans.ttf": "dc37189520757d9d664666db2f47dc705e67fcee88283c79593475b53d57e63a",
+        "detail/assets/seal.mp3": "efe960f015bd689c28222b3e2026f1143af072a8c980f9e8dc7103a41ddad0bf",
+        "detail/assets/snap.mp3": "51bfe8ecc64604a4c0a13ececa5c8a41452806298a97b87940af42cee174d294",
+        "detail/assets/sneeze.mp3": "3b681b4df214d4bae26bf5694dcc1e86c4d7806e554d16638a63ed6d45763ce0",
+        "detail/assets/spray.mp3": "751b419f9f8659869c7257f2ff698f979d00cf4a4ccd7d1c1dbed73620686864",
+        "detail/assets/start.mp3": "c18189567f98862f039636f77b101e5f9fdb2a5c30cb474ec15b55fdc799ef67",
+        "detail/assets/warning.mp3": "cc426849984a534191686c5fadeb9581100c8aed53b54e1ae091a341133facee",
+        "detail/assets/win.mp3": "4addeafcf9e8c1efac387ebccb867bca6207cc549410ebd9b261b148a7ef5143",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "24cff3611a1dee9c4cd4b6742cb9d5fe5460366108f05312e6c9f951a5fd7c91",
+        "fonts/heading.ttf": "0f9bc40a910b53775462b26d0b0edb9927215206fe9311c45ad606354be0c4de",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "73d0cdb2ceecb47ee00a0905afeded04df8448e3b86a8676658ce04cc4f81489",
+        "index.html": "5015102094ddde4b7f5517b74f94bd54f6c7f443ec89d52a18cfce459bacbace",
+        "main.js": "4dd03e654da28255a0624bbe37ff4d42dcc9989c63923c48d88700923dc66bdf",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "c7b1c23b2f2c96b100221deb049293318084e5b6ad185ab021a1fd62356fef5b",
+        "scenes/feed.js": "2288b034f7a9f1776cabc7d3246241255dd678baf762244ca2a4e636d5df6576",
+        "scenes/game.js": "10f21f5fcf113dd69f4194eed7d4003469b1ab2511bc339fe7738a69972b55b0",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "container.canvas2d-gradient-alpha-bleed": 1,
+        "container.offscreen-canvas-allocation-burst": 1,
+        "api.escape": 4
+      },
+      "assets": 19,
+      "mp3": 14,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 1
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 7,
+            "sent_events": 30,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 7,
+            "sent_events": 30,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          }
+        ],
+        "extra": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 10,
+            "sent_events": 36,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 10,
+            "sent_events": 36,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    },
+    {
+      "id": "moon-mender",
+      "title": "给月亮补个洞",
+      "levels": 36,
+      "package_sha256": "52f83e6c5d4cf2afc8939a3bf1be66d8cbc26240379108b48a1cef41e675dc9c",
+      "code_sha256": "7af30f6575ecca8ff33395c49b87ea5af135c594d782ac2b73e81ecbc6577638",
+      "zip_bytes": 1917244,
+      "main_bytes": 274989,
+      "cover_sha256": "3cf264d9bdc1fb1f94135b673951c08dafd25081585a3e5aaf84021d8c048483",
+      "feed_sha256": "12bd22b770f97d1a63e1a05367734b3f9133afda04298a09c43ee264d56651bb",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/air0.mp3": "61129d9a0954ad2ea6ce38473a31569d43ee972541ff26afbcf1b8874e1e8367",
+        "detail/assets/air1.mp3": "48c44d3be9b8c5d517c32e1b252ede6e0785cd8bd39effc045be708641c5cf73",
+        "detail/assets/air2.mp3": "f14143ce4b5126f95a8ac1bb02535b47c7d41f20f1db4a070eaa0278869a6c69",
+        "detail/assets/air3.mp3": "6d9ad863a6ad0f110a4fc80147361a0627f83129a447f570958890b71cdb293e",
+        "detail/assets/beat3.mp3": "3c33dd344bff76159fb3aad39ed184d4fd1feb525bdcffe421dccd4348ef55fa",
+        "detail/assets/beat4.mp3": "f07afff551ba4bb2679fc8b4adcdbda807b260257ed7e99613f7b0d51e6ea739",
+        "detail/assets/beat5.mp3": "fb89535ebf321d9013f7acc4026ef692aa19fd2d40704a895a3ffab64847741a",
+        "detail/assets/beat6.mp3": "67397e45e14b5cbacbb29e62821ac2d96c87cf9994928fb5fb35e73f86a17015",
+        "detail/assets/beat7.mp3": "71ee10b2420f1916e37cdf5e503620da44368fb676151637404dfc84107bc760",
+        "detail/assets/begin.mp3": "831d96b0d05052312ea90a0f8af7b18be23defc13c8dcd221c440155c7fac6fa",
+        "detail/assets/done.mp3": "cfc206e9e94c03da5d150bbf5215ed1c850201309350196e586b0fcb1ced4fad",
+        "detail/assets/ink0.mp3": "c5acb5d035d434f9151b33c7356aab40691734c2db7a1752ab11d2630ea32e73",
+        "detail/assets/ink1.mp3": "608d8281f01af9001e95d636b04aeb58617c84a699e32b80614202e3f2af05d3",
+        "detail/assets/ink2.mp3": "cd0edc2cfcf4cecefa05613f711eeb85f26f66c7000b9749ffd48d129ee5d030",
+        "detail/assets/lake.jpg": "dfbd00f01c9d383af22f0031e5337daa3d93341957cda2a4250b36b25d8890dd",
+        "detail/assets/luna.png": "b7c93a83a0a69e994327904bac9817f3e1a15c1658fb2ebe82ceba4e1639754c",
+        "detail/assets/pop.ttf": "199e1252d576683be8ec7936d7d322271d2277b34601a669ff149d7e7d759136",
+        "detail/assets/sans.ttf": "036bc28438c9d4da5ba2dff3f7888d80997ea137250d3c1152eee1799d7707ee",
+        "detail/assets/seasons.jpg": "66463d2bb6f0c66826b4f68d1921c0e380705503fd50676effa46906d91fdfe4",
+        "detail/assets/tap.mp3": "adce76be3155e2478f05eb695226f444ba1bad6e399d20c4e6d20b7cfbcc9da2",
+        "detail/assets/tool0.mp3": "476c9307cb8bfe5d4d8b9fa2b9dc0d1e61579ed9636ed1f0b5d76d098a3717da",
+        "detail/assets/tool1.mp3": "46499563decc8605df7278cca02d9037a5c89301db7a5f6e61f56138b71f4961",
+        "detail/assets/tool2.mp3": "692df0a401e637237c1b5a4f4f608fc3c2339f3eda8e55deea88abb16d743959",
+        "detail/assets/touch0.mp3": "a31d573e2180a0b426048fdd68fc51875927c9cbcc0dd0d0f6370ff9e5384137",
+        "detail/assets/touch1.mp3": "bf452cb676d4b385c10134e9c450eee49fcbf9e2b5d1e81fd005620e40d74301",
+        "detail/assets/touch2.mp3": "92f772d630673e795493b807383e95bd90f87394086f8dc26699790957fd8c0b",
+        "detail/assets/touch3.mp3": "5575d0e79a2ea5e36538cb642b512bde491e077529af3376ca6376731e901e08",
+        "detail/assets/win.mp3": "f3817833dcea8c7f190d0b8ef4d6d05a0d05706ad95370ae4efe3acf74aaf4af",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "f83874beed9551d87543cd545d4288a93c058d81c1fd869dc3327fb9cf0b5b53",
+        "fonts/heading.ttf": "747551182c60cb53735962b03b41bc4d6adf4d1a8f7820291638765c83038d2f",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "c215f9d2bb83dac7ae854b9a2f7cdd0cccdd7652b266e9d5b202e0c816fc380b",
+        "index.html": "d35107f9ef5e6b3b413eddf70657a826c49a7e2ef59af4fb1a5d41d9fbe90a11",
+        "main.js": "bf87a73832673559f1864d2ca2b0d3abc69770f380d6bbc4e6273a0f254a82b9",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "29aba66b39c43cb142b1433c81855d1d36731bba504fe9f043822328483eee86",
+        "scenes/feed.js": "fe4c4657e43a90742a1a6722ae35f97456ef6d5115328960e21345a6b05b6260",
+        "scenes/game.js": "c557ec307f4d6f781f8d83c074cd14986419cf9249f88aa48abfe5aa0aa7258d",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "container.canvas2d-gradient-alpha-bleed": 1,
+        "api.escape": 4
+      },
+      "assets": 26,
+      "mp3": 23,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 1
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 6,
+            "sent_events": 20,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 6,
+            "sent_events": 20,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "dy-build-meta.json": [
+          ".built_at"
+        ],
+        "project.config.json": [
+          ".appid"
+        ]
+      }
+    },
+    {
+      "id": "shadow-shift",
+      "title": "我的影子不想上班",
+      "levels": 36,
+      "package_sha256": "4eff84d14216e7e487e7885aa609e99c1cd9af1432ffe0ccf7fe665b4be95bf3",
+      "code_sha256": "a6644f124d1dfff84f7675dc83d4d869f18baef073ca9cbcc57685c570f7d497",
+      "zip_bytes": 1430580,
+      "main_bytes": 310550,
+      "cover_sha256": "f628988e8aef6cd19f5a8ecf9bc3a712575fc34f1b01e1633c7a49f4e678bd5f",
+      "feed_sha256": "5b11dc92fcb296cd93ea69dc8c6c7feb0d09b91b083709c8b5e3da357e071cfb",
+      "source": {
+        ".dy/dy.d.ts": "8440627effb66742aff2f3c817193a9837312989d17d169cca5f98631063b24b",
+        ".gitignore": "e82d5a7631558bbaac330e09196dbe10eddb50516d96a27f3969c8f41ab63407",
+        "cloud-progress.js": "d8639c332e31ba9ce66e28ce046bad82be42be8e6a9d93387dd75010c6c0ad71",
+        "detail/assets/ambient.mp3": "143e16516b8680afea1222974416c7cb5858eb72d7854149a362d1c5e91771d8",
+        "detail/assets/click.mp3": "193a4e5898d4f1fe590338ef09eaaec96b4a971d6d8be1083e5dc80411b4bcc8",
+        "detail/assets/evening.jpg": "feef0468e87cb7fb6c0057f12bbcb5952794121d2be7f4c9ae50e302b46a41d1",
+        "detail/assets/glass.jpg": "ca1f3281c2d005a1474e1830be23ef2d9128dc6abd96277b867d3890c2fda821",
+        "detail/assets/hint.mp3": "f406111a078d75255400beccf307d8c892f10fa1896af36da2ef73db766af994",
+        "detail/assets/lightOff.mp3": "3792676ff07ce886e53c20c6536cdb8d5413b8a67508d45da7bc42346a8ed128",
+        "detail/assets/lightOn.mp3": "dd3675ca75e14d9119c41146df07189bd9685e352b79e4d8c484ebea0c9374df",
+        "detail/assets/lock.mp3": "90315f6d4578972d80dc358dbacc53fac1ac7a699ab1674d5ad6e1300512cb39",
+        "detail/assets/morning.jpg": "ca6ffe8f9f29be28bfcb8f34ef8c7ac59399f811b792974cc159c62c700537a0",
+        "detail/assets/pop.ttf": "12b40938eb1fb47cb2ba955e7655d3ae8287cd56d9b154c83e34c8d22753e836",
+        "detail/assets/review.mp3": "57077fb13ab5597dd74d65beb8728593fb0f3659926d80ef2003403251e84866",
+        "detail/assets/sans.ttf": "7280192c79e53be57ea8c7bfea82bb78319b9e5ddba9926a4f1c04a4eecaab8e",
+        "detail/assets/start.mp3": "7ec7e2a4dbd64fc5604e285c422729018ca58171d1d3aae6e190c7df4f0d1db5",
+        "detail/assets/tick.mp3": "7e4ff602ff1ce29640627c991110ac57c9b6990fd771943b944ad5a4b22e070c",
+        "detail/assets/win.mp3": "6b51b691f2b1caa9b56918966aaaab49f5e9a65b72cb52e0f2d4e26b2421c353",
+        "detail/assets/wrong.mp3": "4af79225498a9e6c3630db37ffa20f2e197edb063c0d5825bafa197dbf98b180",
+        "douyin-interact-bridge-sdk.js": "4df1d1d96708a069f57de1859e65ae2edf246e578d80f8c83714c85d659e17b2",
+        "faces/hero.png": "50f612e3ed9f380639c8d63e856062402ca1ff5bebcaaa61e3575f790fc517f3",
+        "fonts/heading.ttf": "491d08c174eaf8c3961ec2d7eff7ff9dfc45828d9bd54656c18aad1c642e083e",
+        "fonts/OFL-NotoSansSC.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "fonts/OFL-ZCOOLKuaiLe.txt": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "fonts/ui.ttf": "611f6e46126ae66eb4b8fe8eeeb25426ce80ef07934c279fc4748e27980e0d13",
+        "index.html": "4f90022e5b59be83726e56439ced3cf9cec5bddcafa80e66b3ec005f3961860b",
+        "main.js": "931e84596c811eb26f5ca25e39ce758c66895415e04e8d7cfd8a4f8f1ad1eaec",
+        "openplay.json": "4a13efaf96f476cd07fd1c7c9398be46c5a5fc9797f3106deb3259260fe5c670",
+        "pointer-coordinates.js": "217caa3f2e18ff97fb9c40046ffe0ece6570a92d02b4bdb621eb2abb9ea7e310",
+        "scenes/detail.js": "bab811b33cc68fae14bbf916d4f77e1038432797360cdd3aa1a3a44e3b8b00d2",
+        "scenes/feed.js": "3924cc249c443901caf893afcf42226a0b556faadb158dc8f1333b279d247174",
+        "scenes/game.js": "5fe1372831e1722d8bb3dd4c32466b98d3f4d6433ba8a39e42b6b376e1eb8bb8",
+        "scenes/sound.js": "2a5b644d0ccf9855af68b3c41e51c6ded80f0942c7a59316731ae7b4e59ece68"
+      },
+      "warnings": {
+        "api.escape": 6
+      },
+      "assets": 14,
+      "mp3": 11,
+      "qa": {
+        "cold": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "not_covered",
+            "round_trip": "not_covered",
+            "steps": 0,
+            "sent_events": 0,
+            "center_non_black_ratio": {
+              "detail": 1
+            }
+          }
+        ],
+        "both": [
+          {
+            "dpr": 1,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 6,
+            "sent_events": 20,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          },
+          {
+            "dpr": 2,
+            "startup": "passed",
+            "actions": "passed",
+            "round_trip": "passed",
+            "steps": 6,
+            "sent_events": 20,
+            "center_non_black_ratio": {
+              "feed": 1,
+              "detail": 1,
+              "feed-return": 1,
+              "reenter-detail": 1
+            }
+          }
+        ]
+      },
+      "complete": true,
+      "status": "未投稿",
+      "version": "0.0.1",
+      "processing": "处理成功",
+      "mobile_first_screen_stage": 3,
+      "content_match": true,
+      "metadata_differences": {
+        "project.config.json": [
+          ".appid"
+        ],
+        "dy-build-meta.json": [
+          ".built_at"
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "distinct_unpublished_projects": 12,
+    "model_suites": 12,
+    "levels": 432,
+    "sources": 450,
+    "audio_files": 187,
+    "cold_starts": 12,
+    "interaction_runs": 32,
+    "steps": 200,
+    "sent_events": 640,
+    "bytes": 19675528,
+    "errors": 0
+  }
+}

@@ -1,0 +1,99 @@
+{
+ "steps": [
+  {
+   "id": "feed-enter-detail",
+   "name": "点首屏进入这只蚊子有点礼貌",
+   "scene": "feed",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  },
+  {
+   "id": "greedy",
+   "name": "一直按住，直到被拍到",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.86
+   },
+   "gesture": {
+    "type": "hold",
+    "duration_ms": 3960
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.11,
+     "y": 0.446,
+     "width": 0.78,
+     "height": 0.267,
+     "min_fraction": 0.56
+    }
+   }
+  },
+  {
+   "id": "retry",
+   "name": "重新挑战失败关卡",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.62
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.14,
+     "y": 0.36,
+     "width": 0.72,
+     "height": 0.36,
+     "min_fraction": 0.42
+    }
+   }
+  },
+  {
+   "id": "fly",
+   "name": "重试后按住再松开",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.865
+   },
+   "gesture": {
+    "type": "hold",
+    "duration_ms": 674
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.17,
+     "y": 0.209,
+     "width": 0.71,
+     "height": 0.181,
+     "min_fraction": 0.081
+    }
+   }
+  },
+  {
+   "id": "feed-return-reenter",
+   "name": "回到推荐后再进同一款",
+   "scene": "feed-return",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  }
+ ]
+}

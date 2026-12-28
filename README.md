@@ -1,3 +1,13 @@
+# 12 款独立抖音小站
+
+**[工程与封面索引](internal/douyin-solo/README.md)**　·　[操作测试与核验记录](internal/douyin-solo/qa)　·　[网页游戏柜](internal/arcade/README.md)
+
+2026 年 12 月 28 日 · 12 款游戏各自拥有独立的推荐页、详情页、36 关和存档。12 份 0.0.1 手机草稿都通过平台首屏校验，均未投稿。原合集《这次轮到你了》保留 0.0.2。临时真机码和本机任务绑定未上传到 GitHub。
+
+[![十二款游戏封面一览](internal/douyin-solo/covers/index.jpg)](internal/douyin-solo/README.md)
+
+---
+
 # 小游戏跨平台调研 · 毛球澡堂
 
 **[查看报告与复测说明](internal/mini-game-routes/README.md)**　·　[离线报告](internal/mini-game-routes/dist/小游戏多平台发布调研-20261227.html)　·　[按需加载网页包](internal/mini-game-routes/dist/毛球澡堂-按需加载验证包.zip)　·　[21 秒实录](internal/preview/fluff-bath.mp4)　·　[网页源码](internal/fluff-bath/README.md)

@@ -1,0 +1,124 @@
+{
+ "steps": [
+  {
+   "id": "feed-enter-detail",
+   "name": "点首屏进入电梯到了，我的包还没到",
+   "scene": "feed",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  },
+  {
+   "id": "instructions",
+   "name": "打开具体玩法",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.119,
+    "y": 0.19
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.225,
+     "y": 0.38,
+     "width": 0.55,
+     "height": 0.23,
+     "min_fraction": 0.58
+    }
+   }
+  },
+  {
+   "id": "understood",
+   "name": "关闭玩法说明",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.695
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.225,
+     "y": 0.38,
+     "width": 0.55,
+     "height": 0.23,
+     "min_fraction": 0.58
+    }
+   }
+  },
+  {
+   "id": "play9",
+   "name": "操作电梯到了，我的包还没到",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.387
+   },
+   "gesture": {
+    "type": "drag",
+    "dx": 0,
+    "dy": 289,
+    "duration_ms": 1360
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.337,
+     "y": 0.332,
+     "width": 0.31,
+     "height": 0.159,
+     "min_fraction": 0.14
+    }
+   }
+  },
+  {
+   "id": "outside",
+   "name": "继续拖过电梯出口",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.675
+   },
+   "gesture": {
+    "type": "drag",
+    "dx": 0,
+    "dy": 129,
+    "duration_ms": 1590
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.341,
+     "y": 0.59,
+     "width": 0.32,
+     "height": 0.231,
+     "min_fraction": 0.05
+    }
+   }
+  },
+  {
+   "id": "feed-return-reenter",
+   "name": "回到推荐后再进同一款",
+   "scene": "feed-return",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  }
+ ]
+}
