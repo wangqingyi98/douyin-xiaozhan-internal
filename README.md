@@ -1,6 +1,12 @@
 # 抖音小站实验室
 
-[手艺体验馆 · 4 款](internal/douyin-crafts/2026-12-29/README.md)　·　[独立小站 · 12 款](internal/douyin-solo/README.md)　·　[网页游戏柜](internal/arcade/README.md)　·　[开发记录](HANDOFF.md)
+**[全部 24 条作品记录](internal/projects/2026-12-29/README.md)**　·　[四款手艺](internal/douyin-crafts/2026-12-29/README.md)　·　[十二款独立小站](internal/douyin-solo/README.md)　·　[拼豆、篮球与毛球澡堂](internal/douyin-projects/2026-12-29/README.md)　·　[开发记录](HANDOFF.md)
+
+| [一窑青花](internal/douyin-crafts/2026-12-29/blue-kiln/) | [一水一漆扇](internal/douyin-crafts/2026-12-29/lacquer-fan/) | [掐丝点蓝](internal/douyin-crafts/2026-12-29/cloisonne/) | [棉线里开花](internal/douyin-crafts/2026-12-29/tie-dye/) |
+| --- | --- | --- | --- |
+| [![烧瓷](internal/douyin-crafts/2026-12-29/covers/blue-kiln.png)](internal/douyin-crafts/2026-12-29/blue-kiln/) | [![漆扇](internal/douyin-crafts/2026-12-29/covers/lacquer-fan.png)](internal/douyin-crafts/2026-12-29/lacquer-fan/) | [![景泰蓝](internal/douyin-crafts/2026-12-29/covers/cloisonne.png)](internal/douyin-crafts/2026-12-29/cloisonne/) | [![扎染](internal/douyin-crafts/2026-12-29/covers/tie-dye.png)](internal/douyin-crafts/2026-12-29/tie-dye/) |
+
+[网页游戏柜](internal/arcade/README.md)　·　[咖啡拉花](internal/coffee-douyin/README.md)　·　[图纸馆与自由拼](internal/palm-beads-douyin/README.md)
 
 本仓库收录可下载的工程、网页试玩版和测试记录。下方各次更新保留了当时的版本和平台进度。公开源码不会改变作品在抖音小站的投稿或审核状态。项目中使用的角色、音乐、字体等素材的权利归各自权利人所有。
 

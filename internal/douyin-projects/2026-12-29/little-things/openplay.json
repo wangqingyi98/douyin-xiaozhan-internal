@@ -1,0 +1,14 @@
+{
+  "detailEntry": "scenes/kit.js",
+  "customDetailEntryButton": true,
+  "subPackages": [
+    {
+      "name": "craft",
+      "entry": "scenes/craft.js"
+    },
+    {
+      "name": "prints",
+      "entry": "scenes/prints.js"
+    }
+  ]
+}

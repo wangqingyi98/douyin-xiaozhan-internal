@@ -1,0 +1,4 @@
+# Keep byte-level hashes reproducible on Windows as well as Unix.
+* -text
+*.md text eol=lf
+*.cjs text eol=lf

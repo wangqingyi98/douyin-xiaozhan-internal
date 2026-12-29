@@ -1,0 +1,30 @@
+{
+  "detailEntry": "scenes/kit.js",
+  "customDetailEntryButton": true,
+  "subPackages": [
+    {
+      "name": "dream",
+      "entry": "scenes/dream.js"
+    },
+    {
+      "name": "inkset",
+      "entry": "scenes/inkset.js"
+    },
+    {
+      "name": "candy",
+      "entry": "scenes/candy.js"
+    },
+    {
+      "name": "memo",
+      "entry": "scenes/memo.js"
+    },
+    {
+      "name": "craft",
+      "entry": "scenes/craft.js"
+    },
+    {
+      "name": "prints",
+      "entry": "scenes/prints.js"
+    }
+  ]
+}
