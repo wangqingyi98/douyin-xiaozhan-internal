@@ -1,3 +1,13 @@
+# 2026-12-29 · 手艺体验馆 · 四款抖音小站
+
+**[四款工程与封面](internal/douyin-crafts/2026-12-29/README.md)**　·　[144 关清单](internal/douyin-crafts/2026-12-29/catalog.json)　·　[模拟器与源码核验](internal/douyin-crafts/2026-12-29/qa/verification.json)　·　[开发交接](HANDOFF.md)
+
+[烧瓷 · 一窑青花](internal/douyin-crafts/2026-12-29/blue-kiln/)　·　[漆扇 · 一水一漆扇](internal/douyin-crafts/2026-12-29/lacquer-fan/)　·　[景泰蓝 · 掐丝点蓝](internal/douyin-crafts/2026-12-29/cloisonne/)　·　[扎染 · 棉线里开花](internal/douyin-crafts/2026-12-29/tie-dye/)
+
+每款 36 关，独立手机测试草稿 0.0.1，均未投稿。日期标签 `douyin-crafts-2026-12-29`。
+
+---
+
 # 12 款独立抖音小站
 
 **[工程与封面索引](internal/douyin-solo/README.md)**　·　[操作测试与核验记录](internal/douyin-solo/qa)　·　[网页游戏柜](internal/arcade/README.md)

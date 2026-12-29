@@ -1,3 +1,13 @@
+## 2026-12-29 · 烧瓷、漆扇、景泰蓝、扎染
+
+[打开日期归档](internal/douyin-crafts/2026-12-29/README.md) · [玩法和关卡](internal/douyin-crafts/2026-12-29/catalog.json) · [文件指纹与测试](internal/douyin-crafts/2026-12-29/qa/verification.json)
+
+版本 0.0.1，共四个独立的手机草稿。开窑、落漆、掐丝、扎线均在本轮操作用例中覆盖。官方模拟器通过，手机实测待反馈。后续按游戏标题定位原草稿，个人预览码及 CLI 绑定保留在本机。当前未投稿、未发布。
+
+复现本次测试版本可用 Git 标签 `douyin-crafts-2026-12-29`。从日期目录执行 `node qa/verify-source.cjs` 可检查代码和素材。烧瓷先从自由模式进入，点「委托」选择关卡。漆扇和景泰蓝留意遮罩边缘，扎染留意收线和沥水的跟手感。
+
+---
+
 ## 2026-12-28 · 12 款独立小站真机预览
 
 [打开工程索引](internal/douyin-solo/README.md) · [核验数据](internal/douyin-solo/qa/verification.json) · [网页工程](internal/arcade)
