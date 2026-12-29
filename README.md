@@ -1,3 +1,11 @@
+# 抖音小站实验室
+
+[手艺体验馆 · 4 款](internal/douyin-crafts/2026-12-29/README.md)　·　[独立小站 · 12 款](internal/douyin-solo/README.md)　·　[网页游戏柜](internal/arcade/README.md)　·　[开发记录](HANDOFF.md)
+
+本仓库收录可下载的工程、网页试玩版和测试记录。下方各次更新保留了当时的版本和平台进度。公开源码不会改变作品在抖音小站的投稿或审核状态。项目中使用的角色、音乐、字体等素材的权利归各自权利人所有。
+
+---
+
 # 2026-12-29 · 手艺体验馆 · 四款抖音小站
 
 **[四款工程与封面](internal/douyin-crafts/2026-12-29/README.md)**　·　[144 关清单](internal/douyin-crafts/2026-12-29/catalog.json)　·　[模拟器与源码核验](internal/douyin-crafts/2026-12-29/qa/verification.json)　·　[开发交接](HANDOFF.md)

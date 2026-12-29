@@ -7,7 +7,7 @@
 | 源码 | [release-003](release-003) | [test-b04](test-b04) |
 | 平台版本 | 0.0.3 | 0.0.1 |
 | 详情初始图案 | 芙宁娜 | 小猫，绿色 B04 标记 |
-| 记录 | [已投稿](https://creator.douyin.com/doubridge/?task_id=7722772395019520802) | [未投稿](https://creator.douyin.com/doubridge/?task_id=7722766869933296403) |
+| 当日记录 | 已投稿 | 未投稿 |
 
 两个项目使用同一推荐流首屏。各自保留独立的源码快照和 SDK。后续开发请从正式版复制新工程，保留已投稿快照。
 

@@ -4,7 +4,7 @@
 
 **[下载离线调研报告](dist/小游戏多平台发布调研-20261227.html)**　·　[按需加载验证包](dist/毛球澡堂-按需加载验证包.zip)　·　[21 秒玩法实录](../preview/fluff-bath.mp4)　·　[离线游戏源码](../fluff-bath/README.md)
 
-点文件页的 **Download raw file** 即可下载。报告是单文件网页，可以直接用浏览器打开。两份 ZIP 供技术验证，报告中关于文件存放位置的说明记录了同步前的状态。当前已归档至私有仓库，未向其他游戏平台投稿。
+点文件页的 **Download raw file** 即可下载。报告是单文件网页，可以直接用浏览器打开。两份 ZIP 供技术验证，报告中关于文件存放位置的说明记录了同步前的状态。此处保留的是 12 月 27 日的技术验证版本，平台记录以各作品后续更新为准。
 
 <img src="checks/shots/01-entry.png" alt="先冲掉泥巴" width="25%"> <img src="checks/shots/10-done-01.png" alt="洗完后的橘猫" width="25%"> <img src="checks/shots/71-page-5.png" alt="五页图鉴，已收集三十只" width="25%">
 
