@@ -4,6 +4,8 @@
 
 下载 HTML 后用 Chrome 或 Edge 打开。网页合集请完整解压后打开 **index.html**。
 
+**[《再度和你》十二页拼豆](internal/palm-beads-pv/2026-12-29/README.md)**　·　**[27.9 秒纯白版](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/palm-beads-pv-2026-12-29/cyrene-white-27.9s.mp4)**　·　[38 秒无对白版](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/palm-beads-pv-2026-12-29/cyrene-photo-38s.mp4)　·　[17 条视频与离线放映室 · 1.24 GB](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/palm-beads-pv-2026-12-29/cyrene-17-films.zip)
+
 **[全部 24 条作品记录](internal/projects/2026-12-29/README.md)**　·　[四款手艺](internal/douyin-crafts/2026-12-29/README.md)　·　[十二款独立小站](internal/douyin-solo/README.md)　·　[拼豆、篮球与毛球澡堂](internal/douyin-projects/2026-12-29/README.md)　·　[开发记录](HANDOFF.md)
 
 | [一窑青花](internal/douyin-crafts/2026-12-29/blue-kiln/) | [一水一漆扇](internal/douyin-crafts/2026-12-29/lacquer-fan/) | [掐丝点蓝](internal/douyin-crafts/2026-12-29/cloisonne/) | [棉线里开花](internal/douyin-crafts/2026-12-29/tie-dye/) |

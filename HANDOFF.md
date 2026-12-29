@@ -1,3 +1,9 @@
+## 2026-12-29 · 再度和你
+
+视频存放在 [GitHub 发布页](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/tag/palm-beads-pv-2026-12-29)。仓库的[视频目录](internal/palm-beads-pv/2026-12-29/README.md)收录 17 条单片和完整包的下载链接、总览图与文件校验值。纯白收尾版长 27.9 秒，合影版长 38 秒，两版均无片尾对白。
+
+---
+
 ## 2026-12-29 · 24 条小站记录
 
 [离线试玩包](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/tag/douyin-games-2026-12-29)单独提供四款手艺、十二款随身版、六款网页合集和刺猬移动适配包。[手艺网页打包步骤](internal/craft-offline/README.md)与四份小站原工程分开存放。
