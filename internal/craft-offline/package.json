@@ -1,0 +1,11 @@
+{
+  "name": "craft-offline",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

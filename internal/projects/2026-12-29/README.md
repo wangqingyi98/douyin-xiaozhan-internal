@@ -1,5 +1,9 @@
 # 小站作品目录
 
+**[试玩四款手艺 · 144 关](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/douyin-games-2026-12-29/four-crafts.html)**　·　[十二款随身版](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/douyin-games-2026-12-29/arcade-12.html)　·　[六款网页合集](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/douyin-games-2026-12-29/six-web-games.zip)　·　[全部试玩下载](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/tag/douyin-games-2026-12-29)
+
+[离线手艺玩法与打包说明](../../craft-offline/README.md)　·　[四个下载文件的 SHA-256](SHA256SUMS)
+
 2026 年 12 月 29 日核对的 24 条抖音小站记录包含独立作品、测试版和合集。**23 条有对应小站源码，1 条提供网页合集源码。** 其中 6 条已投稿，18 条为草稿。平台处理成功与审核通过是两个阶段，表中只列当日确认的投稿状态。
 
 [四款手艺和封面](../../douyin-crafts/2026-12-29/README.md)　·　[十二款选关说明](../../douyin-solo/README.md)　·　[补充的四份工程](../../douyin-projects/2026-12-29/README.md)　·　[结构化清单](catalog.json)

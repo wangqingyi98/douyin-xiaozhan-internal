@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>手艺体验馆 · 四件手作</title>
+<style>
+:root{color-scheme:light;--ink:#173c39;--seal:#a73d28;--paper:#faf7ed;--serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","SimSun",serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{min-height:100%;background:var(--paper);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+body{margin:0}
+button{color:inherit;font:inherit;cursor:pointer;background:none;border:none;padding:0;touch-action:manipulation}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--seal);outline-offset:4px}
+main{width:min(1176px,91%);margin:0 auto;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:max(42px,env(safe-area-inset-top)) 0 max(24px,env(safe-area-inset-bottom))}
+header,footer,.line,.caption,.cap,nav{display:flex;align-items:center}
+header,footer,.caption,nav{justify-content:space-between}
+.line{font-size:14px;letter-spacing:.18em;gap:15px;font-weight:600}
+.line svg{width:46px;height:46px}
+h1{margin:15px 0 8px;font:700 clamp(44px,5.3vw,76px)/1.18 var(--serif);letter-spacing:.078em}
+.sub{margin:0;font-size:16px;letter-spacing:.09em;color:#566963;line-height:1.8}
+.symbol{width:clamp(108px,16vw,194px);margin-right:2%}
+section{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,30px);margin:clamp(32px,5vh,72px) 0}
+.entry{display:block;text-align:left;min-width:0}
+.frame{display:block;position:relative;overflow:hidden;aspect-ratio:1/1.035;background:#d7d2bf;border-radius:2px}
+.frame:after{content:"";position:absolute;inset:6px;border:1px solid #fcf3db57}
+.frame img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .38s ease}
+.caption{margin:17px 0 8px;gap:8px}
+.cap{gap:.45em;min-width:0;white-space:nowrap}
+.cap strong{font:700 clamp(20px,2.1vw,30px)/1.35 var(--serif)}
+.number{font:700 14px/1.35 var(--serif);background:var(--seal);color:#fff8e7;letter-spacing:.02em;border-radius:2px;padding:.14em .26em}
+.go{width:29px;height:29px;flex:none;transition:transform .25s}
+.hint{font-size:14px;color:#52605a;line-height:1.8;display:block}
+@media(hover:hover){.entry:hover img{transform:scale(1.042)}.entry:hover .go{transform:translateX(4px)}.entry:hover .cap{color:var(--seal)}}
+footer{border-top:1px solid #bbbcae;padding-top:16px;color:#546862;font-size:13px;line-height:1.9;gap:15px}
+footer button{text-decoration:underline;text-underline-offset:4px;white-space:nowrap;padding:8px 0}
+dialog{max-width:min(620px,90vw);border:0;padding:24px;background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:#15271fa1}
+dialog pre{white-space:pre-wrap;word-break:break-word;max-height:55vh;overflow:auto;font:13px/1.65 monospace}
+dialog button,#oops button{padding:10px 24px;background:var(--ink);color:#fff8e7;border-radius:3px}
+#player{position:fixed;inset:0;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);background:#142623;display:flex;flex-direction:column;align-items:center;overscroll-behavior:none}
+nav{height:46px;flex:none;max-width:600px;width:100%;padding:0 14px;color:#fff9ed;font-size:14px}
+nav span{flex:1;text-align:center;font:700 18px var(--serif);letter-spacing:.06em}
+nav button,nav small{flex:none;width:78px;font-size:14px}
+nav button{text-align:left;height:100%}
+nav small{text-align:right;color:#c9d5c8}
+#stage{flex:1;min-height:0;margin:auto;width:100%;display:grid;place-items:center;overflow:hidden}
+iframe{display:block;border:0;height:100%;width:100%;background:#23251f}
+#oops{position:absolute;inset:0;color:#fff9ed;background:#142623;display:flex;flex-direction:column;justify-content:center;align-items:center;line-height:1.9;padding:34px}
+#oops button{background:var(--paper);color:var(--ink);margin:18px}
+@media(max-width:960px){main{max-width:728px}section{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px}.cap strong{font-size:clamp(20px,4.1vw,28px)}.frame{aspect-ratio:1.13}.caption{margin-top:12px}}
+@media(max-width:560px){main{width:90%;padding-top:max(24px,env(safe-area-inset-top))}.symbol{width:24%;margin-right:0}.line{font-size:11px;gap:7px}.line svg{width:32px;height:32px}h1{font-size:clamp(31px,9.2vw,51px);margin:12px 0 5px}.sub{font-size:13px;letter-spacing:0}section{margin:25px 0 28px;gap:22px 14px}.frame{aspect-ratio:1}.frame:after{inset:4px}.cap{gap:5px}.cap strong{font-size:clamp(17px,4.95vw,26px)}.number{font-size:11px}.go{width:19px;height:19px}.caption{margin:10px 0 4px;gap:2px}.hint{font-size:clamp(11px,3vw,14px);line-height:1.5}footer{font-size:12px;gap:8px;padding-top:10px}}
+@media(max-width:359px){.go{width:15px;height:15px}.number{font-size:10px}.cap{gap:4px}.hint{font-size:11px}.line{letter-spacing:.08em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<main id="lobby">
+<header>
+<div>
+<div class="line">
+<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="5" fill="#a73d28"/><g fill="none" stroke="#fff6e5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11Q16 11 21 8M9 19H21M7 27H23M16 11V37L11 35M31 9Q29 20 25 25M28 20V39M38 9L34 22M36 15H42M36 15V39M36 23H41M36 31H41"/></g></svg>
+四门手艺　共 144 关</div>
+<h1>手艺体验馆</h1>
+<p class="sub">选一门手艺，用鼠标或手指试一试。</p>
+</div>
+<svg class="symbol" viewBox="0 0 160 130" fill="none" stroke="#245956" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<circle cx="106" cy="39" r="27" fill="#e2ac74" stroke="none"/>
+<path d="M16 111H143M36 118H122M71 106C54 96 48 90 50 76C52 59 72 53 68 29L63 21H95L90 29C86 53 106 59 108 76C110 90 104 96 87 106Z" fill="#faf7ed"/>
+<path d="M62 21Q78 16 96 21M68 30H90M68 34H90M60 56Q79 62 98 56M57 60Q79 66 101 60M57 94Q79 98 101 94M61 98Q79 102 97 98M67 106V109H91V106"/>
+<path d="M68 79Q81 68 95 76Q87 88 68 79L61 85L63 78L60 72ZM88 74Q84 77 88 82M72 77L79 70L83 73M73 82L79 87L83 83"/>
+<circle cx="91" cy="77" r="1.1" fill="#245956" stroke="none"/>
+<path d="M34 109Q33 69 22 46Q36 57 36 80L44 65L39 108M26 109Q28 92 16 80M119 105Q129 88 142 85M122 104Q126 76 143 63Q142 77 126 87M120 93Q115 81 117 70Q123 78 120 93"/>
+</svg>
+</header>
+<section id="entries" aria-label="选择手艺"></section>
+<footer><span id="storage">进度保存在当前浏览器，离线也能玩。</span><button id="rights">字体许可</button></footer>
+</main>
+<div id="player" hidden>
+<nav><button id="back">‹　返回</button><span id="name"></span><small id="kind"></small></nav>
+<div id="stage"></div>
+<div id="oops" role="alert" hidden><span id="problem"></span><button id="dismiss">返回体验馆</button></div>
+</div>
+<dialog id="licenses"><b>字体许可</b><pre id="ofl"></pre><form method="dialog"><button>关闭</button></form></dialog>
+<script>
+'use strict';
+const games=/*GAMES*/[],runtime=/*RUNTIME*/"",licenses=/*LICENSES*/"";
+const $=id=>document.getElementById(id);
+let active,frame,button,scrollYBefore=0;
+const pending=new Map();
+const warn=()=>{$('storage').textContent='当前浏览器只在本次打开期间保留进度。'};
+try{const k='craft-shelf.test';localStorage.setItem(k,'1');localStorage.removeItem(k)}catch{warn()}
+function fit(){
+  if (!frame) return;
+  const h=$('stage').clientHeight,w=$('stage').clientWidth;
+  frame.style.height=h+'px';
+  frame.style.width=Math.min(w,Math.floor(h*.57),575)+'px';
+}
+function closeGame(){
+  if(!active)return;
+  if(frame)frame.remove();
+  frame=null;active=null;
+  $('player').hidden=true;$('lobby').hidden=false;
+  document.body.style.overflow='';
+  document.title='手艺体验馆 · 四件手作';
+  window.scrollTo(0,scrollYBefore);
+  button.focus({preventScroll:true});
+}
+function show(game,trigger) {
+  active=game;button=trigger;scrollYBefore=window.scrollY;
+  $('name').textContent=game.title;$('kind').textContent=game.kind;
+  $('oops').hidden=true;$('lobby').hidden=true;$('player').hidden=false;
+  document.body.style.overflow='hidden';document.title=game.title+' · 手艺体验馆';
+  frame=document.createElement('iframe');frame.title=game.title;
+  frame.srcdoc='<!doctype html><html lang="zh-CN"><meta charset="utf-8"><style>html,body{margin:0;height:100%;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}canvas{display:block;width:100%;height:100%}</style><body><script>'+runtime+'<\/script></body></html>';
+  fit();$('stage').appendChild(frame);$('back').focus({preventScroll:true});
+}
+window.craftShelf={
+  selected:()=>active,close:closeGame,
+  read(k){try{return pending.get(k)||localStorage.getItem(k)}catch{warn();return pending.get(k)}},
+  save(k,v){pending.set(k,v);try{localStorage.setItem(k,v)}catch{warn()}},
+  failed(message){if(!active)return;$('problem').textContent=message||'这次没有加载成功，请用最新版 Chrome 或 Edge 重新打开。';$('oops').hidden=false}
+};
+for(const [i,game] of games.entries()){
+  const b=document.createElement('button');
+  b.className='entry';b.id=game.id;b.setAttribute('aria-label','试玩'+game.title);
+  b.innerHTML='<span class="frame"><img alt="" draggable="false"></span><span class="caption"><span class="cap"><span class="number">'+('壹贰叁肆'[i])+'</span><strong>'+game.title+'</strong></span><svg class="go" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15H26M19 8L26 15L19 22"/></svg></span><span class="hint">'+game.hint+'</span>';
+  b.querySelector('img').src=game.resources['faces/hero.jpg'];
+  b.onclick=()=>show(game,b);$('entries').appendChild(b);
+}
+$('ofl').textContent=licenses;
+$('rights').onclick=()=>$('licenses').showModal();
+$('dismiss').onclick=$('back').onclick=closeGame;
+window.addEventListener('keydown',e=>{if(active&&e.key==='Escape')closeGame()});
+window.addEventListener('resize',fit);
+if('ResizeObserver' in window)new ResizeObserver(fit).observe($('stage'));
+</script>
+</body></html>

@@ -1,5 +1,9 @@
 # 抖音小站实验室
 
+**[试玩四款手艺 · 144 关](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/douyin-games-2026-12-29/four-crafts.html)**　·　[十二款随身版](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/douyin-games-2026-12-29/arcade-12.html)　·　[六款网页合集](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/douyin-games-2026-12-29/six-web-games.zip)　·　[全部试玩下载](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/tag/douyin-games-2026-12-29)
+
+下载 HTML 后用 Chrome 或 Edge 打开。网页合集请完整解压后打开 **index.html**。
+
 **[全部 24 条作品记录](internal/projects/2026-12-29/README.md)**　·　[四款手艺](internal/douyin-crafts/2026-12-29/README.md)　·　[十二款独立小站](internal/douyin-solo/README.md)　·　[拼豆、篮球与毛球澡堂](internal/douyin-projects/2026-12-29/README.md)　·　[开发记录](HANDOFF.md)
 
 | [一窑青花](internal/douyin-crafts/2026-12-29/blue-kiln/) | [一水一漆扇](internal/douyin-crafts/2026-12-29/lacquer-fan/) | [掐丝点蓝](internal/douyin-crafts/2026-12-29/cloisonne/) | [棉线里开花](internal/douyin-crafts/2026-12-29/tie-dye/) |

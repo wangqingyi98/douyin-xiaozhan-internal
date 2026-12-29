@@ -1,5 +1,7 @@
 ## 2026-12-29 · 24 条小站记录
 
+[离线试玩包](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/tag/douyin-games-2026-12-29)单独提供四款手艺、十二款随身版、六款网页合集和刺猬移动适配包。[手艺网页打包步骤](internal/craft-offline/README.md)与四份小站原工程分开存放。
+
 [目录和复查命令](internal/projects/2026-12-29/README.md)　·　[本次补充的四个工程](internal/douyin-projects/2026-12-29/README.md)
 
 按平台标题和版本逐条核对。新增缤纷工坊、惊喜工坊、你防詹姆斯、毛球澡堂的四份 0.0.1 工程。惊喜工坊原工程沿用图纸馆的页面标题，已用上传包校验值和投稿记录确认归属。十二款里的珍珠已有投稿记录，12 月 28 日拆分时的草稿标记保留在当时的记录里。合集 0.0.2 在此仅对应网页游戏柜。
