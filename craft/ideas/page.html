@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8f5ed">
+<title>手艺体验馆 · 亲手试过，才知道</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header class="wrap nav"><a class="logo" href="#home"><span class="seal">手<br>作</span>手艺体验馆</a>
+<nav aria-label="馆内导览"><a href="#games">玩手艺</a><a href="#try">动手试</a><a href="#ideas">选题册</a><a href="#watch">互动视频</a><a href="#record">留档</a></nav></header>
+<main class="wrap" id="home">
+<section class="cover">
+ <article>
+  <small>景德镇手工制瓷技艺　/　互动创作</small>
+  <h1>一窑青花</h1>
+  <div class="lead">你在泥坯上画的那一笔，<br>开窑后会是什么样子？</div>
+  <p>亲手收出瓶颈，画一尾游鱼，给器身施釉。守住窑火，等它冷却，再转一圈看看釉下的蓝。</p>
+  <a class="go" href="一窑青花.html">开始做一件 <b>↗</b></a>
+  <span class="mini">6 种器形 · 自由创作 · 36 份委托</span>
+  <details><summary>查看工艺依据与简化说明</summary><p>真实工艺包括更多分工与工序。游戏保留先画坯、再施透明釉、再烧成的顺序，器形变化、上釉手势和窑火均为简化。卡片落款用于作品留影。</p>
+  <a class="link" href="https://www.ihchina.cn/project_details/14270.html" target="_blank" rel="noreferrer">景德镇手工制瓷技艺 ↗</a>　<a class="link" href="https://www.dpm.org.cn/lemmas/239391.html" target="_blank" rel="noreferrer">故宫博物院 · 青花 ↗</a></details>
+ </article>
+ <a class="vessel" href="一窑青花.html"><img src="@@POT@@" alt="在一窑青花中制作并导出的鱼藻纹玉壶春瓶"><span>游戏内作品留影</span></a>
+</section>
+<section class="way" id="games" aria-label="手艺游戏">
+<a href="竖屏手艺/index.html"><span>竖屏 · 指尖工坊</span><b>@@TOUCH@@ 款　↗</b></a>
+<a href="横屏手艺/index.html"><span>横屏 · 案头工坊</span><b>@@WIDE@@ 款　↗</b></a>
+</section>
+<section class="block" id="try">
+ <div class="rowTop"><div><small>第一辑　/　可以玩的原理小样</small><h2>给自己半分钟</h2></div><p>从一次刮浆、一次揭纸、一次敲击开始。</p></div>
+ <div id="tries" class="tries"></div>
+</section>
+<section class="block" id="ideas">
+ <div class="rowTop"><div><small>第二辑　/　从工艺到互动</small><h2>手艺与古代技术选题册</h2></div><div class="filters" id="filters" role="group" aria-label="按建议形式筛选"></div></div>
+ <p class="explain">点开看怎么玩、视频在哪一刻停下来，以及拍摄时值得留下的细节。配图是创作示意，项目名和技术资料各有出处。</p>
+ <div id="cards" class="cards"></div>
+</section>
+<section class="block" id="watch">
+ <div class="rowTop"><div><small>第三辑　/　互动视频拍摄提案</small><h2>在师傅停手的那一刻</h2></div><a class="link" href="互动视频分镜.md" download>下载三条分镜原稿 ↓</a></div>
+ <div class="episodes" id="episodes"></div>
+ <p class="explain">每条都给出两条等长的选择路径和一条线性剪辑路径。这里提供的是拍摄脚本，尚未实拍。</p>
+</section>
+<section id="record" class="archive">
+ <div><small>第四辑　/　给下一位学手艺的人</small><h2>留下一次完整判断</h2>
+ <p>同一双手、同一件半成品，从停手前拍到下一步做完。请师傅回看，指出自己听到了什么、摸到了什么、为什么此刻换手。成片之外，另留原声和未经变速的原片。</p>
+ <button class="go" id="newCard">填写一张采集卡 <b>↗</b></button>
+ </div>
+ <ol><li><b>先商量</b>拍到哪里、怎样署名、是否能公开和改编，分别记录。</li><li><b>再同步</b>全景交代位置，近景拍清手与材料，原声对准同一动作。</li><li><b>交给本人回看</b>校正术语，区分演示与日常实践，确认后再整理副本。</li></ol>
+</section>
+<footer><span>本地体验 · 不收集账号或上传作品</span><a class="link" href="选题与留档手册.md" download>下载选题手册 ↓</a></footer>
+</main>
+<dialog id="panel" aria-labelledby="modalTitle">
+ <div class="bar"><h2 id="modalTitle"></h2><button class="exit" aria-label="关闭" id="close">×</button></div>
+ <div id="inside"></div>
+</dialog>
+<script>
+const records=@@RECORDS@@,visuals=@@CARDS@@,scriptBook=@@BOOK@@;
+@@DEMOS@@
+@@APP@@
+</script>
+</body>
+</html>
