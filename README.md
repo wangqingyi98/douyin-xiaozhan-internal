@@ -1,5 +1,13 @@
 # 抖音小站实验室
 
+## 2026-12-30 · 手艺体验馆 40 款 · 1,440 关
+
+**[下载 40 款离线试玩](https://github.com/wangqingyi98/douyin-xiaozhan-internal/archive/refs/tags/craft-play-2026-12-30.zip)**　·　[40 款网页源码](https://github.com/wangqingyi98/douyin-xiaozhan-internal/archive/refs/tags/craft-source-2026-12-30.zip)　·　[20 款抖音小站工程](https://github.com/wangqingyi98/douyin-xiaozhan-internal/archive/refs/tags/craft-douyin-2026-12-30.zip)　·　[逐款目录与成品图](internal/craft-museum/2026-12-30/README.md)
+
+竖屏和横屏各 20 款，每款 36 关。完整解压试玩包后打开 **index.html**，还能玩附加作品《一窑青花》。[关卡与手势](internal/craft-museum/2026-12-30/catalog.json)　·　[复测记录](internal/craft-museum/2026-12-30/qa/web.json)
+
+---
+
 **[试玩四款手艺 · 144 关](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/douyin-games-2026-12-29/four-crafts.html)**　·　[十二款随身版](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/douyin-games-2026-12-29/arcade-12.html)　·　[六款网页合集](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/download/douyin-games-2026-12-29/six-web-games.zip)　·　[全部试玩下载](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/tag/douyin-games-2026-12-29)
 
 下载 HTML 后用 Chrome 或 Edge 打开。网页合集请完整解压后打开 **index.html**。

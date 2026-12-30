@@ -1,3 +1,13 @@
+## 2026-12-30 · 补齐 40 款手艺游戏
+
+[工程总览](internal/craft-museum/2026-12-30/README.md) · [试玩包](https://github.com/wangqingyi98/douyin-xiaozhan-internal/archive/refs/tags/craft-play-2026-12-30.zip) · [网页源码](https://github.com/wangqingyi98/douyin-xiaozhan-internal/archive/refs/tags/craft-source-2026-12-30.zip) · [抖音小站](https://github.com/wangqingyi98/douyin-xiaozhan-internal/archive/refs/tags/craft-douyin-2026-12-30.zip)
+
+按原图录编号核对了 40 款、1,440 关。竖屏 20 款各有独立小站，横屏 20 款为网页游戏。烧瓷另计，12 月 29 日四款测试工程继续保留。本次只归档到 GitHub，未变更平台草稿和投稿状态。
+
+主仓库版本标签为 `craft-museum-2026-12-30`。同日三个下载标签只含对应子目录，分别用于离线试玩、网页开发和小站调试。修改游戏时优先编辑 `web/games/<id>`，使用 `node web/build.cjs` 重建，随后核对对应单页和独立小站。测试范围及重建命令见[日期目录](internal/craft-museum/2026-12-30/README.md)。
+
+---
+
 ## 2026-12-29 · 再度和你
 
 视频存放在 [GitHub 发布页](https://github.com/wangqingyi98/douyin-xiaozhan-internal/releases/tag/palm-beads-pv-2026-12-29)。仓库的[视频目录](internal/palm-beads-pv/2026-12-29/README.md)收录 17 条单片和完整包的下载链接、总览图与文件校验值。纯白收尾版长 27.9 秒，合影版长 38 秒，两版均无片尾对白。

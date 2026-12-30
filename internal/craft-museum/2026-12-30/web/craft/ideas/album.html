@@ -1,0 +1,45 @@
+<style>
+.visits{display:flex;align-items:center;flex-wrap:wrap;gap:7px 20px;padding-top:12px}
+.visits .clip,.visits button{color:var(--ink);display:inline-block;padding:7px 0;background:none;border:0;text-decoration:none;line-height:1.5;font-weight:650;font-size:14px;cursor:pointer;font-family:inherit}
+.visits button:hover,.visits .clip:hover{text-decoration:underline;text-underline-offset:4px}
+#album{padding:0;max-width:96vw;width:max-content;max-height:96dvh;margin:auto;border:1px solid #c1ac8b;background:#f9f1e0;color:var(--ink);border-radius:12px;box-shadow:0 15px 64px #11070445}
+#album::backdrop{background:#1d130ece}
+#album img{display:block;width:auto;max-width:min(94vw,1120px);max-height:calc(96vh - 128px);max-height:calc(96dvh - 128px);margin:0 auto}
+#album .bar{display:flex;align-items:center;gap:6px;padding:7px 11px;justify-content:space-between;line-height:1.5}
+#album .bar b{font:600 16px/1.35 var(--serif)}
+#album .bar a,#album .bar button{padding:9px 14px;border:1px solid #c0ad8e;border-radius:6px;color:var(--ink);background:#fffbf0;font:600 14px/1.4 "Microsoft YaHei",system-ui,sans-serif;text-align:center;cursor:pointer}
+#album .bar #tryNow{background:var(--ink);color:#fff7e5;border-color:var(--ink);flex:1}
+#album button:hover,#tryNow:hover{filter:brightness(.91)}
+#album button:focus-visible,.visits button:focus-visible{outline:3px solid #b46f31;outline-offset:3px}
+#album .bar #dismiss{padding:4px 10px;font-size:20px}
+@media(max-width:500px){.visits{column-gap:14px}.visits .clip,.visits button{font-size:13px}#album .bar{padding:7px}#album .bar a,#album .bar button{padding:10px 8px}#album img{max-width:94vw}}
+</style>
+<div class="visits">@@CLIP@@<button type="button" id="browse" aria-haspopup="dialog">翻看首关成品</button><a class="clip" href="成品一览.jpg" download>下载合图 ↓</a></div>
+<dialog id="album" aria-labelledby="caption">
+  <div class="bar"><b id="caption"></b><button id="dismiss" type="button" aria-label="关闭成品册">×</button></div>
+  <img id="photo" src="成品/@@IMAGE@@.jpg" alt="">
+  <div class="bar"><button id="earlier" type="button">上一张</button><a id="tryNow">玩这款 ↗</a><button id="later" type="button">下一张</button></div>
+</dialog>
+<script>
+(function(){
+ const $=id=>document.getElementById(id),modal=$('album'),load=$('photo'),caption=$('caption');
+ const entries=@@SLIDES@@;let active=entries,at=0,x=null,y=0;
+ function turn(d){
+  at=(at+d+active.length)%active.length;const item=active[at];
+  caption.textContent='首关留影　'+(at+1)+' / '+active.length;
+  load.src='成品/'+item.id+'.jpg';load.alt=item.title+' 首关通关留影';
+  $('tryNow').href='试玩/'+item.id+'.html'
+ }
+ $('browse').onclick=()=>{
+  const li=document.querySelectorAll('li');
+  active=entries.filter((e,i)=>!li[i].hidden);if(!active.length)active=entries;
+  at=0;turn(0);modal.showModal()
+ };
+ $('dismiss').onclick=()=>modal.close();
+ $('earlier').onclick=()=>turn(-1);$('later').onclick=()=>turn(1);
+ modal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();turn(e.key==='ArrowLeft'?-1:1)}});
+ modal.addEventListener('click',e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}});
+ load.addEventListener('touchstart',e=>{if(e.touches.length===1){x=e.touches[0].clientX;y=e.touches[0].clientY}else x=null},{passive:true});
+ load.addEventListener('touchend',e=>{if(x===null)return;const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;x=null;if(Math.abs(dx)>Math.max(34,Math.abs(dy)*1.5))turn(dx>0?-1:1)},{passive:true});
+})();
+</script>

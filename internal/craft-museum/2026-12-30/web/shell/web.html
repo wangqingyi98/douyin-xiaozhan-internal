@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,height=device-height,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="@@INK@@">
+<title>@@TITLE@@</title>
+<style>
+@font-face{font-family:PlayBody;src:url("@@UI@@") format('truetype');font-weight:100 1000;font-display:swap}
+@font-face{font-family:PlayFace;src:url("@@FACE@@") format('truetype');font-weight:100 1000;font-display:swap}
+*{box-sizing:border-box;-webkit-user-select:none;user-select:none;touch-action:none;-webkit-tap-highlight-color:transparent}
+body,html{margin:0;width:100%;height:100%;overflow:hidden;overscroll-behavior:none;background:@@INK@@}
+body{font-family:PlayBody,system-ui,sans-serif;position:relative;display:grid;place-items:center;color:#fffaf0;background:radial-gradient(ellipse at 50% 35%,@@TOP@@,@@INK@@ 87%)}
+#light{position:absolute;inset:-14%;background-position:center;background-size:cover;opacity:.43;filter:blur(40px) saturate(.74);pointer-events:none}
+canvas{position:absolute;display:block;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 8px 58px #05091a75;outline:0;max-width:none}
+#wait{z-index:2;text-align:center;padding:16px;filter:drop-shadow(0 2px 9px #0008);max-width:100%}
+h1{font:700 30px PlayFace,PlayBody,sans-serif;margin:6px}
+p{font-size:16px;opacity:.96}
+i{display:inline-block;background:#fff1b4;width:50px;height:5px;animation:slide 1.6s ease infinite;border-radius:10px}
+@keyframes slide{0%,100%{transform:translateX(-32px)}50%{transform:translateX(32px)}}
+@media(prefers-reduced-motion:reduce){i{animation:none}}
+</style>
+</head>
+<body>
+<div id="light"></div>
+<canvas role="application" aria-label="@@TITLE@@，@@HINT@@" tabindex="0"></canvas>
+<div id="wait" aria-live="polite"><h1>@@TITLE@@</h1><p>@@HINT@@</p><i></i></div>
+@@SCRIPTS@@
+</body>
+</html>

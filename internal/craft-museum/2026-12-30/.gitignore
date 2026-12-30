@@ -1,0 +1,16 @@
+# Only the simulator packages in the original distribution belong here.
+!douyin/独立包/*.zip
+.douyin-interact-bridge-cli/
+**/node_modules/
+.env
+.env.*
+web/build/
+local-checks/
+**/receipts/
+**/*.log
+**/__pycache__/
+**/qrcode*
+**/qr/
+**/state.json
+**/单独扫码/
+**/*.pem

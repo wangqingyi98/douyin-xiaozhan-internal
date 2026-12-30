@@ -1,0 +1,11 @@
+# Keep tested resources byte-identical on all platforms.
+* text=auto eol=lf
+play/** -text
+web/** -text
+douyin/** -text
+*.ttf binary
+*.mp3 binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.zip binary

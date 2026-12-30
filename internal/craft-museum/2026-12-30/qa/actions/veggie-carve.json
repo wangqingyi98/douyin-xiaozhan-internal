@@ -1,0 +1,226 @@
+{
+  "steps": [
+    {
+      "id": "feed-enter-detail",
+      "name": "点推荐页主按钮进入详情",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.73
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "open-levels",
+      "name": "打开选关",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.1479,
+        "y": 0.1771
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.22,
+          "y": 0.39,
+          "width": 0.54,
+          "height": 0.21,
+          "min_fraction": 0.36
+        }
+      }
+    },
+    {
+      "id": "last-level",
+      "name": "直接挑战第36关",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.8499,
+        "y": 0.8583
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.22,
+          "y": 0.39,
+          "width": 0.54,
+          "height": 0.21,
+          "min_fraction": 0.36
+        }
+      }
+    },
+    {
+      "id": "pause",
+      "name": "用右上角暂停",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.9086,
+        "y": 0.1781
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.22,
+          "y": 0.39,
+          "width": 0.54,
+          "height": 0.21,
+          "min_fraction": 0.36
+        }
+      }
+    },
+    {
+      "id": "resume",
+      "name": "继续游戏",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.5378
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.22,
+          "y": 0.39,
+          "width": 0.54,
+          "height": 0.21,
+          "min_fraction": 0.36
+        }
+      }
+    },
+    {
+      "id": "pause-again",
+      "name": "暂停后重试",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.9086,
+        "y": 0.1771
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.22,
+          "y": 0.39,
+          "width": 0.54,
+          "height": 0.21,
+          "min_fraction": 0.36
+        }
+      }
+    },
+    {
+      "id": "retry",
+      "name": "重新进入同一关",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.6783,
+        "y": 0.6161
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.22,
+          "y": 0.39,
+          "width": 0.54,
+          "height": 0.21,
+          "min_fraction": 0.36
+        }
+      }
+    },
+    {
+      "id": "levels-again",
+      "name": "返回选关",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.1479,
+        "y": 0.1771
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.22,
+          "y": 0.39,
+          "width": 0.54,
+          "height": 0.21,
+          "min_fraction": 0.36
+        }
+      }
+    },
+    {
+      "id": "choose-first",
+      "name": "再选第一关",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.1501,
+        "y": 0.2945
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.22,
+          "y": 0.39,
+          "width": 0.54,
+          "height": 0.21,
+          "min_fraction": 0.36
+        }
+      }
+    },
+    {
+      "id": "act-0",
+      "name": "刻第一瓣",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.3608
+      },
+      "gesture": {
+        "type": "drag",
+        "duration_ms": 425,
+        "dx": 0,
+        "dy": 96
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.1,
+          "y": 0.255,
+          "width": 0.8,
+          "height": 0.54,
+          "min_fraction": 0.01
+        }
+      }
+    },
+    {
+      "id": "feed-return-reenter",
+      "name": "返回推荐页后再进入",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.73
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}

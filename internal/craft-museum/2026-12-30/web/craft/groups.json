@@ -1,0 +1,322 @@
+[
+  {
+    "id": "glass-flame",
+    "topic": "琉璃烧制、料器",
+    "plate": 0,
+    "no": 1,
+    "group": "art-a",
+    "wide": false
+  },
+  {
+    "id": "cloisonne",
+    "topic": "景泰蓝掐丝珐琅",
+    "plate": 1,
+    "no": 2,
+    "group": "art-a",
+    "wide": false
+  },
+  {
+    "id": "clay-pot",
+    "topic": "紫砂、黑陶、建水紫陶",
+    "plate": 1,
+    "no": 3,
+    "group": "art-a",
+    "wide": false
+  },
+  {
+    "id": "sugar-air",
+    "topic": "吹糖人",
+    "plate": 0,
+    "no": 4,
+    "group": "art-a",
+    "wide": false
+  },
+  {
+    "id": "figurine",
+    "topic": "面塑、泥塑",
+    "plate": 2,
+    "no": 5,
+    "group": "art-a",
+    "wide": false
+  },
+  {
+    "id": "flower-bun",
+    "topic": "闻喜花馍、胶东花饽饽",
+    "plate": 2,
+    "no": 6,
+    "group": "art-a",
+    "wide": false
+  },
+  {
+    "id": "tie-dye",
+    "topic": "扎染",
+    "plate": 3,
+    "no": 7,
+    "group": "art-a",
+    "wide": false
+  },
+  {
+    "id": "batik",
+    "topic": "蜡染",
+    "plate": 3,
+    "no": 8,
+    "group": "art-a",
+    "wide": false
+  },
+  {
+    "id": "paper-pulp",
+    "topic": "花草抄纸",
+    "plate": 2,
+    "no": 9,
+    "group": "art-a",
+    "wide": false
+  },
+  {
+    "id": "lacquer-fan",
+    "topic": "漂漆扇",
+    "plate": 4,
+    "no": 10,
+    "group": "art-a",
+    "wide": false
+  },
+  {
+    "id": "silk-flower",
+    "topic": "南京绒花",
+    "plate": 11,
+    "no": 11,
+    "group": "art-b",
+    "wide": true
+  },
+  {
+    "id": "bamboo-cup",
+    "topic": "瓷胎竹编",
+    "plate": 10,
+    "no": 12,
+    "group": "art-b",
+    "wide": true
+  },
+  {
+    "id": "shadow-stage",
+    "topic": "皮影制作与表演",
+    "plate": 11,
+    "no": 13,
+    "group": "art-b",
+    "wide": true
+  },
+  {
+    "id": "paper-cut",
+    "topic": "剪纸",
+    "plate": 8,
+    "no": 14,
+    "group": "art-b",
+    "wide": true
+  },
+  {
+    "id": "shell-carve",
+    "topic": "蛋雕、橄榄核雕",
+    "plate": 7,
+    "no": 15,
+    "group": "art-b",
+    "wide": true
+  },
+  {
+    "id": "incense",
+    "topic": "合香制作",
+    "plate": 9,
+    "no": 16,
+    "group": "art-b",
+    "wide": true
+  },
+  {
+    "id": "wood-print",
+    "topic": "木版年画、雕版印刷、金石传拓",
+    "plate": 8,
+    "no": 17,
+    "group": "art-b",
+    "wide": true
+  },
+  {
+    "id": "oil-umbrella",
+    "topic": "油纸伞",
+    "plate": 10,
+    "no": 18,
+    "group": "art-b",
+    "wide": true
+  },
+  {
+    "id": "lantern",
+    "topic": "汪满田鱼灯、秦淮灯彩",
+    "plate": 11,
+    "no": 19,
+    "group": "art-b",
+    "wide": true
+  },
+  {
+    "id": "silver-inlay",
+    "topic": "乌铜走银",
+    "plate": 7,
+    "no": 20,
+    "group": "art-b",
+    "wide": true
+  },
+  {
+    "id": "iron-ink",
+    "topic": "芜湖铁画",
+    "plate": 6,
+    "no": 21,
+    "group": "art-c",
+    "wide": true
+  },
+  {
+    "id": "filigree",
+    "topic": "花丝镶嵌",
+    "plate": 7,
+    "no": 22,
+    "group": "art-c",
+    "wide": true
+  },
+  {
+    "id": "spotted-bronze",
+    "topic": "斑铜、锡器",
+    "plate": 6,
+    "no": 23,
+    "group": "art-c",
+    "wide": true
+  },
+  {
+    "id": "folded-steel",
+    "topic": "百炼钢锻纹",
+    "plate": 6,
+    "no": 24,
+    "group": "art-c",
+    "wide": true
+  },
+  {
+    "id": "inside-bottle",
+    "topic": "内画",
+    "plate": 8,
+    "no": 25,
+    "group": "art-c",
+    "wide": true
+  },
+  {
+    "id": "wood-burn",
+    "topic": "烙画",
+    "plate": 10,
+    "no": 26,
+    "group": "art-c",
+    "wide": true
+  },
+  {
+    "id": "straw-art",
+    "topic": "麦秆画、赫哲族鱼皮画",
+    "plate": 8,
+    "no": 27,
+    "group": "art-c",
+    "wide": true
+  },
+  {
+    "id": "tea-foam",
+    "topic": "茶百戏",
+    "plate": 9,
+    "no": 28,
+    "group": "art-c",
+    "wide": true
+  },
+  {
+    "id": "leaf-bug",
+    "topic": "棕编、草编",
+    "plate": 10,
+    "no": 29,
+    "group": "art-c",
+    "wide": true
+  },
+  {
+    "id": "clay-whistle",
+    "topic": "浚县泥咕咕、陶埙",
+    "plate": 11,
+    "no": 30,
+    "group": "art-c",
+    "wide": true
+  },
+  {
+    "id": "joinery",
+    "topic": "榫卯木构、鲁班锁",
+    "plate": 1,
+    "no": 31,
+    "group": "art-d",
+    "wide": false
+  },
+  {
+    "id": "tiger-pouch",
+    "topic": "布老虎、庆阳香包",
+    "plate": 5,
+    "no": 32,
+    "group": "art-d",
+    "wide": false
+  },
+  {
+    "id": "mother-pearl",
+    "topic": "螺钿镶嵌",
+    "plate": 4,
+    "no": 33,
+    "group": "art-d",
+    "wide": false
+  },
+  {
+    "id": "silk-weave",
+    "topic": "缂丝",
+    "plate": 5,
+    "no": 34,
+    "group": "art-d",
+    "wide": false
+  },
+  {
+    "id": "knot-buttons",
+    "topic": "海派盘扣",
+    "plate": 5,
+    "no": 35,
+    "group": "art-d",
+    "wide": false
+  },
+  {
+    "id": "seal-cut",
+    "topic": "金石篆刻",
+    "plate": 1,
+    "no": 36,
+    "group": "art-d",
+    "wide": false
+  },
+  {
+    "id": "ink-brush",
+    "topic": "徽墨、湖笔",
+    "plate": 1,
+    "no": 37,
+    "group": "art-d",
+    "wide": false
+  },
+  {
+    "id": "dragon-candy",
+    "topic": "龙须糖",
+    "plate": 2,
+    "no": 38,
+    "group": "art-d",
+    "wide": false
+  },
+  {
+    "id": "lotus-pastry",
+    "topic": "荷花酥",
+    "plate": 0,
+    "no": 39,
+    "group": "art-d",
+    "wide": false
+  },
+  {
+    "id": "veggie-carve",
+    "topic": "果蔬食雕",
+    "plate": 1,
+    "no": 40,
+    "group": "art-d",
+    "wide": false
+  }
+]
