@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>看一局 · 指尖工坊</title>
+<style>
+@font-face{font-family:UI;src:url("回放/ui.ttf") format("truetype");font-weight:100 950;font-display:swap}
+@font-face{font-family:Face;src:url("回放/face.ttf") format("truetype");font-weight:100 950;font-display:swap}
+*{box-sizing:border-box}body{--ink:#843c29;color:#38291e;margin:0;padding:16px 4.4% 22px;background:#f8f4eb;font:16px/1.6 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+header,nav,.line,.row{display:flex;align-items:center;gap:12px}header{justify-content:space-between;margin:auto;max-width:1310px;border-bottom:1px solid #9270524a;padding-bottom:13px}a{text-decoration:none;color:var(--ink)}header a{font-weight:670}small{color:#8d5331;letter-spacing:.065em}select,button,.play{border-radius:8px;padding:10px 17px;font-family:inherit;font-weight:600;line-height:1.4;background:#fff9ee;border:1px solid #bb9f86;color:var(--ink);cursor:pointer;min-height:44px;font-size:15px}select{max-width:min(52vw,338px);padding-inline:10px}
+h1{font:650 clamp(30px,3vw,55px)/1.15 "Songti SC",SimSun,serif;margin:12px 0 18px;color:var(--ink)}main{max-width:1310px;margin:23px auto;display:grid;grid-template-columns:minmax(0,1.46fr) minmax(275px,1fr);gap:5.4%;align-items:center}.wide main{grid-template-columns:minmax(0,2.3fr) minmax(270px,1fr);gap:3%}section{min-width:0}aside{max-width:445px}
+.screen{width:min(100%,calc((100vh - 194px)*0.5526315789473685));max-width:1040px;margin-left:auto;position:relative;aspect-ratio:420/760;border-radius:10px;overflow:hidden;box-shadow:0 9px 34px #281c1229;background:var(--ink)}
+canvas{display:block;width:100%;height:100%;cursor:pointer}#ready{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fff1d6;background:var(--ink);pointer-events:none;padding:14px}#ready[hidden]{display:none}.row{margin:10px 0 0 auto;width:min(100%,calc((100vh - 194px)*0.5526315789473685));max-width:1040px}.row button{min-width:72px;padding:8px 12px}.row input{min-width:56px;flex:1;accent-color:var(--ink);height:32px;cursor:pointer}.row output{font-size:13px;width:50px;text-align:right;font-variant-numeric:tabular-nums}.play{display:block;background:var(--ink);border-color:var(--ink);color:#fff6dc;text-align:center;font-weight:650}.line{margin-top:24px;flex-wrap:wrap;gap:9px}.line a{flex:1;white-space:nowrap}.line button{padding:10px 12px}p{color:#64503c;line-height:1.85}strong{color:#803c28;font-weight:600}.note{font-size:14px;margin:24px 0 0}.tag{font-size:13px;color:#775c43}.mark{background:#efc475;width:10px;height:10px;border-radius:50%;display:inline-block;box-shadow:0 0 0 1px #956434;margin-right:6px}button:hover,.play:hover{filter:brightness(.94)}:focus-visible{outline:3px solid #bc7335;outline-offset:3px}
+@media(max-width:780px) and (orientation:portrait){body{padding:10px 4%}header{padding-bottom:8px}main,.wide main{display:flex;flex-direction:column;align-items:stretch;margin:12px auto;gap:13px;max-width:600px}section{display:flex;flex-direction:column;align-items:center}.row,.screen{max-width:100%;width:min(100%,calc((100dvh - 244px)*0.5526315789473685));margin:0 auto}.screen{min-width:188px}.row{width:min(95%,480px);margin-top:5px}.row button{min-height:38px}.row input{height:24px}aside{display:flex;flex-direction:column;max-width:none}aside small{font-size:12px}h1{display:none}.line{order:-1;margin:0 0 12px;gap:6px}.line button,.line a{font-size:14px;padding:10px}.note{margin:11px 0 0}p{margin:6px 0;font-size:14px}}
+@media(max-height:610px) and (orientation:landscape){body{padding:8px 2%}header{padding-bottom:5px;font-size:14px}select{min-height:34px;padding:4px 8px}main,.wide main{margin:9px auto;gap:2%;grid-template-columns:minmax(0,2.05fr) minmax(248px,1fr)}.screen,.row{width:min(100%,calc((100vh - 120px)*0.5526315789473685))}.row{margin-top:3px}.row button,.line button,.line a{min-height:34px;padding:6px 10px;font-size:13px}.line{margin-top:9px}.row input{min-width:0}.row{min-width:min(100%,218px)}h1{margin:6px 0;font-size:25px}.note{display:none}p{font-size:13px;margin:8px 0;line-height:1.6}}
+</style>
+<body class="tall">
+<header><a href="index.html">← 指尖工坊</a><select id="list" aria-label="选择手艺"></select></header>
+<main>
+<section>
+<div class="screen"><canvas id="screen" aria-label="游戏第一关操作示范"></canvas><div id="ready">正在准备画面</div></div>
+<div class="row"><button id="toggle">暂停</button><input type="range" id="track" aria-label="示范进度" min="0" max="1000" step="1" value="0"><output id="time">0.0 秒</output></div>
+</section>
+<aside><small id="label"></small><h1 id="title"></h1><p id="intro"></p>
+<div class="line"><button id="prev" aria-label="上一款游戏">上一件</button><a class="play" id="play">亲手试试　↗</a><button id="next" aria-label="下一款游戏">下一件</button></div>
+<p class="note"><span class="mark"></span>金圈跟随实际触点。拖动进度条慢看，点画面暂停。示范不写入通关记录。</p><p class="tag" id="status" aria-live="polite"></p>
+</aside></main>
+<script src="回放/engine.js"></script>
+<script>
+'use strict'
+const entries=[{"id":"glass-flame","title":"火里的琉璃","n":"01","topic":"琉璃烧制、料器","note":"玻璃料变软时，吹气让它鼓起，转动与夹拉改变轮廓。游戏把热态时间压缩成了几次按压与转向。"},{"id":"cloisonne","title":"掐丝点蓝","n":"02","topic":"景泰蓝掐丝珐琅","note":"铜丝围出格子，再把釉料填进去。烧与磨各有反馈，游戏省略了制胎、焊接等工序。"},{"id":"clay-pot","title":"泥火陶作坊","n":"03","topic":"紫砂、黑陶、建水紫陶","note":"一件陶器要怎样成形，和所选的泥料、当地做法有关。拍打、磨光、阴刻与填泥分成三组练。"},{"id":"sugar-air","title":"吹糖十二相","n":"04","topic":"吹糖人","note":"在糖坯里鼓气，在局部捏出耳朵、角和脚。糖的软硬以短暂的可塑时间表示。"},{"id":"figurine","title":"面泥小人儿","n":"05","topic":"面塑、泥塑","note":"揉、压、挑和着色依次落在人物身上。面塑与泥塑借用同一套造型练习，各自的制料和干燥省略。"},{"id":"flower-bun","title":"花馍开花啦","n":"06","topic":"闻喜花馍、胶东花饽饽","note":"剪出花瓣、梳出纹理，蒸后再看花形。用闻喜花馍和胶东花饽饽做灵感，纹样为原创。"},{"id":"tie-dye","title":"棉线里开花","n":"07","topic":"扎染","note":"棉线扎的位置和松紧会改变染色边缘。拆结前可以猜，哪几处会留下白色。"},{"id":"batik","title":"蜡刀画冰花","n":"08","topic":"蜡染","note":"蜡线挡染，细裂又让染液进入。屏幕会记下走刀留下的线和揉布后的裂纹。"},{"id":"paper-pulp","title":"一纸花草","n":"09","topic":"花草抄纸","note":"从纸浆里抄起薄薄一层，帘面歪斜会影响匀度。压纸、揭纸都缩短了时间，花叶是装饰设计。"},{"id":"lacquer-fan","title":"一水一漆扇","n":"10","topic":"漂漆扇","note":"滴色、梳水再提扇，水面的走向会留在扇上。这里采用现代漂漆扇体验，只取传统漆艺中的材料灵感。"},{"id":"joinery","title":"榫卯机关匣","n":"31","topic":"榫卯木构、鲁班锁","note":"从木构的咬合关系和鲁班锁借题，做成平面滑榫谜题。每根木条只沿自身长边移动，实物的三维拆装另有结构。"},{"id":"tiger-pouch","title":"一针一只虎","n":"32","topic":"布老虎、庆阳香包","note":"照轮廓走针，再往缝口里填棉、收线。布虎、桃形和锦鲤造型取自民间手作意象，针法为简化示意。"},{"id":"mother-pearl","title":"一匣螺钿","n":"33","topic":"螺钿镶嵌","note":"旋转贝片，找到它在漆面上的位置，再来回磨显。贝光会随滑动改变，省去了真实制片和髹漆等待。"},{"id":"silk-weave","title":"一梭一景","n":"34","topic":"缂丝","note":"连续的经线仍在，换色时纬线在局部折返。把若干细梭压缩成一段，按图样分区织色。"},{"id":"knot-buttons","title":"衣襟盘花扣","n":"35","topic":"海派盘扣","note":"把布条盘成琵琶、蝴蝶和花瓣等样式，再将扣头送入扣眼。针线固定和内芯制作作了简化。"},{"id":"seal-cut","title":"一方小印","n":"36","topic":"金石篆刻","note":"在印面反向刻出白文，再蘸印泥、落纸揭印。36 个字稿为可读性重绘，字形只作游戏练习。"},{"id":"ink-brush","title":"徽墨湖笔","n":"37","topic":"徽墨、湖笔","note":"徽墨练捶制、压模与描金。湖笔练择毫、梳理和结头。后段用两者研墨试锋，制料和晾制从略。"},{"id":"dragon-candy","title":"一拉成龙须","n":"38","topic":"龙须糖","note":"撒粉防粘，拉圈、扭转、对折，最后包入果仁。每折一次股数翻倍，屏幕只演示少数几轮。"},{"id":"lotus-pastry","title":"一锅开莲花","n":"39","topic":"荷花酥","note":"不同酥层受热，切口处会向外展开。玩家负责收馅、划口和把握起锅时机，火候条是游戏刻度。"},{"id":"veggie-carve","title":"盘里开朵花","n":"40","topic":"果蔬食雕","note":"转动食材，对准刀口后分圈雕出花瓣。选择萝卜、胡萝卜、西瓜和南瓜四种造型，刀深用移动距离表现。"}],W=420,H=760,$=s=>document.getElementById(s),canvas=$('screen'),ctx=canvas.getContext('2d',{alpha:false});
+canvas.width=W*2;canvas.height=H*2;
+const choices=$('list'),play=$('play'),ready=$('ready'),track=$('track');
+let at=0,player=null,prevTime=0,t=0,duration=4,playing=false,token=0,pending=0;
+for(let item of entries){const o=document.createElement('option');o.textContent=item.n+'  '+item.title;choices.append(o)}
+function schedule(){if(!pending&&playing)pending=requestAnimationFrame(run)}
+function show(){
+ if(!player)return;
+ ctx.save();ctx.setTransform(2,0,0,2,0,0);const state=player.draw(t/duration);ctx.restore();
+ $('time').value=t.toFixed(1)+' 秒';track.value=Math.round(t/duration*1000);
+ $('status').textContent=t>=duration&&state.won?'已完成第一关 · '+state.won+' 星':'第一关示范　/　共 '+duration.toFixed(1)+' 秒';
+ $('toggle').textContent=t>=duration?'重播':playing?'暂停':'继续'
+}
+function run(u){
+ pending=0;if(!playing||!player||document.hidden)return;
+ if(prevTime)t=Math.min(duration,t+Math.min(82,u-prevTime)/1000);
+ prevTime=u;if(t>=duration)playing=false;show();schedule()
+}
+function flip(){
+ if(!player)return;if(t>=duration)t=0;
+ playing=!playing;prevTime=0;show();schedule()
+}
+async function select(i){
+ let version=++token;playing=false;player=null;prevTime=t=0;track.value=0;ready.textContent='正在准备画面';ready.hidden=false;$('status').textContent='';
+ at=(i+entries.length)%entries.length;choices.selectedIndex=at;const m=entries[at];
+ $('title').textContent=m.title;$('label').textContent=m.n+'　/　'+m.topic;$('intro').textContent=m.note;play.href='试玩/'+m.id+'.html';
+ const s=document.createElement('script');s.src='回放/'+m.id+'.js';
+ try{
+  const config=await new Promise((ok,no)=>{s.onload=()=>ok(window.__reelLibrary[m.id]);s.onerror=no;document.head.appendChild(s)});
+  s.remove();if(version!==token)return;delete window.__reelLibrary[m.id];
+  const images={};
+  await Promise.all([...Object.entries(config.images).map(async ([k,url])=>{const x=new Image();x.src=url;await x.decode();images[k]=x}),document.fonts.load('700 20px UI'),document.fonts.load('700 20px Face')]);
+  if(version!==token)return;
+  player=recordScreen({ctx,images,W,H,dpr:2,sans:'UI,system-ui,sans-serif',font:'Face,UI,sans-serif',surface(w,h){const q=document.createElement('canvas');q.width=w;q.height=h;return q}},config.meta,config.create,config.track);
+  duration=Math.max(3.5,player.length*1.33);playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;show();ready.hidden=true;schedule()
+ }catch(e){if(token===version){ready.hidden=false;ready.textContent='未能打开示范，请把回放文件夹和本页放在一起。';console.error(e)}}
+}
+choices.onchange=()=>select(choices.selectedIndex);
+$('prev').onclick=()=>select(at-1);$('next').onclick=()=>select(at+1);
+$('toggle').onclick=canvas.onclick=flip;
+track.oninput=()=>{if(!player)return;playing=false;t=duration*track.value/1000;prevTime=0;show()};
+document.addEventListener('visibilitychange',()=>{prevTime=0;if(!document.hidden)schedule()});
+window.__reelLibrary={};
+select(Math.max(0,entries.findIndex(g=>g.id===new URLSearchParams(location.search).get('id'))))
+</script></body></html>

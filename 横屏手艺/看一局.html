@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>看一局 · 案头工坊</title>
+<style>
+@font-face{font-family:UI;src:url("回放/ui.ttf") format("truetype");font-weight:100 950;font-display:swap}
+@font-face{font-family:Face;src:url("回放/face.ttf") format("truetype");font-weight:100 950;font-display:swap}
+*{box-sizing:border-box}body{--ink:#1d4351;color:#38291e;margin:0;padding:16px 4.4% 22px;background:#f8f4eb;font:16px/1.6 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+header,nav,.line,.row{display:flex;align-items:center;gap:12px}header{justify-content:space-between;margin:auto;max-width:1310px;border-bottom:1px solid #9270524a;padding-bottom:13px}a{text-decoration:none;color:var(--ink)}header a{font-weight:670}small{color:#8d5331;letter-spacing:.065em}select,button,.play{border-radius:8px;padding:10px 17px;font-family:inherit;font-weight:600;line-height:1.4;background:#fff9ee;border:1px solid #bb9f86;color:var(--ink);cursor:pointer;min-height:44px;font-size:15px}select{max-width:min(52vw,338px);padding-inline:10px}
+h1{font:650 clamp(30px,3vw,55px)/1.15 "Songti SC",SimSun,serif;margin:12px 0 18px;color:var(--ink)}main{max-width:1310px;margin:23px auto;display:grid;grid-template-columns:minmax(0,1.46fr) minmax(275px,1fr);gap:5.4%;align-items:center}.wide main{grid-template-columns:minmax(0,2.3fr) minmax(270px,1fr);gap:3%}section{min-width:0}aside{max-width:445px}
+.screen{width:min(100%,calc((100vh - 194px)*1.7777777777777777));max-width:1040px;margin-left:auto;position:relative;aspect-ratio:960/540;border-radius:10px;overflow:hidden;box-shadow:0 9px 34px #281c1229;background:var(--ink)}
+canvas{display:block;width:100%;height:100%;cursor:pointer}#ready{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fff1d6;background:var(--ink);pointer-events:none;padding:14px}#ready[hidden]{display:none}.row{margin:10px 0 0 auto;width:min(100%,calc((100vh - 194px)*1.7777777777777777));max-width:1040px}.row button{min-width:72px;padding:8px 12px}.row input{min-width:56px;flex:1;accent-color:var(--ink);height:32px;cursor:pointer}.row output{font-size:13px;width:50px;text-align:right;font-variant-numeric:tabular-nums}.play{display:block;background:var(--ink);border-color:var(--ink);color:#fff6dc;text-align:center;font-weight:650}.line{margin-top:24px;flex-wrap:wrap;gap:9px}.line a{flex:1;white-space:nowrap}.line button{padding:10px 12px}p{color:#64503c;line-height:1.85}strong{color:#803c28;font-weight:600}.note{font-size:14px;margin:24px 0 0}.tag{font-size:13px;color:#775c43}.mark{background:#efc475;width:10px;height:10px;border-radius:50%;display:inline-block;box-shadow:0 0 0 1px #956434;margin-right:6px}button:hover,.play:hover{filter:brightness(.94)}:focus-visible{outline:3px solid #bc7335;outline-offset:3px}
+@media(max-width:780px) and (orientation:portrait){body{padding:10px 4%}header{padding-bottom:8px}main,.wide main{display:flex;flex-direction:column;align-items:stretch;margin:12px auto;gap:13px;max-width:600px}section{display:flex;flex-direction:column;align-items:center}.row,.screen{max-width:100%;width:min(100%,calc((100dvh - 244px)*1.7777777777777777));margin:0 auto}.screen{min-width:188px}.row{width:min(95%,480px);margin-top:5px}.row button{min-height:38px}.row input{height:24px}aside{display:flex;flex-direction:column;max-width:none}aside small{font-size:12px}h1{display:none}.line{order:-1;margin:0 0 12px;gap:6px}.line button,.line a{font-size:14px;padding:10px}.note{margin:11px 0 0}p{margin:6px 0;font-size:14px}}
+@media(max-height:610px) and (orientation:landscape){body{padding:8px 2%}header{padding-bottom:5px;font-size:14px}select{min-height:34px;padding:4px 8px}main,.wide main{margin:9px auto;gap:2%;grid-template-columns:minmax(0,2.05fr) minmax(248px,1fr)}.screen,.row{width:min(100%,calc((100vh - 120px)*1.7777777777777777))}.row{margin-top:3px}.row button,.line button,.line a{min-height:34px;padding:6px 10px;font-size:13px}.line{margin-top:9px}.row input{min-width:0}.row{min-width:min(100%,218px)}h1{margin:6px 0;font-size:25px}.note{display:none}p{font-size:13px;margin:8px 0;line-height:1.6}}
+</style>
+<body class="wide">
+<header><a href="index.html">← 案头工坊</a><select id="list" aria-label="选择手艺"></select></header>
+<main>
+<section>
+<div class="screen"><canvas id="screen" aria-label="游戏第一关操作示范"></canvas><div id="ready">正在准备画面</div></div>
+<div class="row"><button id="toggle">暂停</button><input type="range" id="track" aria-label="示范进度" min="0" max="1000" step="1" value="0"><output id="time">0.0 秒</output></div>
+</section>
+<aside><small id="label"></small><h1 id="title"></h1><p id="intro"></p>
+<div class="line"><button id="prev" aria-label="上一款游戏">上一件</button><a class="play" id="play">亲手试试　↗</a><button id="next" aria-label="下一款游戏">下一件</button></div>
+<p class="note"><span class="mark"></span>金圈跟随实际触点。拖动进度条慢看，点画面暂停。示范不写入通关记录。</p><p class="tag" id="status" aria-live="polite"></p>
+</aside></main>
+<script src="回放/engine.js"></script>
+<script>
+'use strict'
+const entries=[{"id":"silk-flower","title":"南京绒花","n":"11","topic":"南京绒花","note":"把丝绒绞成条，修出瓣尖，最后逐瓣组合。根数和修剪次数按屏幕大小缩减。"},{"id":"bamboo-cup","title":"瓷胎竹编","n":"12","topic":"瓷胎竹编","note":"竹丝贴着瓷胎，逐行决定挑与压，再送入横向的竹丝。竹篾被放大，好让人看清交叠。"},{"id":"shadow-stage","title":"皮影戏台","n":"13","topic":"皮影制作与表演","note":"影人先有镂空与颜色，再靠关节和操杆表演。灯幕后能看到同一件影人如何投出姿态。"},{"id":"paper-cut","title":"折纸剪花","n":"14","topic":"剪纸","note":"折纸决定对称次数，剪口形状由手势留下。展开时可以找到自己刚才剪的那一刀。"},{"id":"shell-carve","title":"蛋雕与核雕","n":"15","topic":"蛋雕、橄榄核雕","note":"薄壳适合透光看空隙，果核练习浅浮纹。用按住的时长模拟刀深，力度只作示意。"},{"id":"incense","title":"合香制牌","n":"16","topic":"合香制作","note":"配份、研末、和合、压印，最后取出一枚香牌。关卡份数是游戏配比，不提供用香配方。"},{"id":"wood-print","title":"木版与传拓","n":"17","topic":"木版年画、雕版印刷、金石传拓","note":"木版先给凸起的版面上色，再刷纸背。传拓先使纸贴住凹凸，再从纸面扑墨。两种上墨位置分开操作。"},{"id":"oil-umbrella","title":"油纸伞","n":"18","topic":"油纸伞","note":"竹骨撑起伞面，纸和花纹随合拢与张开变化。伞面可以自己选色，制纸与干燥作了简化。"},{"id":"lantern","title":"鱼灯与花灯","n":"19","topic":"汪满田鱼灯、秦淮灯彩","note":"鱼灯与秦淮花灯分章。先搭骨架、糊纸，再点亮看轮廓，游灯只表现一小段动作。"},{"id":"silver-inlay","title":"乌铜走银","n":"20","topic":"乌铜走银","note":"铜胎先刻阴纹，再填银、冷却与磨显。黑底和银线的反差在屏幕上加快显现。"},{"id":"iron-ink","title":"芜湖铁画","n":"21","topic":"芜湖铁画","note":"用锤的节奏表现枝条的走向和粗细，再把锻好的枝叶组合起来。画面采用原创构图。"},{"id":"filigree","title":"花丝镶嵌","n":"22","topic":"花丝镶嵌","note":"沿弧线盘丝，辨认交叉处的上下关系，再把宝石放进花心。丝径放大，省略焊接。"},{"id":"spotted-bronze","title":"斑铜与锡器","n":"23","topic":"斑铜、锡器","note":"两种表面分开练。斑铜以斑纹显现为目标，锡器侧重锤痕的方向与分布。"},{"id":"folded-steel","title":"百炼钢纹镇纸","n":"24","topic":"百炼钢锻纹","note":"借叠纹构思文房镇纸。通过翻叠、错层和对合观察花纹，省略实际冶炼工艺。"},{"id":"inside-bottle","title":"壶中内画","n":"25","topic":"内画","note":"在窄口器物的内壁绘画，看到的方向和运笔感受不同。游戏用反向落笔表达这种难处。"},{"id":"wood-burn","title":"木上烙画","n":"26","topic":"烙画","note":"走得慢会留下深色，走得快会露出浅底。温度和速度一起改变笔迹，关卡刻度为示意。"},{"id":"straw-art","title":"麦秆画与赫哲族鱼皮画","n":"27","topic":"麦秆画、赫哲族鱼皮画","note":"麦秆和鱼皮分章，逐片转动再贴。两类材料各有纹理，图案采用原创花鸟和渔舟。"},{"id":"tea-foam","title":"茶百戏","n":"28","topic":"茶百戏","note":"先击拂出汤花，再借水线让图案短暂出现。留给玩家观察的时间有限，茶画会渐渐淡去。"},{"id":"leaf-bug","title":"叶上虫鸣","n":"29","topic":"棕编、草编","note":"把叶尖穿进合适的孔，分清前压后挑，再收紧成小虫。叶条的数量和造型简化了。"},{"id":"clay-whistle","title":"泥咕咕与陶埙","n":"30","topic":"浚县泥咕咕、陶埙","note":"前半做浚县泥咕咕，后半做陶埙。塑形、点孔和彩绘后可以试吹，音高是游戏合成音。"}],W=960,H=540,$=s=>document.getElementById(s),canvas=$('screen'),ctx=canvas.getContext('2d',{alpha:false});
+canvas.width=W*2;canvas.height=H*2;
+const choices=$('list'),play=$('play'),ready=$('ready'),track=$('track');
+let at=0,player=null,prevTime=0,t=0,duration=4,playing=false,token=0,pending=0;
+for(let item of entries){const o=document.createElement('option');o.textContent=item.n+'  '+item.title;choices.append(o)}
+function schedule(){if(!pending&&playing)pending=requestAnimationFrame(run)}
+function show(){
+ if(!player)return;
+ ctx.save();ctx.setTransform(2,0,0,2,0,0);const state=player.draw(t/duration);ctx.restore();
+ $('time').value=t.toFixed(1)+' 秒';track.value=Math.round(t/duration*1000);
+ $('status').textContent=t>=duration&&state.won?'已完成第一关 · '+state.won+' 星':'第一关示范　/　共 '+duration.toFixed(1)+' 秒';
+ $('toggle').textContent=t>=duration?'重播':playing?'暂停':'继续'
+}
+function run(u){
+ pending=0;if(!playing||!player||document.hidden)return;
+ if(prevTime)t=Math.min(duration,t+Math.min(82,u-prevTime)/1000);
+ prevTime=u;if(t>=duration)playing=false;show();schedule()
+}
+function flip(){
+ if(!player)return;if(t>=duration)t=0;
+ playing=!playing;prevTime=0;show();schedule()
+}
+async function select(i){
+ let version=++token;playing=false;player=null;prevTime=t=0;track.value=0;ready.textContent='正在准备画面';ready.hidden=false;$('status').textContent='';
+ at=(i+entries.length)%entries.length;choices.selectedIndex=at;const m=entries[at];
+ $('title').textContent=m.title;$('label').textContent=m.n+'　/　'+m.topic;$('intro').textContent=m.note;play.href='试玩/'+m.id+'.html';
+ const s=document.createElement('script');s.src='回放/'+m.id+'.js';
+ try{
+  const config=await new Promise((ok,no)=>{s.onload=()=>ok(window.__reelLibrary[m.id]);s.onerror=no;document.head.appendChild(s)});
+  s.remove();if(version!==token)return;delete window.__reelLibrary[m.id];
+  const images={};
+  await Promise.all([...Object.entries(config.images).map(async ([k,url])=>{const x=new Image();x.src=url;await x.decode();images[k]=x}),document.fonts.load('700 20px UI'),document.fonts.load('700 20px Face')]);
+  if(version!==token)return;
+  player=recordScreen({ctx,images,W,H,dpr:2,sans:'UI,system-ui,sans-serif',font:'Face,UI,sans-serif',surface(w,h){const q=document.createElement('canvas');q.width=w;q.height=h;return q}},config.meta,config.create,config.track);
+  duration=Math.max(3.5,player.length*1.33);playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;show();ready.hidden=true;schedule()
+ }catch(e){if(token===version){ready.hidden=false;ready.textContent='未能打开示范，请把回放文件夹和本页放在一起。';console.error(e)}}
+}
+choices.onchange=()=>select(choices.selectedIndex);
+$('prev').onclick=()=>select(at-1);$('next').onclick=()=>select(at+1);
+$('toggle').onclick=canvas.onclick=flip;
+track.oninput=()=>{if(!player)return;playing=false;t=duration*track.value/1000;prevTime=0;show()};
+document.addEventListener('visibilitychange',()=>{prevTime=0;if(!document.hidden)schedule()});
+window.__reelLibrary={};
+select(Math.max(0,entries.findIndex(g=>g.id===new URLSearchParams(location.search).get('id'))))
+</script></body></html>
